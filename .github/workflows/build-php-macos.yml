@@ -29,8 +29,7 @@ on:
       - scripts/php-macos/**
       - .github/actions/php-macos-tools/**
   schedule:
-    - cron: "17 3 * * 1"
-
+    - cron: "17 8 * * 0"   # Sunday 08:17 UTC
 permissions:
   contents: read
 
