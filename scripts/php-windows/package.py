@@ -182,6 +182,16 @@ def verify_signatures(directory, report):
     return records
 
 
+def remanifest(directory):
+    manifest_path = directory / "runtime-manifest.json"
+    manifest = json.loads(manifest_path.read_text())
+    current = inventory(directory)
+    if set(current) != set(manifest["files"]):
+        raise ValueError("Runtime file set changed after preparation")
+    manifest["files"] = current
+    manifest_path.write_text(json.dumps(manifest, indent=2) + "\n")
+
+
 def archive_runtime(directory, output, report):
     manifest_path = directory / "runtime-manifest.json"
     manifest = json.loads(manifest_path.read_text())
@@ -216,6 +226,8 @@ def main():
     packaging.add_argument("directory", type=Path)
     packaging.add_argument("--output", required=True, type=Path)
     packaging.add_argument("--signatures", required=True, type=Path)
+    refresh = commands.add_parser("remanifest")
+    refresh.add_argument("directory", type=Path)
     args = parser.parse_args()
     if args.command == "resolve":
         release = resolve(fetch_json(RELEASES + "releases.json"),
@@ -232,6 +244,8 @@ def main():
             raise ValueError("Archive is not an official x64 NTS release URL")
         download(release["url"], release["sha256"], args.archive)
         prepare(release, args.archive, args.output)
+    elif args.command == "remanifest":
+        remanifest(args.directory)
     else:
         print(archive_runtime(args.directory.resolve(), args.output, args.signatures))
 

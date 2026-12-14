@@ -20,7 +20,10 @@ does not mean this is a 32-bit build.
 
 All official files are retained, including optional extension DLLs, dependency
 DLLs, redistribution notices, upstream example INIs, and upstream SBOMs where
-provided. Official EXE/DLL contents are never patched or re-signed.
+provided. Official EXE/DLL contents are never patched. Manual dispatches from
+the default branch additionally re-sign every EXE/DLL through the central
+service (see *Authenticode and publication* below); other runs keep vendor
+signatures untouched.
 
 The configured runtime additionally contains:
 
@@ -81,10 +84,45 @@ NTS is intended for CLI/FastCGI, not an Apache in-process TS module.
 
 Every EXE/DLL is inspected with Windows `Get-AuthenticodeSignature`. Existing
 valid signatures are preserved. **Upstream unsigned files are allowed and
-reported as `NotSigned`; this pipeline does not claim to sign them.** Any other
-status, such as `HashMismatch`, `NotTrusted`, or `UnknownError`, fails the job.
-Reports are bound to each file's SHA-256 and checked again before packaging.
-No Apple or Windows signing secrets are required.
+reported as `NotSigned`; PR and scheduled runs do not claim to sign them.** Any
+other status, such as `HashMismatch`, `NotTrusted`, or `UnknownError`, fails the
+job. Reports are bound to each file's SHA-256 and checked again before
+packaging.
+
+When the workflow is dispatched manually from `main`, the runtime EXE/DLLs are
+re-signed through the reusable workflow
+`miyako/4d-windows-signing/.github/workflows/sign-windows.yml` (Azure Trusted
+Signing, `fourD-public` profile, RFC 3161 timestamp), following the same
+pattern as [miyako/shadow](https://github.com/miyako/shadow):
+
+1. `package` uploads a digest-bound artifact named
+   `windows-unsigned-RUN_ID-ATTEMPT` containing exactly the 62 EXE/DLL files
+   allowlisted for this repository in the central service's
+   `policy/signing-policy.json`. That allowlist is mirrored in
+   `scripts/php-windows/signing-files.txt`; `signing.py stage` fails loudly
+   when a new official distribution renames or adds a DLL (for example an ICU
+   or OpenSSL update) and the central policy must be updated first.
+2. `sign` calls the central service pinned by full commit SHA with the
+   artifact ID and digest; the service re-verifies the caller against its
+   allowlist before releasing the signing identity.
+3. `distribute` re-derives the pristine runtime, verifies the returned
+   evidence (run/commit/artifact binding, per-file original/signed hashes,
+   publisher subject, EKU, certificate roots, and timestamp) with
+   `signing.py restore`, re-verifies every signature natively, requires all
+   files to be `Valid`, and packages the signed runtime. `signing-evidence.json`
+   travels with the distribution.
+
+Only the manual main-branch dispatch path signs; that is the path that can
+publish a release.
+
+The `php-windows-runtime` artifact contains
+`php-VERSION-windows-x64-nts.zip`, `SHA256SUMS`, and, for signed runs,
+`signing-evidence.json`; its ZIP contains a `Windows/` folder.
+`php-windows-upstream` retains the original ZIP and resolved release
+metadata for provenance. `publish=true` creates a separate
+`php-runtime-windows-VERSION-RUN_ID` release; it never changes the component's
+latest release. Scheduled and PR runs only produce artifacts and keep vendor
+signatures.
 
 Native Windows tests use a relocated folder containing spaces, a non-runtime
 working directory, the generated INI, a copied FastCGI INI, and the real 4D PHP
@@ -125,6 +163,11 @@ python3 scripts/php-windows/package.py prepare --release build/windows-release.j
 
 Preparation can run on macOS/Linux for inspection; native execution and
 Authenticode inspection require Windows. Output must be a fresh directory.
+`signing.py stage`/`restore` need the GitHub Actions environment and the
+centrally signed artifact, so they only run inside the workflow. The 62-file
+PE allowlist in `signing-files.txt` must always match the
+`miyako/php` entry in `policy/signing-policy.json` of the
+[4d-windows-signing](https://github.com/miyako/4d-windows-signing) service.
 On Windows, run the workflow's signature, smoke-test, and archive commands.
 The TLS rejection fixture uses OpenSSL from Git for Windows
 (`C:\Program Files\Git\usr\bin\openssl.exe`), or a supplied `--openssl` path.

@@ -29,6 +29,10 @@ on:
 permissions:
   contents: read
 
+# Keep this pinned reference identical to the sign job's uses: below.
+env:
+  SIGNING_SERVICE_REF: miyako/4d-windows-signing/.github/workflows/sign-windows.yml@d5bf2eced797e29542b7a97c59af03b404a5f57a
+
 jobs:
   resolve:
     runs-on: ubuntu-latest
@@ -58,6 +62,9 @@ jobs:
     defaults:
       run:
         shell: pwsh
+    outputs:
+      artifact-id: ${{ steps.unsigned.outputs.artifact-id }}
+      artifact-digest: ${{ steps.unsigned.outputs.artifact-digest }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -74,8 +81,102 @@ jobs:
         run: ./scripts/php-windows/Verify-Authenticode.ps1 -RuntimeRoot build/Windows -Output build/windows-signatures.json
       - name: Test CLI, interactive worker, TLS, and persistent FastCGI after relocation
         run: python scripts/php-windows/smoke-test.py build/Windows --openssl "$env:ProgramFiles/Git/usr/bin/openssl.exe"
+      # The central service signs exactly the file set allowlisted in
+      # miyako/4d-windows-signing policy/signing-policy.json; this mirrors it in
+      # scripts/php-windows/signing-files.txt and fails loudly on drift (for
+      # example, when a new official distribution renames an ICU or OpenSSL DLL).
+      - name: Stage the runtime executables for central signing
+        run: python scripts/php-windows/signing.py stage build/Windows scripts/php-windows/signing-files.txt build/unsigned
+      # The central service only accepts an artifact named
+      # windows-unsigned-<run_id>-<run_attempt> that carries exactly the
+      # allowlisted files and whose digest is bound to this run.
+      - name: Upload the raw unsigned runtime
+        id: unsigned
+        uses: actions/upload-artifact@v4
+        with:
+          name: windows-unsigned-${{ github.run_id }}-${{ github.run_attempt }}
+          path: build/unsigned
+          if-no-files-found: error
+          retention-days: 1
+          compression-level: 0
+      - uses: actions/upload-artifact@v4
+        with:
+          name: php-windows-upstream
+          path: |
+            build/upstream.zip
+            windows-release.json
+          if-no-files-found: error
+
+  # The central policy only admits manual dispatches from the default branch;
+  # pull_request and scheduled runs keep vendor signatures instead.
+  sign:
+    name: Sign Windows runtime through the central service
+    needs: package
+    if: ${{ github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' }}
+    permissions:
+      contents: read
+      actions: read
+      id-token: write
+    uses: miyako/4d-windows-signing/.github/workflows/sign-windows.yml@d5bf2eced797e29542b7a97c59af03b404a5f57a
+    with:
+      unsigned-artifact-id: ${{ needs.package.outputs.artifact-id }}
+      unsigned-artifact-digest: ${{ needs.package.outputs.artifact-digest }}
+
+  distribute:
+    name: Distribute the tested Windows runtime
+    needs: [resolve, package, sign]
+    if: ${{ !cancelled() && needs.resolve.result == 'success' && needs.package.result == 'success' && (needs.sign.result == 'success' || needs.sign.result == 'skipped') }}
+    runs-on: windows-2025
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - uses: actions/download-artifact@v4
+        with:
+          name: php-windows-release-metadata
+      - name: Rebuild the pristine official distribution
+        run: python scripts/php-windows/package.py prepare --release windows-release.json --archive build/upstream.zip --output build/Windows
+      - name: Download the centrally signed runtime
+        if: ${{ needs.sign.result == 'success' }}
+        uses: actions/download-artifact@v4
+        with:
+          artifact-ids: ${{ needs.sign.outputs.signed-artifact-id }}
+          path: build/signed
+          merge-multiple: true
+      # Verifies the evidence binds this run, commit, and unsigned artifact;
+      # that the signed bytes match the rebuilt originals; that every signature
+      # carries the expected publisher, EKU, roots, and timestamp; then applies
+      # the signed files to the runtime tree.
+      - name: Verify and restore the centrally signed runtime
+        if: ${{ needs.sign.result == 'success' }}
+        run: >-
+          python scripts/php-windows/signing.py restore build/Windows build/signed scripts/php-windows/signing-files.txt
+          --service-workflow-ref "$env:SIGNING_SERVICE_REF"
+          --artifact-id "${{ needs.package.outputs.artifact-id }}"
+          --artifact-digest "${{ needs.package.outputs.artifact-digest }}"
+          --evidence-output build/signing-evidence.json
+      - name: Inspect runtime Authenticode signatures
+        run: ./scripts/php-windows/Verify-Authenticode.ps1 -RuntimeRoot build/Windows -Output build/windows-signatures.json
+      - name: Require valid signatures after central signing
+        if: ${{ needs.sign.result == 'success' }}
+        run: |
+          $records = Get-Content -LiteralPath build/windows-signatures.json -Raw | ConvertFrom-Json
+          $unsigned = @($records | Where-Object { $_.status -ne 'Valid' })
+          if ($unsigned.Count -gt 0) {
+              throw ('Centrally signed files lack a valid Authenticode signature: ' + (($unsigned | ForEach-Object { $_.path }) -join ', '))
+          }
+      - name: Refresh the runtime manifest
+        run: python scripts/php-windows/package.py remanifest build/Windows
       - name: Package with file hashes and signature provenance
         run: python scripts/php-windows/package.py archive build/Windows --signatures build/windows-signatures.json --output build/distribution
+      - name: Bundle the signing evidence
+        if: ${{ needs.sign.result == 'success' }}
+        run: Copy-Item -LiteralPath build/signing-evidence.json -Destination build/distribution/signing-evidence.json
       - name: Extract the final distribution
         env:
           PHP_VERSION: ${{ needs.resolve.outputs.version }}
@@ -96,17 +197,11 @@ jobs:
           path: |
             build/distribution/*.zip
             build/distribution/SHA256SUMS
-          if-no-files-found: error
-      - uses: actions/upload-artifact@v4
-        with:
-          name: php-windows-upstream
-          path: |
-            build/upstream.zip
-            windows-release.json
+            build/distribution/signing-evidence.json
           if-no-files-found: error
 
   release:
-    needs: [resolve, package]
+    needs: [resolve, distribute]
     if: ${{ github.event_name == 'workflow_dispatch' && inputs.publish == true }}
     runs-on: ubuntu-latest
     permissions:
@@ -125,4 +220,4 @@ jobs:
           (cd distribution && sha256sum --check SHA256SUMS)
           gh release create "php-runtime-windows-$PHP_VERSION-$GITHUB_RUN_ID" distribution/* \
             --target "$GITHUB_SHA" --latest=false --title "PHP $PHP_VERSION for Windows x64 NTS" \
-            --notes "Official Windows x64 non-thread-safe PHP, configured for CLI and 4D FastCGI. Upstream EXE/DLL contents and signatures are preserved; see the bundled Authenticode report, file hashes, and redistribution notices. No new Authenticode signing is performed."
+            --notes "Official Windows x64 non-thread-safe PHP, configured for CLI and 4D FastCGI. Every EXE and DLL is Authenticode-signed with the fourD-public Azure Trusted Signing profile and RFC 3161 timestamped; vendor signatures are replaced. signing-evidence.json records the per-file hashes and signing provenance, and the bundled Authenticode report and SHA256SUMS reflect the signed files."
