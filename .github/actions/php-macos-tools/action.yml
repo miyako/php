@@ -5,7 +5,13 @@ runs:
   steps:
     - shell: bash
       run: |
-        brew install autoconf automake bison cmake composer flex gperf libtool make nasm ninja pkgconf re2c xz
+        brew install autoconf automake bison cmake flex gperf libtool make nasm ninja pkgconf re2c xz
+        # composer pulls in php via Homebrew; Intel runners have no bottles for that
+        # chain, so it source-builds php/httpd and breaks when Apache purges a tarball.
+        # The Intel macOS images already provide php and composer.
+        if ! command -v php >/dev/null || ! command -v composer >/dev/null; then
+          brew install composer
+        fi
         echo "$(brew --prefix bison)/bin" >> "$GITHUB_PATH"
         echo "$(brew --prefix flex)/bin" >> "$GITHUB_PATH"
         echo "$(brew --prefix make)/libexec/gnubin" >> "$GITHUB_PATH"
