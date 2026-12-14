@@ -4,6 +4,14 @@ runs:
   using: composite
   steps:
     - shell: bash
+      env:
+        # Never upgrade or source-build unrelated preinstalled formulae (on Intel
+        # images, composer's php/httpd/net-snmp chain has no bottles and breaks
+        # whenever an upstream mirror is unavailable).
+        HOMEBREW_NO_AUTO_UPDATE: "1"
+        HOMEBREW_NO_INSTALLED_DEPENDENTS_CHECK: "1"
+        HOMEBREW_NO_INSTALL_UPGRADE: "1"
+        HOMEBREW_NO_INSTALL_CLEANUP: "1"
       run: |
         brew install autoconf automake bison cmake flex gperf libtool make nasm ninja pkgconf re2c xz
         # composer pulls in php via Homebrew; Intel runners have no bottles for that
