@@ -30,8 +30,10 @@ permissions:
   contents: read
 
 # Keep this pinned reference identical to the sign job's uses: below.
+# This SHA is the Entra flexible FIC-approved service pin; see
+# miyako/4d-windows-signing docs/enrollment.md.
 env:
-  SIGNING_SERVICE_REF: miyako/4d-windows-signing/.github/workflows/sign-windows.yml@d5bf2eced797e29542b7a97c59af03b404a5f57a
+  SIGNING_SERVICE_REF: miyako/4d-windows-signing/.github/workflows/sign-windows.yml@64b109de5473650452815bffe045dc2006abfaf4
 
 jobs:
   resolve:
@@ -117,7 +119,7 @@ jobs:
       contents: read
       actions: read
       id-token: write
-    uses: miyako/4d-windows-signing/.github/workflows/sign-windows.yml@d5bf2eced797e29542b7a97c59af03b404a5f57a
+    uses: miyako/4d-windows-signing/.github/workflows/sign-windows.yml@64b109de5473650452815bffe045dc2006abfaf4
     with:
       unsigned-artifact-id: ${{ needs.package.outputs.artifact-id }}
       unsigned-artifact-digest: ${{ needs.package.outputs.artifact-digest }}
