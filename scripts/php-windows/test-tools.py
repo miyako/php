@@ -474,7 +474,12 @@ class SigningTests(unittest.TestCase):
                     "miyako/4d-windows-signing/.github/workflows/sign-windows.yml@" + "b" * 40,
                     "456", "digest",
                 )
-        with patch.dict(os.environ, {k: v for k, v in self.environment().items() if k != "GITHUB_SHA"}):
+        env = self.environment()
+        del env["GITHUB_SHA"]
+        with patch.dict(os.environ, env):
+            # patch.dict only updates entries; remove the real runner variable
+            # so the required-variable check is actually exercised.
+            os.environ.pop("GITHUB_SHA", None)
             with self.assertRaisesRegex(signing.SigningError, "GITHUB_SHA"):
                 signing.run_binding(
                     "miyako/4d-windows-signing/.github/workflows/sign-windows.yml@" + "b" * 40,
