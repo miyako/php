@@ -208,7 +208,8 @@ def archive_runtime(directory, output, report):
         for path in sorted(directory.rglob("*")):
             if path.is_file():
                 archive.write(path, "Windows/" + path.relative_to(directory).as_posix())
-    (output / "SHA256SUMS").write_text(f"{digest(destination)}  {filename}\n")
+    # Force LF: the release job verifies this on Linux, where a CRLF filename breaks sha256sum --check.
+    (output / "SHA256SUMS").write_text(f"{digest(destination)}  {filename}\n", newline="\n")
     return destination
 
 
