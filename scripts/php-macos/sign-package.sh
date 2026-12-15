@@ -42,6 +42,17 @@ security import "$temporary/certificate.p12" -k "$keychain" \
     -P "$APPLE_DEVELOPER_ID_CERTIFICATE_PASSWORD" -T /usr/bin/codesign
 security set-key-partition-list -S apple-tool:,apple:,codesign: -s \
     -k "$KEYCHAIN_PASSWORD" "$keychain" > /dev/null
+# codesign --keychain still resolves the identity's private key and chain
+# through the user search list; delete-keychain removes it again on exit.
+searched=()
+while IFS= read -r entry; do
+    entry="${entry#"${entry%%[![:space:]]*}"}"
+    entry="${entry#\"}"
+    entry="${entry%\"}"
+    [[ -n "$entry" ]] && searched+=("$entry")
+done < <(security list-keychains -d user)
+security list-keychains -d user -s "$keychain" ${searched[@]+"${searched[@]}"}
+security find-identity -v -p codesigning "$keychain"
 
 for executable in php php-cgi; do
     codesign --force --sign "$CODESIGN_APPLE_ID" --keychain "$keychain" \
