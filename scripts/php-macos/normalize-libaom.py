@@ -9,6 +9,8 @@ from pathlib import Path
 import shutil
 import sys
 import tarfile
+import time
+import urllib.error
 import urllib.request
 
 
@@ -29,13 +31,28 @@ def normalize(source, target):
                         archive.addfile(normalized)
 
 
+def download(url, target, attempts=6):
+    """Gitiles intermittently answers 429/5xx for archive requests; back off and retry."""
+    for attempt in range(1, attempts + 1):
+        try:
+            with urllib.request.urlopen(url, timeout=120) as response, target.open("wb") as output:
+                shutil.copyfileobj(response, output)
+            return
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as error:
+            transient = not isinstance(error, urllib.error.HTTPError) or error.code == 429 or error.code >= 500
+            if not transient or attempt == attempts:
+                raise
+            delay = 15 * attempt
+            print(f"libaom download failed ({error}); retrying in {delay}s", file=sys.stderr)
+            time.sleep(delay)
+
+
 def main():
     profile = json.loads(Path(sys.argv[1]).read_text())["source_overrides"]["libaom"]
     output = Path(sys.argv[2])
     output.mkdir(parents=True, exist_ok=True)
     raw = output / "libaom-upstream.tar.gz"
-    with urllib.request.urlopen(profile["url"], timeout=120) as response, raw.open("wb") as target:
-        shutil.copyfileobj(response, target)
+    download(profile["url"], raw)
     spec = importlib.util.spec_from_file_location(
         "overrides", Path(__file__).with_name("verify-overrides.py")
     )
