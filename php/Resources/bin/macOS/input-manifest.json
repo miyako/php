@@ -1,0 +1,4902 @@
+{
+  ".agents/skills/staticphp-build-troubleshooting/SKILL.md": {
+    "mode": 420,
+    "sha256": "cc41686615deae4df3e634ca1032d71631ce0d2e9c8f1afdddd005c4d56cfa40"
+  },
+  ".agents/skills/staticphp-build-troubleshooting/agents/openai.yaml": {
+    "mode": 420,
+    "sha256": "5407c0ef90cf7470d720b46a3e3faedc3ddc6296ab1a42a18f6af16e452838ce"
+  },
+  ".agents/skills/staticphp-build-troubleshooting/references/log-triage.md": {
+    "mode": 420,
+    "sha256": "3314153a2e7acfb8375209ce5618b69b2c9a6a294c786876f405088c93c3dcaf"
+  },
+  ".agents/skills/staticphp-documentation-sync/SKILL.md": {
+    "mode": 420,
+    "sha256": "928e7af5545a7a2c79ae0e1775f89ce5ceab6f938c1e6830b0f494c1df42eed8"
+  },
+  ".agents/skills/staticphp-package-maintenance/SKILL.md": {
+    "mode": 420,
+    "sha256": "d562963492ebf8186c80b3c6983975d56a19124eeabc451a087878f75fb0e530"
+  },
+  ".agents/skills/staticphp-package-maintenance/agents/openai.yaml": {
+    "mode": 420,
+    "sha256": "a0e14dbb9ea2298014a186c950c3b634a521b2cad3645e84d6cf885f77cb42d5"
+  },
+  ".agents/skills/staticphp-package-maintenance/references/build-class-patterns.md": {
+    "mode": 420,
+    "sha256": "0a2bd17c4ee8c93dd68767e54b1c05b9155109dfb8a281643eadb48e17679744"
+  },
+  ".agents/skills/staticphp-package-maintenance/references/package-reference.md": {
+    "mode": 420,
+    "sha256": "33b19561fbb7ddb3d19eabcfe0fc70ad241b92cb67db762fc3b511ee8f2a4d7d"
+  },
+  ".editorconfig": {
+    "mode": 420,
+    "sha256": "a47b66a7bfeb4f2653d31eae04e69fe8f3e2da384fdd33c097c0a34ce6d58ec9"
+  },
+  ".git/FETCH_HEAD": {
+    "mode": 420,
+    "sha256": "9f86f4da714fea2a3c3c0e35d6dcfa1184be9eead04711ccd4a5f4c234c26bbb"
+  },
+  ".git/HEAD": {
+    "mode": 420,
+    "sha256": "87474e0ba15edbdbd200a03706716321a589af906851a8d2de0314db655dee5c"
+  },
+  ".git/config": {
+    "mode": 420,
+    "sha256": "ca7e471ccf4bc8c612431295924cc4e92d80a0719db6a2b5c94dcb47efc30664"
+  },
+  ".git/description": {
+    "mode": 420,
+    "sha256": "85ab6c163d43a17ea9cf7788308bca1466f1b0a8d1cc92e26e9bf63da4062aee"
+  },
+  ".git/hooks/applypatch-msg.sample": {
+    "mode": 493,
+    "sha256": "0223497a0b8b033aa58a3a521b8629869386cf7ab0e2f101963d328aa62193f7"
+  },
+  ".git/hooks/commit-msg.sample": {
+    "mode": 493,
+    "sha256": "efc1401b0e99d1ff51494d154d98b46c1e99059bcd8bf9f73cecde19fd3eb23b"
+  },
+  ".git/hooks/fsmonitor-watchman.sample": {
+    "mode": 493,
+    "sha256": "9159720099ad5595b8e66645cbfd47763c1e920f46e0b50ae75e642bbec57ef0"
+  },
+  ".git/hooks/post-update.sample": {
+    "mode": 493,
+    "sha256": "81765af2daef323061dcbc5e61fc16481cb74b3bac9ad8a174b186523586f6c5"
+  },
+  ".git/hooks/pre-applypatch.sample": {
+    "mode": 493,
+    "sha256": "e15c5b469ea3e0a695bea6f2c82bcf8e62821074939ddd85b77e0007ff165475"
+  },
+  ".git/hooks/pre-commit.sample": {
+    "mode": 493,
+    "sha256": "57185b7b9f05239d7ab52db045f5b89eb31348d7b2177eab214f5eb872e1971b"
+  },
+  ".git/hooks/pre-merge-commit.sample": {
+    "mode": 493,
+    "sha256": "d3825a70337940ebbd0a5c072984e13245920cdf8898bd225c8d27a6dfc9cb53"
+  },
+  ".git/hooks/pre-push.sample": {
+    "mode": 493,
+    "sha256": "ecce9c7e04d3f5dd9d8ada81753dd1d549a9634b26770042b58dda00217d086a"
+  },
+  ".git/hooks/pre-rebase.sample": {
+    "mode": 493,
+    "sha256": "4febce867790052338076f4e66cc47efb14879d18097d1d61c8261859eaaa7b3"
+  },
+  ".git/hooks/pre-receive.sample": {
+    "mode": 493,
+    "sha256": "a4c3d2b9c7bb3fd8d1441c31bd4ee71a595d66b44fcf49ddb310252320169989"
+  },
+  ".git/hooks/prepare-commit-msg.sample": {
+    "mode": 493,
+    "sha256": "e9ddcaa4189fddd25ed97fc8c789eca7b6ca16390b2392ae3276f0c8e1aa4619"
+  },
+  ".git/hooks/push-to-checkout.sample": {
+    "mode": 493,
+    "sha256": "a53d0741798b287c6dd7afa64aee473f305e65d3f49463bb9d7408ec3b12bf5f"
+  },
+  ".git/hooks/sendemail-validate.sample": {
+    "mode": 493,
+    "sha256": "44ebfc923dc5466bc009602f0ecf067b9c65459abfe8868ddc49b78e6ced7a92"
+  },
+  ".git/hooks/update.sample": {
+    "mode": 493,
+    "sha256": "8d5f2fa83e103cf08b57eaa67521df9194f45cbdbcb37da52ad586097a14d106"
+  },
+  ".git/index": {
+    "mode": 420,
+    "sha256": "e7f20b5f140d19cfd587529e13393772def76af9cb3f430eb61c4bcc13d9c2bd"
+  },
+  ".git/info/exclude": {
+    "mode": 420,
+    "sha256": "6671fe83b7a07c8932ee89164d1f2793b2318058eb8b98dc5c06ee0a5a3b0ec1"
+  },
+  ".git/logs/HEAD": {
+    "mode": 420,
+    "sha256": "98e032b7b4f1cda0285ac5228458f364f254fd1a7ee1d4d9f6e8910127289b19"
+  },
+  ".git/objects/pack/pack-7fad09914ec402d99064f6a472557f3b691e7458.idx": {
+    "mode": 292,
+    "sha256": "8b361d186ccfe49b86be29ce8f516f6514114cb56458aee99cab70a782a0cd44"
+  },
+  ".git/objects/pack/pack-7fad09914ec402d99064f6a472557f3b691e7458.pack": {
+    "mode": 292,
+    "sha256": "c108f175c137c72a963d49fba2dde246abcee12b1b3f6ef95fb9c6f745213018"
+  },
+  ".git/objects/pack/pack-7fad09914ec402d99064f6a472557f3b691e7458.rev": {
+    "mode": 292,
+    "sha256": "ed574b71eff3033914249ca30ccab547e32887b189c37ec4540d9bdfc03a4ac7"
+  },
+  ".git/shallow": {
+    "mode": 420,
+    "sha256": "87474e0ba15edbdbd200a03706716321a589af906851a8d2de0314db655dee5c"
+  },
+  ".gitattributes": {
+    "mode": 420,
+    "sha256": "23a4465cc51b3b8f97f89e7dfd815ff6a44827b0f587bdfa0f901e7434cf8e85"
+  },
+  ".github/FUNDING.yml": {
+    "mode": 420,
+    "sha256": "4030bc45e9131d4c13c89f85d0b2b1fb36236f989810089a2939e1a7cda337a4"
+  },
+  ".github/ISSUE_TEMPLATE/bug_report.md": {
+    "mode": 420,
+    "sha256": "29c240c0b4a4b7135feffaf0a3d484362f3ee132d2ba041ac0ec632deacbd712"
+  },
+  ".github/ISSUE_TEMPLATE/feature_request.md": {
+    "mode": 420,
+    "sha256": "135b4a48a491ff67e1f9ae49c79001d0f209f12e77100663fc3402b91d7efe6d"
+  },
+  ".github/ISSUE_TEMPLATE/something-want-to-know.md": {
+    "mode": 420,
+    "sha256": "444660f04feaf001c81e844c5c9379301ebafb18a7756305cab9b3158d3f9e6f"
+  },
+  ".github/copilot-instructions.md": {
+    "mode": 420,
+    "sha256": "34224f46c57b5b1e1358ca4b74bae34c5be86cdbd93b6e619c7b5c42c1b0ac1f"
+  },
+  ".github/pull_request_template.md": {
+    "mode": 420,
+    "sha256": "55c33970c0dd6c46cc2424cae0643425a08a08dfe75a217743e40bd828593b9b"
+  },
+  ".github/workflows/build-unix.yml": {
+    "mode": 420,
+    "sha256": "edb42e1af651b29f320fcfbc42e5e7007a283137cb5247de6b0866d04eca2be3"
+  },
+  ".github/workflows/build-windows-x86_64.yml": {
+    "mode": 420,
+    "sha256": "8b36e84c439bc785bcb162faef2e80cfdc9cf7cd93e44952df4db6692d76a16c"
+  },
+  ".github/workflows/ext-matrix-tests.yml": {
+    "mode": 420,
+    "sha256": "9676d30c3d93b23642bd5086864585cbd28e9ed94ef58bd850d2e308afe377d5"
+  },
+  ".github/workflows/post-test-bot-comment.yml": {
+    "mode": 420,
+    "sha256": "697532dc96732b303dd58828dc4f9249f938aab1fe8bbb68b80e9595ccfa7918"
+  },
+  ".github/workflows/release-build.yml": {
+    "mode": 420,
+    "sha256": "1d44ad9edb2b3396d59950f594ef758f9aff5917801c7af4fa87620faf4327c2"
+  },
+  ".github/workflows/tests.yml": {
+    "mode": 420,
+    "sha256": "206633050bce0802b0fed4394125dc0083b3a708fb49178ac5c2744f2b18be70"
+  },
+  ".github/workflows/vitepress-deploy.yml": {
+    "mode": 420,
+    "sha256": "60d38bbbfd6598551fe916a4e157b898f8b4ab9a34ee55bdb72397e2972f4659"
+  },
+  ".gitignore": {
+    "mode": 420,
+    "sha256": "e4f05862e7fb2ff1efcc6b51227e25da50240cd3a83e5b0e251a695b949210ba"
+  },
+  ".php-cs-fixer.php": {
+    "mode": 420,
+    "sha256": "cfa3a4120d004e1f29c0764c2858d0c21209e5de0f52a8d2b5798f97ab7ddbab"
+  },
+  "AGENTS.md": {
+    "mode": 420,
+    "sha256": "223bbc2b20c0e7b3bb95bf44ee74a0ee61dc9ffe4922d2b8bde65c3bafe8e3ac"
+  },
+  "LICENSE": {
+    "mode": 420,
+    "sha256": "feb73706d9700944d2522ee064283e4cb96fe73a337125b9b3952952f15724d0"
+  },
+  "README-zh.md": {
+    "mode": 493,
+    "sha256": "9e3abc1240f23a54b7fa17637caeb19054efa98696448c9f0df3857843633b04"
+  },
+  "README.md": {
+    "mode": 493,
+    "sha256": "5452878e9a72c6ffa88fb4d8ab8ed88e60b2c0ce54de78dc047f64dd73459649"
+  },
+  "bin/docker-entrypoint.sh": {
+    "mode": 420,
+    "sha256": "db89d5e8b74aad9d41e2984014bacc3145cdd25be03cce08ac656fe8c099bc5b"
+  },
+  "bin/setup-runtime": {
+    "mode": 493,
+    "sha256": "f35ebab404a537c9d5af201dca6c69577d3048abbad17095abc91553683a5230"
+  },
+  "bin/setup-runtime.ps1": {
+    "mode": 420,
+    "sha256": "d131539b5cb5e366280cd5668b5227a7edf60a3cce4a6b606b7ab89a63bb0b0b"
+  },
+  "bin/spc": {
+    "mode": 493,
+    "sha256": "5503f0d676685d87a26a8b24ad9ee214c807b1ef27967676d661aae5cbd24364"
+  },
+  "bin/spc-alpine-docker": {
+    "mode": 493,
+    "sha256": "24919d52625abe5296e3dbea7a187ed4cd365f43ed0728e9bb05c8ece840ea15"
+  },
+  "bin/spc-debug": {
+    "mode": 493,
+    "sha256": "1d0828387509a936e1ebfabf4b83cdd7f67bbdc70cd806cd071a7052c6360daf"
+  },
+  "bin/spc-debug.ps1": {
+    "mode": 420,
+    "sha256": "d37100ada03e48ff03a31d31a824b8df3d52501007ea1967d3938bacc8ead4f7"
+  },
+  "bin/spc.ps1": {
+    "mode": 420,
+    "sha256": "a79e92cd9bc1f7603c43e346d49bf0098152e6daedca7c3dab5a1f77a2260970"
+  },
+  "box.json": {
+    "mode": 420,
+    "sha256": "1affc8d230d3e7d86a3d2e819323fd9af0823f8a92ed1d7ef31b89ad7391a3ca"
+  },
+  "captainhook.json": {
+    "mode": 420,
+    "sha256": "044e84a147befbcb3fc39b240a3e47fb8f8d822af1b9da6c343849bcd449d324"
+  },
+  "composer.json": {
+    "mode": 420,
+    "sha256": "7b2bc54c9f84b8e13dc6a4e7adc270c5a1957313e9ed3b4179b2d55ad2ad83b5"
+  },
+  "composer.lock": {
+    "mode": 420,
+    "sha256": "dfd89d492a270f5087ed4ad67a550b8fe8cb430f7f6f79dedde7de71685c2c3d"
+  },
+  "config/artifact/glfw.yml": {
+    "mode": 420,
+    "sha256": "362d76b6634a10e5c82b06af9d15fcbdb56230415ff06b1f149aced49cb39e8e"
+  },
+  "config/artifact/musl-wrapper.yml": {
+    "mode": 420,
+    "sha256": "28e4ecf18f38be4763a90ad732950e976ca9becf4d6fec7adf158a31e945d5ba"
+  },
+  "config/artifact/ncurses.yml": {
+    "mode": 420,
+    "sha256": "ba73e32ca29cb93833249b6598804a2c7756f7c8425147e8a73b0e1c7522a2b5"
+  },
+  "config/artifact/php-src.yml": {
+    "mode": 420,
+    "sha256": "6529879cf0ae19269fc4fee54ccb73474713ce6cdd69d7467db37d6cfd5fc483"
+  },
+  "config/env.ini": {
+    "mode": 420,
+    "sha256": "fa732d11a45e514a142e5f5c4acf57ad4b6362022ceb8a3e6067b6098c9586e7"
+  },
+  "config/pkg/ext/builtin-extensions.yml": {
+    "mode": 420,
+    "sha256": "da7a4236ae3380e096d2b23d2ecb09c10153a968b4496f360533ccbf6b4a6779"
+  },
+  "config/pkg/ext/ext-amqp.yml": {
+    "mode": 420,
+    "sha256": "7c77bc3fef56212eeed2813e2fc1e2dd80b2e4322fa8065e7e27b1ec09a76af3"
+  },
+  "config/pkg/ext/ext-apcu.yml": {
+    "mode": 420,
+    "sha256": "4f0405530f5e5e9940ff619f60ded6d48d89ed927973b6a5c6b2783a782a5e6d"
+  },
+  "config/pkg/ext/ext-ast.yml": {
+    "mode": 420,
+    "sha256": "1d7600371940826c62792038067900541e95997b07548601b5aafcc0ceabc4dc"
+  },
+  "config/pkg/ext/ext-brotli.yml": {
+    "mode": 420,
+    "sha256": "2671d0439e1bc8c3f77fbed0218d9d7970ced3c0391367eb6a469eccb94bd023"
+  },
+  "config/pkg/ext/ext-clickhouse.yml": {
+    "mode": 420,
+    "sha256": "e19bf3c17c9bba4cdcb884fc43cb7fde5a8b91d0049f32fb354e78362e12f475"
+  },
+  "config/pkg/ext/ext-decimal.yml": {
+    "mode": 420,
+    "sha256": "83a97539f41332cca651b4e0639bc90a83c0f49b81949fc51eec8dd79f3ac11b"
+  },
+  "config/pkg/ext/ext-deepclone.yml": {
+    "mode": 420,
+    "sha256": "5483a574f834667d0cfcd2fecac8835c1e4b665fb16ae695bca345d4b2657fad"
+  },
+  "config/pkg/ext/ext-dio.yml": {
+    "mode": 420,
+    "sha256": "dbaa1e901fcf7cc7751230b5087708be378c5002ac59e3a0f992a113bedcfabe"
+  },
+  "config/pkg/ext/ext-ds.yml": {
+    "mode": 420,
+    "sha256": "4177ed164340d14fd73e417a2784fb7698270adf44f8c13fdbe7f26c4d0b5042"
+  },
+  "config/pkg/ext/ext-ev.yml": {
+    "mode": 420,
+    "sha256": "8bea79c432fd4814cf27216bb4521c2e94cddf70142ef49c9332f61e92b2a58f"
+  },
+  "config/pkg/ext/ext-event.yml": {
+    "mode": 420,
+    "sha256": "f0c85795b236dd6b5e4c9c88e61de4e9ff7a75c6411746b6b615b32caa609fc2"
+  },
+  "config/pkg/ext/ext-excimer.yml": {
+    "mode": 420,
+    "sha256": "c1194d8215a802b6b0be3d5ba78746ca47a5e30c14b97c4a1b89bc40e51bdaa8"
+  },
+  "config/pkg/ext/ext-fastchart.yml": {
+    "mode": 420,
+    "sha256": "3fc47f7eb381ccd85520b9e89e5ad66d420e9c27cf44fed8cc5afd759b1735f0"
+  },
+  "config/pkg/ext/ext-fastjson.yml": {
+    "mode": 420,
+    "sha256": "ac87609a68d631eee007cddcc0f4b611a29b7b1a58ec19df711483c54c56556e"
+  },
+  "config/pkg/ext/ext-gearman.yml": {
+    "mode": 420,
+    "sha256": "0fb0908ca40979f3af1e734130d9e592dbb22ccd3fff3e603fe43b67095d15bd"
+  },
+  "config/pkg/ext/ext-glfw.yml": {
+    "mode": 420,
+    "sha256": "edb0d36c38e25d5b145b4656af968dd695272b3a7aed823fbe8d2830cef78acd"
+  },
+  "config/pkg/ext/ext-gmssl.yml": {
+    "mode": 420,
+    "sha256": "2f330d5e75e46906814009c706e802e064f2e825f6af218985b274eefa72bd62"
+  },
+  "config/pkg/ext/ext-grpc.yml": {
+    "mode": 420,
+    "sha256": "e204b17c5d5c599b2fdc37f1451205235735f7c5f4b53550c78cd1585412c6d6"
+  },
+  "config/pkg/ext/ext-http.yml": {
+    "mode": 420,
+    "sha256": "825b78c6196f399fbe63faefe5474d199d4f16b0320e7d0290f083eb87d8db21"
+  },
+  "config/pkg/ext/ext-igbinary.yml": {
+    "mode": 420,
+    "sha256": "74a408444ef40839b487cf184904221811815aafe08fdd87771f286ce2256015"
+  },
+  "config/pkg/ext/ext-imagick.yml": {
+    "mode": 420,
+    "sha256": "91a5a7a5c1f4babe5a39ff4cbda7aac125e5774dbdc73f7211af0e077f53f06d"
+  },
+  "config/pkg/ext/ext-imap.yml": {
+    "mode": 420,
+    "sha256": "df3a7fb1fa4e91d7b1f6d6bfd38a0b2d1f30e0ce4de89a1a16ba92aa456536b7"
+  },
+  "config/pkg/ext/ext-inotify.yml": {
+    "mode": 420,
+    "sha256": "e244801a76b4561b420294c462fdb0cfb46d3def5832cb3a374c2502d1777a67"
+  },
+  "config/pkg/ext/ext-lz4.yml": {
+    "mode": 420,
+    "sha256": "771533aa1d51961d2b23b4d03c52f9e2ff95edf9fe60ba16bc4d45a09c5f2b3c"
+  },
+  "config/pkg/ext/ext-maxminddb.yml": {
+    "mode": 420,
+    "sha256": "33c08ee304f40b721418d772b81bfd51a4cc9124f6d9294d53a56fb8193cc41f"
+  },
+  "config/pkg/ext/ext-memcache.yml": {
+    "mode": 420,
+    "sha256": "083a950b44e76f6c6253f39c98a1203f9cfd28506397b2df728a975521052872"
+  },
+  "config/pkg/ext/ext-memcached.yml": {
+    "mode": 420,
+    "sha256": "4e08b2aea443b92b5c26ee8e5c0c4eee2de32cf7d10c3a50646384864a357582"
+  },
+  "config/pkg/ext/ext-mongodb.yml": {
+    "mode": 420,
+    "sha256": "c3dc6fd5fea9e016288bbe64c5f96ebac75807848041d12d9aa84ca61a493908"
+  },
+  "config/pkg/ext/ext-msgpack.yml": {
+    "mode": 420,
+    "sha256": "03d1b1b11edce918ef479f1fcf29e7f812cc26521b3da5f7acb728c3a008da79"
+  },
+  "config/pkg/ext/ext-mysqlnd_ed25519.yml": {
+    "mode": 420,
+    "sha256": "6d98505a6234bf66663fe3f64686b75966e2773afbd9d3fcdf1cb08c8a325ff9"
+  },
+  "config/pkg/ext/ext-mysqlnd_parsec.yml": {
+    "mode": 420,
+    "sha256": "99d4b3e19492f9035ae5bfaf56952dbcebdfc6f699c35c759370328919279bc7"
+  },
+  "config/pkg/ext/ext-opentelemetry.yml": {
+    "mode": 420,
+    "sha256": "45813e173b26b023b9e7ba2e77471918a3f27dcc38edd726196fb5bfc8efd80f"
+  },
+  "config/pkg/ext/ext-parallel.yml": {
+    "mode": 420,
+    "sha256": "29408f6a6561a694a72dbe40f58404bc2b38656f7b6dd4e96ccf1886318f4fce"
+  },
+  "config/pkg/ext/ext-pcov.yml": {
+    "mode": 420,
+    "sha256": "c1a6313405e2ff1806e24d1ca1c646f02c6616666e37677a703c7e6099bbe7b4"
+  },
+  "config/pkg/ext/ext-pdo_sqlsrv.yml": {
+    "mode": 420,
+    "sha256": "740867bfdda791caa309d82c6c06940acbe00a3875349853f790fffe5520ed56"
+  },
+  "config/pkg/ext/ext-protobuf.yml": {
+    "mode": 420,
+    "sha256": "786c2bd237443b1a55986f7b304005c6fdf5016ecafb6fdbafc9d67e929311fc"
+  },
+  "config/pkg/ext/ext-raphf.yml": {
+    "mode": 420,
+    "sha256": "1c7bf0df745a44c6a095c26adbb95c9b76d68c6f672105b771e562cc616dbc11"
+  },
+  "config/pkg/ext/ext-rar.yml": {
+    "mode": 420,
+    "sha256": "c18c02622d5d9d1aae4653d0afb52175cc0d975972c0a83422f2eb5fbe5fd6a3"
+  },
+  "config/pkg/ext/ext-rdkafka.yml": {
+    "mode": 420,
+    "sha256": "663620e77426f050b0941e2229fabe55f4e65531170edd4f2af91ea09162f877"
+  },
+  "config/pkg/ext/ext-redis.yml": {
+    "mode": 420,
+    "sha256": "362536b528527f08133f81dc2b0e761ab3bc3ae98f2c6b40f5cb4434c4a96fe3"
+  },
+  "config/pkg/ext/ext-simdjson.yml": {
+    "mode": 420,
+    "sha256": "48604210e81fe96094b08da07b92f52704c57c660dc49436969d1cd5792bb491"
+  },
+  "config/pkg/ext/ext-snappy.yml": {
+    "mode": 420,
+    "sha256": "4ced99d2feecab53b56745973e8573400f4f9f598314ade8f531d22885d736ba"
+  },
+  "config/pkg/ext/ext-spx.yml": {
+    "mode": 420,
+    "sha256": "36a3e57e5c294227450cf93474aa0dfa57cf1c00268c5a5fe043f34877746710"
+  },
+  "config/pkg/ext/ext-sqlsrv.yml": {
+    "mode": 420,
+    "sha256": "93af03646a7c0e4a3ffbfe954b4f1af0b0c8dc51b431e4195261ebac65a1fb1c"
+  },
+  "config/pkg/ext/ext-ssh2.yml": {
+    "mode": 420,
+    "sha256": "0abd8f137c413ecd6ec409d3adf5e315c44617759b409462e5941387cd96bb53"
+  },
+  "config/pkg/ext/ext-swoole.yml": {
+    "mode": 420,
+    "sha256": "6b381e4871293a741a8042c4a01870b8e909d9ed49437f4fc122e73aa3a34553"
+  },
+  "config/pkg/ext/ext-swow.yml": {
+    "mode": 420,
+    "sha256": "3e934d65959e3b6df487fb0f25d84f7b03a6c3f57cb17d4eaa6cfcbca78e75ba"
+  },
+  "config/pkg/ext/ext-trader.yml": {
+    "mode": 420,
+    "sha256": "990f4ad206797479f952d848cd43690e8136ab4e8f570e4d21c26b92d5cedf89"
+  },
+  "config/pkg/ext/ext-uuid.yml": {
+    "mode": 420,
+    "sha256": "d1fb57be7b6dd0fadbaec7e4f675642e65a579b35c814fcab2899b7de0e51f08"
+  },
+  "config/pkg/ext/ext-uv.yml": {
+    "mode": 420,
+    "sha256": "70ce4fb2655b7837493b6b4a2891eb7dcf3389d4ac8a1aecc30655c8adaac9bf"
+  },
+  "config/pkg/ext/ext-xdebug.yml": {
+    "mode": 420,
+    "sha256": "576707bfc77e35486bfa9ade9abb01a117c4ed20cbb6a0cc97ba8bb3c628b134"
+  },
+  "config/pkg/ext/ext-xhprof.yml": {
+    "mode": 420,
+    "sha256": "577db035c275e2a97f2ffef161f3ddda0a3e38a7f99196c80c85f29370d19de1"
+  },
+  "config/pkg/ext/ext-xlswriter.yml": {
+    "mode": 420,
+    "sha256": "098b573434f9661033978ff7e9aa5e414d3ea5b889c801e58c8424a87345b3d4"
+  },
+  "config/pkg/ext/ext-xz.yml": {
+    "mode": 420,
+    "sha256": "0c6f972fb1b1a3f93354523417494b3a8eb94ceaab8bb7fd2a1f2732af78361a"
+  },
+  "config/pkg/ext/ext-yac.yml": {
+    "mode": 420,
+    "sha256": "48dfa37fd57356c4f964b2d4e5fdb6b0f5bdaaccf865e553014b5f840360bfbc"
+  },
+  "config/pkg/ext/ext-yaml.yml": {
+    "mode": 420,
+    "sha256": "7c6d9e6ed19ed5e3d56c225ada03ada3fb8040eee1a8a06f498fcfa6525d49e5"
+  },
+  "config/pkg/ext/ext-zip.yml": {
+    "mode": 420,
+    "sha256": "5e47b37500550398b290469e918aff45ccbde68ed1c1d7e18e5d5e3fb63f232f"
+  },
+  "config/pkg/ext/ext-zstd.yml": {
+    "mode": 420,
+    "sha256": "dcf96c7c3236c75c9932fb8e74ae036546332220dba7d33abe416337072204d7"
+  },
+  "config/pkg/lib/attr.yml": {
+    "mode": 420,
+    "sha256": "0967cd7496939e98460b1bd04fc65268a3b2d924d652b7b680b161a46551b970"
+  },
+  "config/pkg/lib/brotli.yml": {
+    "mode": 420,
+    "sha256": "1c98ea7033ab4c4ed7ac612831549f50973f18d671d87c503f07533dbe120ba1"
+  },
+  "config/pkg/lib/bzip2.yml": {
+    "mode": 420,
+    "sha256": "028f6bc3bae910326f83382f58190a3e0fe5dd54e540782fc2f34600d5b9ce32"
+  },
+  "config/pkg/lib/fastlz.yml": {
+    "mode": 420,
+    "sha256": "47244cd18c4b4564f11a6f37056185a6431cba6594ac94d0ab40b03655ccd87c"
+  },
+  "config/pkg/lib/freetype.yml": {
+    "mode": 420,
+    "sha256": "7ed17500b40d5db5be36be893e8bda7e01d3e5533610c6bb2d2583b1d6061ba6"
+  },
+  "config/pkg/lib/gettext-win.yml": {
+    "mode": 420,
+    "sha256": "8ba214716683a8012b029540c8c4ca08902ef05918e82662bbc70058204289de"
+  },
+  "config/pkg/lib/gettext.yml": {
+    "mode": 420,
+    "sha256": "00f53bab10a9b3e61c4092cba806a3d9980f98c1f51ad51654297da20d0d9aa8"
+  },
+  "config/pkg/lib/glfw.yml": {
+    "mode": 420,
+    "sha256": "261ff2cad0804c51c6154a5a982c9cdd026dfc378cb866473fa3a82fd626fb86"
+  },
+  "config/pkg/lib/gmp.yml": {
+    "mode": 420,
+    "sha256": "fdc2b3caefd8524a3bf641e55cc60ac8f6486bd266d699c620e052c50b30dff2"
+  },
+  "config/pkg/lib/gmssl.yml": {
+    "mode": 420,
+    "sha256": "ff32f6468cb859fb3ea1781a6e40a1be17d25c030de067fd3a4c7a2c8eedd6f2"
+  },
+  "config/pkg/lib/grpc.yml": {
+    "mode": 420,
+    "sha256": "8eabf43c967b2566af08e5a0550a542057d4248edd8f920d38165bc5f0081c9a"
+  },
+  "config/pkg/lib/icu.yml": {
+    "mode": 420,
+    "sha256": "001a014c13bd426fd59996467ae1fa8a59700de455ab8284ddc5826e4856ee1a"
+  },
+  "config/pkg/lib/idn2.yml": {
+    "mode": 420,
+    "sha256": "2adb3c4c110ac178ee578d878eeb78d4b03a7da7447ac22a6ba275ebdac0af09"
+  },
+  "config/pkg/lib/imagemagick.yml": {
+    "mode": 420,
+    "sha256": "0fd38229fb9a5d2927df3d83be8b442e20713cc99f101bf3f7bc82961ff7911b"
+  },
+  "config/pkg/lib/imap.yml": {
+    "mode": 420,
+    "sha256": "68389e597b9736241a9baa990255edd3efad979951703e959d62e7fd329bdddf"
+  },
+  "config/pkg/lib/jbig.yml": {
+    "mode": 420,
+    "sha256": "33cdeeac072e6082acc0e3dac0db3bdf0be1070125eaa7c6119c6d760a34820b"
+  },
+  "config/pkg/lib/krb5.yml": {
+    "mode": 420,
+    "sha256": "27fa18afca359482a60043ec0ec7d19e8431f5fa03097032ae22512e55b2343f"
+  },
+  "config/pkg/lib/lcms2.yml": {
+    "mode": 420,
+    "sha256": "934b352eb7f66e0840d91e790725603d1d216686329155a990b69a6e76e7c3f2"
+  },
+  "config/pkg/lib/ldap.yml": {
+    "mode": 420,
+    "sha256": "72207506507619ed8e4d411dcbf37cb457316747975bb606db1f0f1bb41ff811"
+  },
+  "config/pkg/lib/lerc.yml": {
+    "mode": 420,
+    "sha256": "c32d0aa1a640d57d758ad34bf81e71225c3dc99f0d86c6fd3a8cf55a9a39831e"
+  },
+  "config/pkg/lib/libacl.yml": {
+    "mode": 420,
+    "sha256": "43afa26cd70d1f8ed20e8d38b427a30a573a469f17eb758c3e05ffa0aade2ebc"
+  },
+  "config/pkg/lib/libaom.yml": {
+    "mode": 420,
+    "sha256": "50811a793694f4ebc79ffbdb7b334a35f9d46f1d9a6ac197f6b90bcc008645ae"
+  },
+  "config/pkg/lib/libargon2.yml": {
+    "mode": 420,
+    "sha256": "22bc794838a40501d97f5ae78ab65f07c7fb438cb1675461b87d0381dc698119"
+  },
+  "config/pkg/lib/libavif.yml": {
+    "mode": 420,
+    "sha256": "74d229f1607ef3b36bda7ece4a28e148ce4255cb6e50d395ab6176c40dabf516"
+  },
+  "config/pkg/lib/libcares.yml": {
+    "mode": 420,
+    "sha256": "abfe680a85d85963454ae22e8269c93d29987277c5aa8d6de23b78bc4b8821d8"
+  },
+  "config/pkg/lib/libde265.yml": {
+    "mode": 420,
+    "sha256": "320223aaa55002c5e44cbd995280b76bb335fdcc8988c53b8b9a291d82b6e928"
+  },
+  "config/pkg/lib/libedit.yml": {
+    "mode": 420,
+    "sha256": "018c44cc5916372bbc912e85654acd0843b118b0ac24800a910d6d2c229c8474"
+  },
+  "config/pkg/lib/libevent.yml": {
+    "mode": 420,
+    "sha256": "b03689a757ee1ef6f6d78993e931e4bae87f413e56bf0564fe92d0851174aca3"
+  },
+  "config/pkg/lib/libffi-win.yml": {
+    "mode": 420,
+    "sha256": "624a46cb92ce27b5f83eb4af5dad7c44532d76d2e99c7605f30ef853639b8c1f"
+  },
+  "config/pkg/lib/libffi.yml": {
+    "mode": 420,
+    "sha256": "8106160bc2fc15a5f5384c216b71af401572f33bf3679936ef6a6f52e3de3ad9"
+  },
+  "config/pkg/lib/libgearman.yml": {
+    "mode": 420,
+    "sha256": "7945643c6e51483e8a7198cecbfc8e89b85a41ece09ee222f241bb63422e19dc"
+  },
+  "config/pkg/lib/libheif.yml": {
+    "mode": 420,
+    "sha256": "23a669520a96b23c280e3d4ed15b65b60dd5ce344a6945ad036f6908ddf5cb44"
+  },
+  "config/pkg/lib/libiconv-win.yml": {
+    "mode": 420,
+    "sha256": "2c96bcd384bc12a7fec08a352be36e520b3b0befaaa507f1e087a678e7d956ef"
+  },
+  "config/pkg/lib/libiconv.yml": {
+    "mode": 420,
+    "sha256": "57b31ccf95b3d1d72955f7901f419776400adae234ba0fb31675350677fcc5c3"
+  },
+  "config/pkg/lib/libjpeg.yml": {
+    "mode": 420,
+    "sha256": "2d74c1050b739172def8c8855b956fa6991e1d9c76150a68573326b6e7bbd999"
+  },
+  "config/pkg/lib/libjxl.yml": {
+    "mode": 420,
+    "sha256": "ae9d4f609e4f17977284f3f3243aef4105644c4faac5f9518397eea2a6a3628b"
+  },
+  "config/pkg/lib/liblz4.yml": {
+    "mode": 420,
+    "sha256": "dad47c4437c02108f9f3614d795c41462fab455e3fd5a744f4ee63e695980915"
+  },
+  "config/pkg/lib/libmaxminddb.yml": {
+    "mode": 420,
+    "sha256": "51fe9ab0246d7e2a774abfc3bfe2ada4c552327a7b04ce64ed10dd12789287cf"
+  },
+  "config/pkg/lib/libmemcached.yml": {
+    "mode": 420,
+    "sha256": "f00bbdffc3eedf31cd0067a8af4ad79da68b8bcf7ef07d65ccacafcb3f1e4815"
+  },
+  "config/pkg/lib/libmpdec.yml": {
+    "mode": 420,
+    "sha256": "9cc0590707b48319b6ab7d2e549a9414f57e9b9516cb4522d9098940ef7bbb55"
+  },
+  "config/pkg/lib/libpng.yml": {
+    "mode": 420,
+    "sha256": "a34a887ef9ce76d31960044fec60df355b68ada006560da4406819c0a2de2fd7"
+  },
+  "config/pkg/lib/librabbitmq.yml": {
+    "mode": 420,
+    "sha256": "3e98bc21adf394ee9f852f0778b50b3090a9c3d135838979299d483a67386c72"
+  },
+  "config/pkg/lib/librdkafka.yml": {
+    "mode": 420,
+    "sha256": "401844225eb0eda26ac9f6cb03698c9d57c037a072c82decc7c57339c7cc9183"
+  },
+  "config/pkg/lib/libsodium.yml": {
+    "mode": 420,
+    "sha256": "958e54b3bbf85405698219b9bbf13bde492284796969ab7ece70341b8705c96d"
+  },
+  "config/pkg/lib/libssh2.yml": {
+    "mode": 420,
+    "sha256": "7f20c9efd560492fecf29e9c026ec620cedc30c8d55a5b486750ca3387f7e745"
+  },
+  "config/pkg/lib/libtiff.yml": {
+    "mode": 420,
+    "sha256": "c4626de5e6bb9b4d5e880784efd2323b4dfb9b62e4a9c5aa8f200f82b0e36771"
+  },
+  "config/pkg/lib/libunistring.yml": {
+    "mode": 420,
+    "sha256": "41cf2ceca422b016b04e639c2d13d45c777c3cefbba76b2bb0be339c2a2e0b3c"
+  },
+  "config/pkg/lib/liburing.yml": {
+    "mode": 420,
+    "sha256": "a0a7f86f89e554582063d7d940ffeb95f6a39e89b29a3638338da82f4de0be3d"
+  },
+  "config/pkg/lib/libuuid.yml": {
+    "mode": 420,
+    "sha256": "c2bb540adc427f0aaee016eeb1f9996935895a6169a5d534407f3f242fb0c324"
+  },
+  "config/pkg/lib/libuv.yml": {
+    "mode": 420,
+    "sha256": "4321db4438415161d36f33537b673feb8c0e663b1df48c4a83b28fb346d71a96"
+  },
+  "config/pkg/lib/libwebp.yml": {
+    "mode": 420,
+    "sha256": "62e47a0cf85c105a8e12aa122a83181bf0b4acffd23fc19bc662faa1b2106230"
+  },
+  "config/pkg/lib/libxml2.yml": {
+    "mode": 420,
+    "sha256": "1a7b423790e2c1a7394473f8852015dce574b25e133382e5c61e47c257354e41"
+  },
+  "config/pkg/lib/libxslt.yml": {
+    "mode": 420,
+    "sha256": "fc79766521fec16d6d174b9b8a5124dd1970db94ad6038e5294d34823670a973"
+  },
+  "config/pkg/lib/libyaml.yml": {
+    "mode": 420,
+    "sha256": "6d10849cc95ff3d06179e43bbfbb611c032c31796541082cecc265fd0836f10e"
+  },
+  "config/pkg/lib/libzip.yml": {
+    "mode": 420,
+    "sha256": "653d0e78e329f630672d5bd4853db2f93c83ac87225968c9db793f8087b5f855"
+  },
+  "config/pkg/lib/mimalloc.yml": {
+    "mode": 420,
+    "sha256": "e4a4322aad4b99e0832f2fd779299faf1fd13c94b294c90bf65d73fd6b115a96"
+  },
+  "config/pkg/lib/mpir.yml": {
+    "mode": 420,
+    "sha256": "b07e591907ed36697febacd06dd4c39722630e33ba81d527d85c7d148a98db9e"
+  },
+  "config/pkg/lib/ncurses.yml": {
+    "mode": 420,
+    "sha256": "db993e0fbdf3d4f5abdfb988343bb7bdcc3459841c04517326e022e8fab2277b"
+  },
+  "config/pkg/lib/net-snmp.yml": {
+    "mode": 420,
+    "sha256": "2c2cbd44cb86bb08cea8488c690e734052d8dcd5bb75d453121843b66da78e1f"
+  },
+  "config/pkg/lib/nghttp2.yml": {
+    "mode": 420,
+    "sha256": "82b4a7017029f912a2ab3e3d9581c656860004b4699b3b0b94358b59b77b15fa"
+  },
+  "config/pkg/lib/nghttp3.yml": {
+    "mode": 420,
+    "sha256": "fe6028e17ba0335589166661a2247399d720287851df0ec973e3d79c59084905"
+  },
+  "config/pkg/lib/ngtcp2.yml": {
+    "mode": 420,
+    "sha256": "91a01ecddf6f4329c7cae25103e6f3876fb9d4d20f8756b9729613795235cf19"
+  },
+  "config/pkg/lib/onig.yml": {
+    "mode": 420,
+    "sha256": "9dcee3db9de3694f8dec9866ee873e59dc4c01278ca067c58cdf73933a653d54"
+  },
+  "config/pkg/lib/openssl.yml": {
+    "mode": 420,
+    "sha256": "39fc99906feb6f26fd6fcde3244112a188158e73d2ce87e6e08a445f4f0df887"
+  },
+  "config/pkg/lib/postgresql.yml": {
+    "mode": 420,
+    "sha256": "4f63d9914d57226f219376d47c8d9bb6d89312342278862f8f86520bbd1f3b43"
+  },
+  "config/pkg/lib/pthreads4w.yml": {
+    "mode": 420,
+    "sha256": "f59b184e51b231e6d7daabd40ffbd879af6996c2b0a75c526ee15a7b981ebfcc"
+  },
+  "config/pkg/lib/qdbm.yml": {
+    "mode": 420,
+    "sha256": "b1b672294e643be940369ca4ab930a940058e22f7485979998815ef38728d9d6"
+  },
+  "config/pkg/lib/readline.yml": {
+    "mode": 420,
+    "sha256": "49a2c9e0d353e49bc97ea8beccde5aa72b5956dae17d9a42d5a234309dac64ad"
+  },
+  "config/pkg/lib/snappy.yml": {
+    "mode": 420,
+    "sha256": "6f258fd6c8636a37823251eee122c1f783ee0902f4b2e1cb089d118bc3ba624c"
+  },
+  "config/pkg/lib/sqlite.yml": {
+    "mode": 420,
+    "sha256": "7b3a845c815e32eb497ed012cf63ed0be9cc988e12038bdd3685c27eb079d6bb"
+  },
+  "config/pkg/lib/tidy.yml": {
+    "mode": 420,
+    "sha256": "0ddaa991418888ec6beeaf530f962d858f2c2fa2e85033bf0b5d751dd4833ed5"
+  },
+  "config/pkg/lib/unixodbc.yml": {
+    "mode": 420,
+    "sha256": "4c6b62e55e36ecebc62b8ff600f5fe32367a2e693df5a06064bf8c05b254d68e"
+  },
+  "config/pkg/lib/watcher.yml": {
+    "mode": 420,
+    "sha256": "6b65ae6f9a09f6f16959f3f1a520291ae460d3897d6f81350ca6f79438baf258"
+  },
+  "config/pkg/lib/wineditline.yml": {
+    "mode": 420,
+    "sha256": "b47bbb5b4ec8345744f5086cd5d91f7bb097d29df8179c7e9ae1d822d3025557"
+  },
+  "config/pkg/lib/xz.yml": {
+    "mode": 420,
+    "sha256": "a242599f430a69493aac82da7d3e8ade270c02c2dec97897628f25d1fbd253d6"
+  },
+  "config/pkg/lib/zlib.yml": {
+    "mode": 420,
+    "sha256": "a50e31cf9b3fb048574b876f3a63702d109c2b44c0abbf3d24b5f829783fc34d"
+  },
+  "config/pkg/lib/zstd.yml": {
+    "mode": 420,
+    "sha256": "3cf3589f0cc4b5272d6a21ef5c3263bd557eb8d476dbb1c3d1045765058900eb"
+  },
+  "config/pkg/target/curl.yml": {
+    "mode": 420,
+    "sha256": "b4513a15f0282c7301f158298f260d635b7472ca8ddd7c22eacb3b4c87a946e8"
+  },
+  "config/pkg/target/frankenphp.yml": {
+    "mode": 420,
+    "sha256": "c160a55fc58d5ef44cc3ee64036312c81028a8424f203e27f85105fcccfe2edb"
+  },
+  "config/pkg/target/htop.yml": {
+    "mode": 420,
+    "sha256": "24cc973285307844d9f711f690a72e52136036ba68d0a02a81fab38affd3b71a"
+  },
+  "config/pkg/target/llvm-compiler-rt.yml": {
+    "mode": 420,
+    "sha256": "60cdbac66d0825213f3896f47e2a524b08d295c12f447dd2e9b79a9ec5d5764b"
+  },
+  "config/pkg/target/msys2-build-essentials.yml": {
+    "mode": 420,
+    "sha256": "aa95459132466ef29da14ce4cc1876c7a231d8440ab79020abbf374877c448d0"
+  },
+  "config/pkg/target/musl-toolchain.yml": {
+    "mode": 420,
+    "sha256": "7ac286c8da53283e0c2d2474a33e1a6a9e474960e24a2e925d03f5d2e6d21637"
+  },
+  "config/pkg/target/php.yml": {
+    "mode": 420,
+    "sha256": "e94c5184e5eaed34ffb0312e3baafe17a765d8dac3800a4dc3462aff7db5d0ca"
+  },
+  "config/pkg/target/re2c.yml": {
+    "mode": 420,
+    "sha256": "2f50a7b9e11f1d739890c1bcb6f0181da85af95387b09361c42217186891f8a2"
+  },
+  "config/pkg/target/rust.yml": {
+    "mode": 420,
+    "sha256": "7d0f8775b12dcfd06143061abe93c8ada360acc5dd0189e32e2c66dec09f3cbe"
+  },
+  "config/pkg/tool/7za-win.yml": {
+    "mode": 420,
+    "sha256": "5e7c678ec69a36975c3b6c9b177952c6b8947fa1c3be904ffdb3f22c02a77975"
+  },
+  "config/pkg/tool/go-win.yml": {
+    "mode": 420,
+    "sha256": "d87cce059e2440c367eaf964afba3d410863c487d914d6641a6c5a8f3b67b8c5"
+  },
+  "config/pkg/tool/go-xcaddy.yml": {
+    "mode": 420,
+    "sha256": "c36e84d373a5e4512c2e9efa23dfb769ca8f752bb7912feac3dd279413782e66"
+  },
+  "config/pkg/tool/jom.yml": {
+    "mode": 420,
+    "sha256": "6692f5dd1d17ee2ea071951aa55f8f5b93d3e62e39e6d3787b0101131b80477e"
+  },
+  "config/pkg/tool/llvm-tools.yml": {
+    "mode": 420,
+    "sha256": "d2c2af9904383f3fae668a01dd2a867e3c7ad0d059d0984e833e7db7d6a80ff0"
+  },
+  "config/pkg/tool/meson.yml": {
+    "mode": 420,
+    "sha256": "0e234ad5a4e69dc804a22d5c6afaf81f0312f4ffaa58f79cc3fe011c44b159ab"
+  },
+  "config/pkg/tool/nasm.yml": {
+    "mode": 420,
+    "sha256": "ea67c88adf211e5e9774a3033929cd0dd36c584febd14d14d4d70aeab9592bb6"
+  },
+  "config/pkg/tool/ninja.yml": {
+    "mode": 420,
+    "sha256": "08c8a5746aa8fec58575c8885d14d6cff974f302ea3738cbbd7dc0020fda667b"
+  },
+  "config/pkg/tool/pkg-config.yml": {
+    "mode": 420,
+    "sha256": "91b5b95a330da1d49cec9950afdf04bae033cb46121c2d323f71b600f1117fc0"
+  },
+  "config/pkg/tool/protoc.yml": {
+    "mode": 420,
+    "sha256": "80f106ed8ea69b2678ceba0e28d293ae79313f17c17cf485386edfe040549b00"
+  },
+  "config/pkg/tool/python-win.yml": {
+    "mode": 420,
+    "sha256": "ca24f4b95495ea02eef35d7f5dd89274c00c42421bda94a9676d7676d9425034"
+  },
+  "config/pkg/tool/strawberry-perl.yml": {
+    "mode": 420,
+    "sha256": "aee7acb4ec5d124f521e4a5733e803f2caaf2ed8a01b63ba26c0e3549e955bc3"
+  },
+  "config/pkg/tool/upx.yml": {
+    "mode": 420,
+    "sha256": "deefba460e773649a637db3736f613a19fb7a44eeb973f88ebfa22ede3db6d12"
+  },
+  "config/pkg/tool/vswhere.yml": {
+    "mode": 420,
+    "sha256": "b26341389913d0d9a76265d369c60811deaa00843f40f1ae250fbaa8b7b6e741"
+  },
+  "config/pkg/tool/winflexbison.yml": {
+    "mode": 420,
+    "sha256": "e5787fcaa46a120afdad95e14df0f8b4ee0a046522b2e5abec3b859aa95a762c"
+  },
+  "config/pkg/tool/zig.yml": {
+    "mode": 420,
+    "sha256": "d746ad7089c828ab68f114c7e0e00256ad4e2c424a320d480db6780f17340c11"
+  },
+  "docs/.vitepress/components/CliGenerator.vue": {
+    "mode": 420,
+    "sha256": "d43dca42ec425f69e949bdead764939b0bfc0b2fd05c1a052aff720501b59ca7"
+  },
+  "docs/.vitepress/components/Contributors.vue": {
+    "mode": 420,
+    "sha256": "c1ee02d02e984c472df913f2306a4f6b9350b98bad325e08b0597819728a58ad"
+  },
+  "docs/.vitepress/components/DependencyUtil.js": {
+    "mode": 420,
+    "sha256": "877feb16dd63a833db80dd79972c62e62be8da8e7abe557185af4120a5bbf998"
+  },
+  "docs/.vitepress/components/DepsMap.vue": {
+    "mode": 420,
+    "sha256": "ca131fef7be5f3dc998e4747982cb971b5ed7329dbe09b2cf4fb9bcdae5e4d06"
+  },
+  "docs/.vitepress/components/SearchTable.vue": {
+    "mode": 420,
+    "sha256": "fdf8d1df9893fcfd62655ab77bfa7b09a5ad534fa9cdeea0fdd2a94e2fed1575"
+  },
+  "docs/.vitepress/config.ts": {
+    "mode": 420,
+    "sha256": "42fdb81383baa16189a39281b7a9b225a79c694e5fc80ba114396f5780038d2c"
+  },
+  "docs/.vitepress/deps-map.data.js": {
+    "mode": 420,
+    "sha256": "a22594bb9bc79aec73a9c7af13e1f679f557c60c9e7d32d239a9c91cdc2d3706"
+  },
+  "docs/.vitepress/extensions.data.js": {
+    "mode": 420,
+    "sha256": "f5f81b1e1d0273b4f6edfeb7ebc6c9c587fa8389ebf5d7db3656547dc4c6f874"
+  },
+  "docs/.vitepress/gen-meta.js": {
+    "mode": 420,
+    "sha256": "f5255eb1973f097ffe6a9bbd10029c6008e35d94ef87f01e754da476c82474bc"
+  },
+  "docs/.vitepress/sidebar.en.ts": {
+    "mode": 420,
+    "sha256": "0d831367433f700bd494562b1ee1b6370ed2f317d40e57ddfa621a7d60a4c654"
+  },
+  "docs/.vitepress/sidebar.zh.ts": {
+    "mode": 420,
+    "sha256": "3dd7d3fc47bc7227d6634a702baefa8ff92228cf797fd3b6c7c8985fdb20a77d"
+  },
+  "docs/.vitepress/theme/index.ts": {
+    "mode": 420,
+    "sha256": "81b78ef12e0e7b49112c2c20b3c2e496fcb84ad949058f7448a380413a6db0c6"
+  },
+  "docs/.vitepress/theme/style.css": {
+    "mode": 420,
+    "sha256": "c1c94d77b6e268f87fb1c1894850808dfb6062d993b10f755815e69a0fc06c52"
+  },
+  "docs/deps-craft-yml.md": {
+    "mode": 420,
+    "sha256": "e34c8c46ec2b55213ac85bffdd938189fe8096c6cd371a7fabf97baf0615a280"
+  },
+  "docs/en/contributing/index.md": {
+    "mode": 420,
+    "sha256": "8a4786d70c7b832cca9c48adfe6738f2a3ef696d0f40663b374db6f27fbd058c"
+  },
+  "docs/en/develop/artifact-model.md": {
+    "mode": 420,
+    "sha256": "e078c314b8898cc6ad02dbe8a377d8e04753d9ca821d3459cc18b86482d86f45"
+  },
+  "docs/en/develop/build-lifecycle.md": {
+    "mode": 420,
+    "sha256": "eb54f8c448ea322b4f29d24195546bf6bdef7287714dbd4f36aeeb371d4a599c"
+  },
+  "docs/en/develop/craft-yml.md": {
+    "mode": 420,
+    "sha256": "6e24dc8ca65a18123779930cc7c65ce95d4cec4e6e51c3b527d3087e639bbb99"
+  },
+  "docs/en/develop/doctor-module.md": {
+    "mode": 420,
+    "sha256": "c41a457839500cff30c4567f04f6f4e38a263f5c9c5a93eff34c107b1479f7a2"
+  },
+  "docs/en/develop/extending/annotations.md": {
+    "mode": 420,
+    "sha256": "887833c509255c532145c214b7f392677fcf8d19087b08b5b5c343d02357b5a5"
+  },
+  "docs/en/develop/extending/custom-artifact.md": {
+    "mode": 420,
+    "sha256": "04ef33aaeb4133665ced5bf075475f7dff3b289b532ec0bc2b204d6f224a05ef"
+  },
+  "docs/en/develop/extending/dependency-injection.md": {
+    "mode": 420,
+    "sha256": "3bf4d1de29d38d5ab091d5d5b313078b36c5da2711cb639295c155956545e919"
+  },
+  "docs/en/develop/extending/index.md": {
+    "mode": 420,
+    "sha256": "c076706278ca78cffc1b703b1907ca7ddab82e5ac7968a1006d2ea528b64dc27"
+  },
+  "docs/en/develop/extending/lifecycle-hooks.md": {
+    "mode": 420,
+    "sha256": "2f2094b928bc562ab8cf9cab9ebdb386b32f9e810e8d4200dc28372ab77e2cbf"
+  },
+  "docs/en/develop/extending/package-classes.md": {
+    "mode": 420,
+    "sha256": "0b2ac02f3f349ee207291ddec882eb5683ea8188960bd8be41110aeec5ae9df0"
+  },
+  "docs/en/develop/index.md": {
+    "mode": 420,
+    "sha256": "6b0c548c3359e8216172fd1db5347cb2695850fa40ae7e564df71f5ad74669d2"
+  },
+  "docs/en/develop/package-model.md": {
+    "mode": 420,
+    "sha256": "3e1b5238654ac38e0375a02e4639300d6f9735bf7fb97167a3492d8bc664c778"
+  },
+  "docs/en/develop/performance.md": {
+    "mode": 420,
+    "sha256": "ad8bfb6ddddac1f99d0549923f8ecf5d3495f7680e8af73ca528631cc6d2d146"
+  },
+  "docs/en/develop/php-src-changes.md": {
+    "mode": 420,
+    "sha256": "a524cc27e2043589af8c867e56035926508036f0c0cc5f0386d56e028a55d35f"
+  },
+  "docs/en/develop/registry.md": {
+    "mode": 420,
+    "sha256": "1bb7e5347a26ae093a015f7ae9917728f217ac880d3d630b07cfce8c2c6c6834"
+  },
+  "docs/en/develop/structure.md": {
+    "mode": 420,
+    "sha256": "b3c7858b70e9acca068621f45c4f498970bd45380e629f2f3fadc7342216a12e"
+  },
+  "docs/en/develop/system-build-tools.md": {
+    "mode": 420,
+    "sha256": "660a5774228becea0dde9c5946228fed58bb5e73e907255d022e6d5e91643fc4"
+  },
+  "docs/en/faq/index.md": {
+    "mode": 420,
+    "sha256": "afb680164d7b0c415d1ce43d9de771c24e5002d2d4ab58e6806e12ca56af8821"
+  },
+  "docs/en/guide/cli-generator.md": {
+    "mode": 420,
+    "sha256": "a374c8c08bd8b0a421e53fba883fed70a1b4f6ba48056b249c55f4c9d8bcd485"
+  },
+  "docs/en/guide/cli-reference.md": {
+    "mode": 420,
+    "sha256": "00bd3e98c34aa40ef0a288b6c9e5ae3970a63dc4ac3bcd3d5781c0acedbe0e9e"
+  },
+  "docs/en/guide/deps-map.md": {
+    "mode": 420,
+    "sha256": "aeaadfbeaf2cdc53d9e096d68879e04d8c95d167648cd25d19ef85d25c341334"
+  },
+  "docs/en/guide/env-vars.md": {
+    "mode": 420,
+    "sha256": "ff9d821e4b6c3bf349b5924d3f963b4dc7e5992ca29c952f27801d6d0007ebba"
+  },
+  "docs/en/guide/extension-notes.md": {
+    "mode": 420,
+    "sha256": "27e8b1c098086ee6950ecc33544801ca35e2239f5e31a7933ee813540675269c"
+  },
+  "docs/en/guide/extensions.md": {
+    "mode": 420,
+    "sha256": "36254a0b567f4d19bcc3da3d13143483a9669b1f48d124fba0e303eb09d59b28"
+  },
+  "docs/en/guide/first-build.md": {
+    "mode": 420,
+    "sha256": "112b5d035c66e6785e7ccd2e51120dfe90f2fd837f7d92d34bd7783422815231"
+  },
+  "docs/en/guide/index.md": {
+    "mode": 420,
+    "sha256": "a14fde3005b83767ab51ab58f79319df9952cad8fd813317d3d39c4d803815cf"
+  },
+  "docs/en/guide/installation.md": {
+    "mode": 420,
+    "sha256": "477ff7da35a068017e39415819b6cffa0303911f1f046384f6238a25a8ca27d8"
+  },
+  "docs/en/guide/migrate-from-v2.md": {
+    "mode": 420,
+    "sha256": "ef352b1d72a91418581c2cb3c44c40bc4613afa3e651cdf481d77763433297bc"
+  },
+  "docs/en/guide/sapi-reference.md": {
+    "mode": 420,
+    "sha256": "76d2a5553b880d130e97e4f953e7509d9e380982395449065ac0bc20b9864472"
+  },
+  "docs/en/guide/troubleshooting.md": {
+    "mode": 420,
+    "sha256": "fd055129e3ff4986da91cce4b1bd3b99713ab6b94faba9f2d09c94fc933f81e7"
+  },
+  "docs/en/index.md": {
+    "mode": 420,
+    "sha256": "2f9b9a15332c6cbb281f64641441c58686cb54bea779f4908e189d468ad96e0a"
+  },
+  "docs/index.md": {
+    "mode": 420,
+    "sha256": "d421e5a6c62ac0ebcbf24a6c7b59ddf37b8e5ed8b9d02812349fd44279047718"
+  },
+  "docs/public/CNAME": {
+    "mode": 420,
+    "sha256": "f0c0af1214c7b4d8b05283af5e4d70f6e8cc1197f0a2c9468d672147f6401f9d"
+  },
+  "docs/public/images/beyondcode-seeklogo.png": {
+    "mode": 420,
+    "sha256": "eb89d6e3237230a5d198ba0a0f75d4223e3d631e040ac2e7455105e87a34d554"
+  },
+  "docs/public/images/jetbrains-logo.svg": {
+    "mode": 420,
+    "sha256": "35a8069078a8d2d3c02205eda4fe994f114e04461884852fac96a54a83894693"
+  },
+  "docs/public/images/nativephp-logo.svg": {
+    "mode": 420,
+    "sha256": "039b9bb67eb2865d641330d76ad731b466b834675c7bc66ab39ccaeb67a7bb33"
+  },
+  "docs/public/images/static-php_nobg.png": {
+    "mode": 420,
+    "sha256": "eec6382edda1209683cbe9dd01d1163cd007feebd1a76763d92489c35c4a10a6"
+  },
+  "docs/zh/contributing/index.md": {
+    "mode": 420,
+    "sha256": "3629f1c050446a7768c949881c4fdd19c9bd01a1b3c85080bedd941c2fa7aff3"
+  },
+  "docs/zh/develop/artifact-model.md": {
+    "mode": 420,
+    "sha256": "c56ecc77c1d4142d5c99120f3cb43284d8b78f37d81b20c422667a367cb4e76d"
+  },
+  "docs/zh/develop/build-lifecycle.md": {
+    "mode": 420,
+    "sha256": "a50200d1aee03172d382b6cbc0b43cfe4a5d40f9b209524ab648fae9ad41cbac"
+  },
+  "docs/zh/develop/craft-yml.md": {
+    "mode": 420,
+    "sha256": "fb1329f077bdd4650c30bd81a1c05c01040818b645f5d6ea3b14df4b4a20f58e"
+  },
+  "docs/zh/develop/doctor-module.md": {
+    "mode": 420,
+    "sha256": "1332718878e3b7f15696103c6feafa433c6b5a53cf7b6c772b3a564a64efe622"
+  },
+  "docs/zh/develop/extending/annotations.md": {
+    "mode": 420,
+    "sha256": "293bd181e6827722753dcc15a724fa645435492a044239d6f9dffd8d4045331d"
+  },
+  "docs/zh/develop/extending/custom-artifact.md": {
+    "mode": 420,
+    "sha256": "6cae477a9bfccb382e394b423f5796931b3b97802d3dc0ea3fc53149fa7d5b6d"
+  },
+  "docs/zh/develop/extending/dependency-injection.md": {
+    "mode": 420,
+    "sha256": "cd0404ace8e9b36236f8e590b56db609af95d034f372040f52caca73d8caeb64"
+  },
+  "docs/zh/develop/extending/index.md": {
+    "mode": 420,
+    "sha256": "918713ff947ca0091cc59778316ae1f949093a54774a199f9fe9bbe405aa6770"
+  },
+  "docs/zh/develop/extending/lifecycle-hooks.md": {
+    "mode": 420,
+    "sha256": "2ada207f715c307d2fdce4fd9bccdb107e6d4b02bc1d78b16ce0b86252b29740"
+  },
+  "docs/zh/develop/extending/package-classes.md": {
+    "mode": 420,
+    "sha256": "0902a7d23bbed37c8524adeb3e8cd059dec5b1048473936359f3f5bfc8b8df4c"
+  },
+  "docs/zh/develop/index.md": {
+    "mode": 420,
+    "sha256": "82cb5b7637a79b158eddc856ee2efd32cf6bac8a3ebfe01d5e909b69d2b81ef8"
+  },
+  "docs/zh/develop/package-model.md": {
+    "mode": 420,
+    "sha256": "56ebf72dd9d2476b55877a7ce9837d75c424b52b98ffa77aa0c403bfc2ab551a"
+  },
+  "docs/zh/develop/performance.md": {
+    "mode": 420,
+    "sha256": "72409e69235bbe5239ced64f728463565119123d9f07bbbf92a9f76c62a1ee1e"
+  },
+  "docs/zh/develop/php-src-changes.md": {
+    "mode": 420,
+    "sha256": "ea32ab49a82761fdc1a8bf192de4492a00da410c0ebf7f290bc33c311199f963"
+  },
+  "docs/zh/develop/registry.md": {
+    "mode": 420,
+    "sha256": "cbe8041a0dce5ae9abbe8e3ed572fd992c78a3507dcfc305d085ea0c47da380d"
+  },
+  "docs/zh/develop/structure.md": {
+    "mode": 420,
+    "sha256": "fd46ebd6648c4feac4fb2ac2c1dac28e651bda3995e0a35b60d315614a8c663b"
+  },
+  "docs/zh/develop/system-build-tools.md": {
+    "mode": 420,
+    "sha256": "c0ae7e2a0a0d140c1f8f3c96bee7ee456b49a885c74528567cd2c53671b6bc0c"
+  },
+  "docs/zh/faq/index.md": {
+    "mode": 420,
+    "sha256": "b23472d8d0657354b13fffaa4f970f6aa479c91880f04171e56bfa6608fce219"
+  },
+  "docs/zh/guide/cli-generator.md": {
+    "mode": 420,
+    "sha256": "1b09b027b6ab10a94fa8212b13774804ed87da93208ecb8fe907e06c9847fdbd"
+  },
+  "docs/zh/guide/cli-reference.md": {
+    "mode": 420,
+    "sha256": "793c29e6bedf79aa5ddd0892b7f26b382342ae6ab149f3c5eee0cd1935382300"
+  },
+  "docs/zh/guide/deps-map.md": {
+    "mode": 420,
+    "sha256": "b9c34caea94a767857a48b6d9e5764ce8d671da51c536eb04a6cb749aa239a91"
+  },
+  "docs/zh/guide/env-vars.md": {
+    "mode": 420,
+    "sha256": "0cc0da3ffedbcc2ace6c82d5099c7c4b100e1998eb66d946bdf735b2f0caf068"
+  },
+  "docs/zh/guide/extension-notes.md": {
+    "mode": 420,
+    "sha256": "7e14f2b79d06183f8a31124acd86bac225ad39167f34d7b374505d8680dde880"
+  },
+  "docs/zh/guide/extensions.md": {
+    "mode": 420,
+    "sha256": "6366a29182dcf4b3f387441df5982005f17bf28a32c63141b77db38e16bfe2a7"
+  },
+  "docs/zh/guide/first-build.md": {
+    "mode": 420,
+    "sha256": "17176d9fc4b6a73ed1c919edd79dd5474c1dd4ca58d183396f7865bfc0134181"
+  },
+  "docs/zh/guide/index.md": {
+    "mode": 420,
+    "sha256": "7e5ca67fdadf281ad944d46cac592b7efd53a7bc1a95e952ab0878ec1cf1fb4b"
+  },
+  "docs/zh/guide/installation.md": {
+    "mode": 420,
+    "sha256": "7bf005ded914c5bcc99b4f376ea02bad06a2d2df6bbfd290e00bbda558e817af"
+  },
+  "docs/zh/guide/migrate-from-v2.md": {
+    "mode": 420,
+    "sha256": "3db8a845568d5151abd33649a904c2aaf8082bd5cd0946218ee0a509214606db"
+  },
+  "docs/zh/guide/sapi-reference.md": {
+    "mode": 420,
+    "sha256": "2dc6dbdc003e72fefe248920b20f41c4cbc719eaafdd59c1f3e56a425f98540e"
+  },
+  "docs/zh/guide/troubleshooting.md": {
+    "mode": 420,
+    "sha256": "29f863a25806ba34b1c76fccfc908aadf6fe96fb3236055e35a6815945ae17cb"
+  },
+  "docs/zh/index.md": {
+    "mode": 420,
+    "sha256": "a08b1e97851fb48f4ff7c071d900a44504e87b14cbedbc4da0ca1f0dac7862b5"
+  },
+  "downloads/.cache.json": {
+    "mode": 420,
+    "sha256": "e41a11b935b0b4f4a1ec8311524b6cef33505a141999b3ad8cedc0f4a9503bda"
+  },
+  "downloads/AOMediaCodec-libavif-v1.4.2-0-gc5240fc.tar.gz": {
+    "mode": 420,
+    "sha256": "e7f11216722ef8b17dcf0186d6be1739be634bbe73312b16a025aa53c08c3d7a"
+  },
+  "downloads/GNOME-libxml2-v2.15.4-0-g9649899.tar.gz": {
+    "mode": 420,
+    "sha256": "e6a7327f851b2798f228f6a0cf8cceb67e5ff11f7b01c07430c8bdfb33edc01c"
+  },
+  "downloads/curl-8.24.0.tar.xz": {
+    "mode": 420,
+    "sha256": "fc2186817a3966cc99567da5d7284bcd5ed0538d654a634f666ebeeeebe4b174"
+  },
+  "downloads/gmp-6.3.0.tar.xz": {
+    "mode": 420,
+    "sha256": "a3c2b80201b89e68616f4ad30bc66aee4927c3ce50e33929ca819d5c43538898"
+  },
+  "downloads/htacg-tidy-html5-5.8.0-0-g1ca3747.tar.gz": {
+    "mode": 420,
+    "sha256": "85fe03682c870b1c83d4b22e9165333fd8adb5474ac469fba8da13e77a4caa33"
+  },
+  "downloads/libaom-pinned.tar.gz": {
+    "mode": 420,
+    "sha256": "95ed298b2f4deaa1d10b4514cd9d26dc6a5a34cb1a2eb86c1c0ea1aeac2f0e86"
+  },
+  "downloads/libedit-20260512-3.1.tar.gz": {
+    "mode": 420,
+    "sha256": "432d5e7ea8b0116dd39f2eca7bc11d0eed77faa6b77ea526ace89907c23ea4a0"
+  },
+  "downloads/libiconv-1.19.1.tar.gz": {
+    "mode": 420,
+    "sha256": "9a06844846d664d7122161700c10a64480d7c7bcead3091925a785b38c91edab"
+  },
+  "downloads/libjpeg-turbo-libjpeg-turbo-3.2.1-0-g7b49937.tar.gz": {
+    "mode": 420,
+    "sha256": "f9d7fad5a49dcab5270cccd2a75f567e21cbc5fcea408671034f083651874c86"
+  },
+  "downloads/libsodium-1.0.22.tar.gz": {
+    "mode": 420,
+    "sha256": "adbdd8f16149e81ac6078a03aca6fc03b592b89ef7b5ed83841c086191be3349"
+  },
+  "downloads/libzip-1.12.1.tar.xz": {
+    "mode": 420,
+    "sha256": "c40062022a1963c80573d48f6070792297cecd7c6bffe3aefcac0d8b9bee8913"
+  },
+  "downloads/ncurses-6.6.tar.gz": {
+    "mode": 420,
+    "sha256": "355b4cbbed880b0381a04c46617b7656e362585d52e9cf84a67e2009b749ff11"
+  },
+  "downloads/onig-6.9.10.tar.gz": {
+    "mode": 420,
+    "sha256": "2a5cfc5ae259e4e97f86b68dfffc152cdaffe94e2060b770cb827238d769fc05"
+  },
+  "downloads/openldap-2.7.2.tgz": {
+    "mode": 420,
+    "sha256": "aad731aa22118ff327b9b4ddfc4b6f18ef9476586205da88a532e90940b523d2"
+  },
+  "downloads/openssl-3.5.10.tar.gz": {
+    "mode": 420,
+    "sha256": "809c73022dfbda5dc7c6c6908cb838d59cbbace61c02f4e6b5cbf0b3c456ca03"
+  },
+  "downloads/pecl_zip-1.22.8.zip": {
+    "mode": 420,
+    "sha256": "adb9a2a6b1e25b60ae7797afee581066f3aaa18767dc0608a09ac147a7dc80e3"
+  },
+  "downloads/php-8.6.0.tar.xz": {
+    "mode": 420,
+    "sha256": "5f84beaa3d763aee1e4feed99bf54ec692c383b322e25626807b589238c3a087"
+  },
+  "downloads/pnggroup-libpng-v1.6.59-0-gcd952f4.tar.gz": {
+    "mode": 420,
+    "sha256": "56de06e936077ac9282b0de7e4510a18245b8dfbc305fbf94c272258f7c4b0d4"
+  },
+  "downloads/sqlite-autoconf-3540100.tar.gz": {
+    "mode": 420,
+    "sha256": "926ef8d3eab93fbf6e06011901273eec076b25594a4e1cdadd50c987f4f6d64e"
+  },
+  "downloads/webmproject-libwebp-v1.6.0-0-g4fa2191.tar.gz": {
+    "mode": 420,
+    "sha256": "48c7b41fc22d53c5a8dd969fd0c5b302987a654df8c9f0e7e353c896703ff81c"
+  },
+  "downloads/xz-5.8.5.tar.xz": {
+    "mode": 420,
+    "sha256": "753b33d20371fc0765e202763ef7771000b255fcb0b73951cf8c2baa86be47d2"
+  },
+  "downloads/zlib-1.4.tar.gz": {
+    "mode": 420,
+    "sha256": "02dd159783677a749c04adbdd02b55b8a2bcc7e054f51b76b549199a916ad584"
+  },
+  "ext-support.md": {
+    "mode": 420,
+    "sha256": "2280011ee50d3f6ff2710d906ede8d8fd32708abee403c7178fdd5fffc0af24b"
+  },
+  "netlify.toml": {
+    "mode": 420,
+    "sha256": "125b6191896e37249e555d0e468e3691e6178c46d8dd40250193637ab484efb7"
+  },
+  "overrides/libaom-pinned.tar.gz": {
+    "mode": 420,
+    "sha256": "95ed298b2f4deaa1d10b4514cd9d26dc6a5a34cb1a2eb86c1c0ea1aeac2f0e86"
+  },
+  "overrides/libaom-upstream.tar.gz": {
+    "mode": 420,
+    "sha256": "f2908783d0635f25c813b60dbf969a12bdaad8255830e018d68f0fe3b55ea959"
+  },
+  "package.json": {
+    "mode": 420,
+    "sha256": "588b56edda37101037611860ee43af6711230c8134f26978b8ae4985781de116"
+  },
+  "php-release.json": {
+    "mode": 420,
+    "sha256": "332487a10d2303a9e52db3833c5bcea35cf710381eea3e0842c4a2df4eda11f9"
+  },
+  "phpstan.neon": {
+    "mode": 420,
+    "sha256": "9f412442e4707fec68b94e8c2f9e8eda822b69bf7f13fd6b7458422d0a28942a"
+  },
+  "phpunit.xml.dist": {
+    "mode": 420,
+    "sha256": "940392e2db6e28eb27c4da6a1537a9b351a559e2975888b2d78db1b809c237fe"
+  },
+  "runtime-build/.github/actions/php-macos-tools/action.yml": {
+    "mode": 420,
+    "sha256": "4f7e38a1511ed8d9b13ee8adf9f3ecbb22ab0783d150bcfe2ffde7454263499d"
+  },
+  "runtime-build/LICENSE": {
+    "mode": 420,
+    "sha256": "43e08c95cb29e37aa36a0952bc7b2220f6bd47f649673f83375ab6b7b53b4583"
+  },
+  "runtime-build/php/Resources/php/_4D_Execute_PHP.php": {
+    "mode": 493,
+    "sha256": "b91b79357407d40cc961661333417cf71e6057085ad2298be5191ae5bcb30b87"
+  },
+  "runtime-build/scripts/php-macos/README.md": {
+    "mode": 420,
+    "sha256": "d7255179e25454a75272142d096c4580713a1087bfb442afbea992e36e198d2f"
+  },
+  "runtime-build/scripts/php-macos/assemble.sh": {
+    "mode": 420,
+    "sha256": "f451bcef933cb5cd5c8ed0f6065ab9b8788f1e39fbe613f9cef5f7e34853b7ce"
+  },
+  "runtime-build/scripts/php-macos/build.sh": {
+    "mode": 420,
+    "sha256": "0e02befb79fd2f0ceaca5bf2ada2e93546213cde2773ccbb71f4a82148319188"
+  },
+  "runtime-build/scripts/php-macos/download-source.py": {
+    "mode": 420,
+    "sha256": "89e924e56ecae14c2136dd18f5a57ee903d64460015353b1f11468573c8ceaa8"
+  },
+  "runtime-build/scripts/php-macos/freeze-inputs.py": {
+    "mode": 420,
+    "sha256": "93beac1e055e5360df784b3429a82950c476c751780a50bc7c7d5259a46a0883"
+  },
+  "runtime-build/scripts/php-macos/modules.txt": {
+    "mode": 420,
+    "sha256": "16ea768e9b41610ea0a8b799167fd0e15dec7dbd4806a38f0aef568e9eec26b8"
+  },
+  "runtime-build/scripts/php-macos/normalize-libaom.py": {
+    "mode": 420,
+    "sha256": "6f6e0f77f6ac39cc5012e883efb071d3fa779110249bacfa8ed2421530bf5e71"
+  },
+  "runtime-build/scripts/php-macos/normalize-licenses.py": {
+    "mode": 420,
+    "sha256": "ad604ce8d37281b3940ab441d9d19a7e4c30ac27dde360ba7fa8fbc118608b12"
+  },
+  "runtime-build/scripts/php-macos/patches/sqlite-autosetup.patch": {
+    "mode": 420,
+    "sha256": "1ca226976d195613d154e3d882689cff47e0aa5c55209cc46f995095449958be"
+  },
+  "runtime-build/scripts/php-macos/prepare.sh": {
+    "mode": 420,
+    "sha256": "c63de4193ee7ee960773cc95193776709b633658797ffd65114d8b8e19aca432"
+  },
+  "runtime-build/scripts/php-macos/profile.json": {
+    "mode": 420,
+    "sha256": "68e9659cef7647d4fef7c09f47f609a32c4a4ff20be0a9880f5f662dc8ed17d2"
+  },
+  "runtime-build/scripts/php-macos/resolve-release.py": {
+    "mode": 420,
+    "sha256": "d0ae10b7813b9c89635f6af384ce84f130070c76e0ae607f402decba8a7f02dc"
+  },
+  "runtime-build/scripts/php-macos/sign-package.sh": {
+    "mode": 420,
+    "sha256": "a4fb5417497d5d7557ab908791b4067aea30fb7563ec0d1528ea94d1c1966822"
+  },
+  "runtime-build/scripts/php-macos/smoke-test.py": {
+    "mode": 420,
+    "sha256": "9d024c37755ba985bc6eff90dc634195c5a15c52600f7ae6946bb149ab630091"
+  },
+  "runtime-build/scripts/php-macos/snapshot.py": {
+    "mode": 420,
+    "sha256": "15aec1c10ba6b620296a4a6b274d0db0566783e005e2417a72c6fc429dabe416"
+  },
+  "runtime-build/scripts/php-macos/test-tools.py": {
+    "mode": 420,
+    "sha256": "73d62b45a62d5c99065845f1fcf5f8cd856caedb4d777715b483bcc7e6caaf2a"
+  },
+  "runtime-build/scripts/php-macos/verify-binaries.sh": {
+    "mode": 420,
+    "sha256": "60aac628269fca46b0c9cf51a51e2e110a60cf4269efcc32621393cc206a5fce"
+  },
+  "runtime-build/scripts/php-macos/verify-overrides.py": {
+    "mode": 420,
+    "sha256": "a5216ccf26d15311b93064fa200f57b2c226050f16540de805fe358239eaf1bb"
+  },
+  "runtime-profile.json": {
+    "mode": 420,
+    "sha256": "68e9659cef7647d4fef7c09f47f609a32c4a4ff20be0a9880f5f662dc8ed17d2"
+  },
+  "spc.registry.yml": {
+    "mode": 420,
+    "sha256": "260f6adda183e4895fab10fd60976cbf3c440462ea76292bc2c6268d8c763127"
+  },
+  "src/Package/Artifact/attr.php": {
+    "mode": 420,
+    "sha256": "901566fbbda98f45710894ea3b70eefbace4bcb4637ed2d4fe34687bab539b9c"
+  },
+  "src/Package/Artifact/bzip2.php": {
+    "mode": 420,
+    "sha256": "2716b939bd2c9b798951d186e32515260e1a33fbf0a7734791430295c7df847d"
+  },
+  "src/Package/Artifact/gmssl.php": {
+    "mode": 420,
+    "sha256": "cf272b1c837e38d08ed363f77d892030be87bf28ba0b2a2da3b5ba65efb22282"
+  },
+  "src/Package/Artifact/go_win.php": {
+    "mode": 420,
+    "sha256": "683c79261e0ebf90fefc6951853b09aa6342135d86b12e301b3a84855db1a337"
+  },
+  "src/Package/Artifact/go_xcaddy.php": {
+    "mode": 420,
+    "sha256": "0bca676e8949e2759e23692bf7bf17b1df723b9eb0d949c4d36dbc0dc64db5e3"
+  },
+  "src/Package/Artifact/imagick.php": {
+    "mode": 420,
+    "sha256": "5d2f3d5d042c4c86d3cd54bdf58ebb19ce7695eca2e8981a8b3cb6bc606eb89d"
+  },
+  "src/Package/Artifact/libaom.php": {
+    "mode": 420,
+    "sha256": "ed753e1885d6ffa90ceca7d6cc1232213a83a9dff9e090bd3eb0e5d9cf288117"
+  },
+  "src/Package/Artifact/llvm_compiler_rt.php": {
+    "mode": 420,
+    "sha256": "e590a769ab3d826060311cc622a1cc9120842181c53aa46066aa47624355bba0"
+  },
+  "src/Package/Artifact/llvm_tools.php": {
+    "mode": 420,
+    "sha256": "ea7c7c5e53a9e0df8d26b54ab8bdb60d2270f427ee2796bc19206d09e9ae7749"
+  },
+  "src/Package/Artifact/meson_win.php": {
+    "mode": 420,
+    "sha256": "a5aafdf1b168827c72892d6ddec9d25da51b8349b9fea73239f3f0d60a7c97f3"
+  },
+  "src/Package/Artifact/msys2_build_essentials.php": {
+    "mode": 420,
+    "sha256": "029716a1dc1571807b5375b6418152aa50ac33d4a3b7849ab1431694268fc0a8"
+  },
+  "src/Package/Artifact/openssl.php": {
+    "mode": 420,
+    "sha256": "c67fd3b637ab0400c5771a7ee0f67036de60e2925dae6c15e06e56aa9d316b13"
+  },
+  "src/Package/Artifact/pdo_sqlsrv.php": {
+    "mode": 420,
+    "sha256": "d3a4775150c58c07a4ea302c448a5fae863ec42368ba7aa1011640f9e7decf94"
+  },
+  "src/Package/Artifact/php_src.php": {
+    "mode": 420,
+    "sha256": "d1ad2ad7a9dee299aa99575d03f8aec7d72ef6fc15770b208a7c77c89230eed7"
+  },
+  "src/Package/Artifact/pkg_config.php": {
+    "mode": 420,
+    "sha256": "770415c173c81ca3692674c1e83e060bf25fca18beac9a8184cb3fe78cad37b4"
+  },
+  "src/Package/Artifact/python_win.php": {
+    "mode": 420,
+    "sha256": "172627fb2a6758792c893072e6c86a69211bbb980dcfb0baa9e34a3a4cfc5457"
+  },
+  "src/Package/Artifact/rust.php": {
+    "mode": 420,
+    "sha256": "49df35f9faf640d4cc7b6454a3a74a96b87388ce6772508e1de8331fd504139d"
+  },
+  "src/Package/Artifact/zig.php": {
+    "mode": 420,
+    "sha256": "7eea3df955cdf3803c2617335e99616e4aa8c0afd5f944a0c1e9946b311fd801"
+  },
+  "src/Package/Command/SwitchPhpVersionCommand.php": {
+    "mode": 420,
+    "sha256": "cd5d7ffe61eae5ba33f85da0dd91787a4676f7a0d292b1984fc93d3b201daad9"
+  },
+  "src/Package/Extension/amqp.php": {
+    "mode": 420,
+    "sha256": "041b6fab24fa1ec90af0e086f958bf208a00cf8fa555ff9578a7a32df7eb07be"
+  },
+  "src/Package/Extension/clickhouse.php": {
+    "mode": 420,
+    "sha256": "0eb8babc7227a3489b746fe92334cafc2ad2bde90c089bab0aec3e461c43312b"
+  },
+  "src/Package/Extension/curl.php": {
+    "mode": 420,
+    "sha256": "a66340707f8c5271378843edb2b84c3549c59443e62a3c2c4dab8018fe42852c"
+  },
+  "src/Package/Extension/dba.php": {
+    "mode": 420,
+    "sha256": "6aa8a7c99abc63417f3ed57af621fb3cf389c2ac05cf98bd1b122f163cd5744b"
+  },
+  "src/Package/Extension/decimal.php": {
+    "mode": 420,
+    "sha256": "dd7a887b82c6893f7f43eb4649d0481bde0d8d164d9c0220404eb3d66ca376ad"
+  },
+  "src/Package/Extension/dio.php": {
+    "mode": 420,
+    "sha256": "d6d8701edf33c27e7e011854e151ecbcf6a2a9ace5534f4c9ff09ce5dd1e0414"
+  },
+  "src/Package/Extension/ev.php": {
+    "mode": 420,
+    "sha256": "50943791b69a26ad87831a905b254bb57dee81cf436a25e69f9b9b69f2a10c7f"
+  },
+  "src/Package/Extension/event.php": {
+    "mode": 420,
+    "sha256": "ca8547f56a1499431abed9e42cb86d2dc0f3abf2b1fe386fa4c44ff71b9c3f61"
+  },
+  "src/Package/Extension/excimer.php": {
+    "mode": 420,
+    "sha256": "404b4aeccc7ddc6145e0932c7eb9f3e7391159ae621fb8c783ece88c0fd42266"
+  },
+  "src/Package/Extension/ffi.php": {
+    "mode": 420,
+    "sha256": "70152bbc555acc438bc96cebff05093cbf50696d07cb9460cf9e148e36bab014"
+  },
+  "src/Package/Extension/gd.php": {
+    "mode": 420,
+    "sha256": "d94ca120c56770f7d765282e3fb14e2a0ddb9bb188c0d98376ae6953ac545545"
+  },
+  "src/Package/Extension/glfw.php": {
+    "mode": 420,
+    "sha256": "f7573a3586b4862ed5cf72706d7ab2fc24bfcf7e4602843750627f83ac78fef4"
+  },
+  "src/Package/Extension/gmssl.php": {
+    "mode": 420,
+    "sha256": "1a95d305e58892bdb8d6ff37371fa8ebc688f28aae1c82a2b43512df5975caaf"
+  },
+  "src/Package/Extension/grpc.php": {
+    "mode": 420,
+    "sha256": "05c2f2b41c54cbdbb1c2a43f921fc039fc6d8ff0cdf34be3dbe9cc5c7e8c1f59"
+  },
+  "src/Package/Extension/http.php": {
+    "mode": 420,
+    "sha256": "8cf686670bcbe2d75a134dddfbfe084bff9d22f364401174c29aea58cf2e0db9"
+  },
+  "src/Package/Extension/imagick.php": {
+    "mode": 420,
+    "sha256": "79ef5e981587f7117b0f3575e0881eecbd737d818606c0bf29384fe0dde3f5f9"
+  },
+  "src/Package/Extension/imap.php": {
+    "mode": 420,
+    "sha256": "f6e2f061847a12c4e8ff2fce960560c3dbd303fcd7c4b595fe2d16ba31de125f"
+  },
+  "src/Package/Extension/intl.php": {
+    "mode": 420,
+    "sha256": "6bad70cd07060d958237e5453b4889b8c419009a6e2b005ad41712a0b6a7ef75"
+  },
+  "src/Package/Extension/maxminddb.php": {
+    "mode": 420,
+    "sha256": "13b20e73a102d9532ebfc57c23e821d50f0c0df10c5d84aff4a1dcbb96547fbd"
+  },
+  "src/Package/Extension/mbregex.php": {
+    "mode": 420,
+    "sha256": "491e9ead08d9033a501569d8fa3bab6ce88db934b1a6752184285f4b7a48ca7c"
+  },
+  "src/Package/Extension/mbstring.php": {
+    "mode": 420,
+    "sha256": "1f6388f39b4746310d7e3d11475d025043480ac2a4b4a615a98ef8665dc164fe"
+  },
+  "src/Package/Extension/memcache.php": {
+    "mode": 420,
+    "sha256": "c444823a6401fe73f0dccfa3e4e45c0b603f38a7ae76961160c1dcd761603011"
+  },
+  "src/Package/Extension/memcached.php": {
+    "mode": 420,
+    "sha256": "eb614245d0978018d14e029b518f9bac83a15b4327ac36e1ba9f768007c204f6"
+  },
+  "src/Package/Extension/mongodb.php": {
+    "mode": 420,
+    "sha256": "cf7d48692fa710867d53c7f8f8f2fcaf23bc156c74df6896b5d5f397c6e2650b"
+  },
+  "src/Package/Extension/opcache.php": {
+    "mode": 420,
+    "sha256": "bbabc3a44e4d5c2841cf3321bf7681f7c06e38b4840b9f85aa3a14a01eec27ac"
+  },
+  "src/Package/Extension/openssl.php": {
+    "mode": 420,
+    "sha256": "d8b2cb50a1a554ca3bf18007f29c94ad1167bc3157f69ebdf8c361df7204881f"
+  },
+  "src/Package/Extension/opentelemetry.php": {
+    "mode": 420,
+    "sha256": "1e826309988f9dc99b9d5af8cdc67cf3b368436cad5d9bc43d5af8a04fa3e133"
+  },
+  "src/Package/Extension/parallel.php": {
+    "mode": 420,
+    "sha256": "d01bf67e83c68621ca28aea6e2a1b96d4d0f496da348b762045f77c27c3c8df0"
+  },
+  "src/Package/Extension/password_argon2.php": {
+    "mode": 420,
+    "sha256": "e9ccb4277afeba3eba91882ce3c9b2a14ed18e9bfed2527ab25b1b26c0619401"
+  },
+  "src/Package/Extension/pdo_odbc.php": {
+    "mode": 420,
+    "sha256": "f7330c94851590af7e2890408b8dc7e4ed6ef07e5f8c51fbb978ed474e2d51b8"
+  },
+  "src/Package/Extension/pdo_pgsql.php": {
+    "mode": 420,
+    "sha256": "3965bea264d6491c4cffb84debef3888a6f72a841950a8cf54ab6f43950a7471"
+  },
+  "src/Package/Extension/pdo_sqlsrv.php": {
+    "mode": 420,
+    "sha256": "b8427d08ab68bcf9b4d0bbf838dc0a3e07102779cff900f3b965f6805558222e"
+  },
+  "src/Package/Extension/pgsql.php": {
+    "mode": 420,
+    "sha256": "6620260d03c2f8414436fd90224ec447c0b47d6964f670367293620cbebdec11"
+  },
+  "src/Package/Extension/phar.php": {
+    "mode": 420,
+    "sha256": "0b5d1a6e68a86ff8314f427c732849e16edb5a5956c1db2c8d3f880cdc0e1961"
+  },
+  "src/Package/Extension/protobuf.php": {
+    "mode": 420,
+    "sha256": "bc19d70b1df8c46ae28df7a05b2388a985c3977d46883e631756a2d3985304bb"
+  },
+  "src/Package/Extension/raphf.php": {
+    "mode": 420,
+    "sha256": "efce71a64601b554d55295cacf770f3a4b9fbbdb0e743862c139a15cd2217b73"
+  },
+  "src/Package/Extension/rar.php": {
+    "mode": 420,
+    "sha256": "9dc15ed4174b420aa06735a7489b1d058dc46a4bed9ab8be01679fc39d06ed53"
+  },
+  "src/Package/Extension/rdkafka.php": {
+    "mode": 420,
+    "sha256": "ebed437f514dece8366031df9be652e2b3819b8eb3c8eb144c09673b35a8c000"
+  },
+  "src/Package/Extension/readline.php": {
+    "mode": 420,
+    "sha256": "0cd2d7cab32a1c1bf68f448315796bd0e1572f80d28b7aa03a8cad3a05fd8853"
+  },
+  "src/Package/Extension/redis.php": {
+    "mode": 420,
+    "sha256": "1c81af568badbbd10ca5f5fdd75898ad17fd63de1fdf26965b0eac4d40782749"
+  },
+  "src/Package/Extension/simdjson.php": {
+    "mode": 420,
+    "sha256": "99c1b2184d842098d19af97fd0baab59d821bc32eadce276d15e0a0433379c80"
+  },
+  "src/Package/Extension/snmp.php": {
+    "mode": 420,
+    "sha256": "2dfd8f26bbf00fb707764dc71cf200b926edcf2503f1a6d61615eb5f1e91b551"
+  },
+  "src/Package/Extension/spx.php": {
+    "mode": 420,
+    "sha256": "f60590380f4839b8653315c8cecb8627ecb07bd54e0635204e656124bc8a5ef0"
+  },
+  "src/Package/Extension/sqlsrv.php": {
+    "mode": 420,
+    "sha256": "3f36fae172fd0323be2aea2a2171ffecb399d32bd58a9f1b6905fd91aede1486"
+  },
+  "src/Package/Extension/swoole.php": {
+    "mode": 420,
+    "sha256": "53be16d4f0e98c4216dc9ef45baf5afd1ff33e3601d4cc13935460f4728ac1ec"
+  },
+  "src/Package/Extension/swow.php": {
+    "mode": 420,
+    "sha256": "2dc6ecb721a85e0f189a8383635195d70e059737144998051afdb151cb71f506"
+  },
+  "src/Package/Extension/trader.php": {
+    "mode": 420,
+    "sha256": "4d060bddbb007060bfa6983d9cfb3b086315e8b39272ef3794ac10a2f4af4c23"
+  },
+  "src/Package/Extension/uv.php": {
+    "mode": 420,
+    "sha256": "7547e0528825718873758e208be7433dd285bd1a15ce686c44aa51263f39a669"
+  },
+  "src/Package/Extension/xhprof.php": {
+    "mode": 420,
+    "sha256": "23d884c4b81f402afadb1e3299967138d0bdc54fb9331699b8d37167d0372160"
+  },
+  "src/Package/Extension/xlswriter.php": {
+    "mode": 420,
+    "sha256": "95a172df1845a8efb3311741647b9e4d1f141a4399341dd47f2380656c280311"
+  },
+  "src/Package/Extension/xz.php": {
+    "mode": 420,
+    "sha256": "4786df1de8c2f46783849f35b4fd7cf8544162160243f1749b9815c7f75d5057"
+  },
+  "src/Package/Extension/yac.php": {
+    "mode": 420,
+    "sha256": "30f83841d005f9a71bc29fd39451408b12cc369fbd4404fcea29cdf6b1be8d0e"
+  },
+  "src/Package/Extension/yaml.php": {
+    "mode": 420,
+    "sha256": "7ec9f81217744a578dd2159bdc2aea4a51484a27da6ef11cb75cbc0a10c800c7"
+  },
+  "src/Package/Extension/zip.php": {
+    "mode": 420,
+    "sha256": "078b5eec801e5b30836212a87b5bc4c26ef79b7fc6a2ddb4a5ea55d665bbfbd2"
+  },
+  "src/Package/Extension/zlib.php": {
+    "mode": 420,
+    "sha256": "503cb0c68d426264baea70355387bfa8296b5420c24a1afb06998b727128dc9c"
+  },
+  "src/Package/Library/attr.php": {
+    "mode": 420,
+    "sha256": "9623c651b95fafc41bf798566e0f373599821a7d57a3d9d72f9cf6fe8a88b042"
+  },
+  "src/Package/Library/brotli.php": {
+    "mode": 420,
+    "sha256": "e92cb0093b7c9bf3600380b31e9202f24c9836d9e88c6cd497ed44286f21b79e"
+  },
+  "src/Package/Library/bzip2.php": {
+    "mode": 420,
+    "sha256": "10691b6aa205f8a4f8fcf279f14be4758c09a50c88161385ee3a13d22227e5e4"
+  },
+  "src/Package/Library/fastlz.php": {
+    "mode": 420,
+    "sha256": "c8772365e77c83743c3fb2100dddb9b671b6457a75b5f0f9d5799a8e010e81bd"
+  },
+  "src/Package/Library/freetype.php": {
+    "mode": 420,
+    "sha256": "ed1a5438a3c247917878ff4f46c38273cd0dad09fd4dea9653c96148350533e8"
+  },
+  "src/Package/Library/gettext.php": {
+    "mode": 420,
+    "sha256": "0bd5b970e0271e66034dc1ee5dcdabd862f0fcb681cce97e15f5a86f83ff7a30"
+  },
+  "src/Package/Library/gettext_win.php": {
+    "mode": 420,
+    "sha256": "adfb6f2c9681f7a18bcbfb4c93d8d2aef8ec2325d9e3cd29516da76acbce140b"
+  },
+  "src/Package/Library/glfw.php": {
+    "mode": 420,
+    "sha256": "e13b5e94a2e52ada85fcf07036c6872040da5545e1e8cb98edcad3db9d05491a"
+  },
+  "src/Package/Library/gmp.php": {
+    "mode": 420,
+    "sha256": "f9ab1a2645ba9ce85ca2b7936007ab8e6d6ba8ac242da96357370eb68f1e7cb5"
+  },
+  "src/Package/Library/gmssl.php": {
+    "mode": 420,
+    "sha256": "e21e47f64536e6e40a5f38f3924c2ca2c0f21bc9a1a74a5f6db8d5f3ca9e384f"
+  },
+  "src/Package/Library/grpc.php": {
+    "mode": 420,
+    "sha256": "29866deee7d9a43d92448c4cf39db83f0cd75bc077180f285269130a161c33d8"
+  },
+  "src/Package/Library/icu.php": {
+    "mode": 420,
+    "sha256": "f9b3e7d7cb2f40797e826b8f17c3e4d4a505d8e699041be4d9cd3f2a637fef9d"
+  },
+  "src/Package/Library/idn2.php": {
+    "mode": 420,
+    "sha256": "b7bbb52462917c2ae628271eacc2e67e1411a5fda015032013f07fe6669f90d5"
+  },
+  "src/Package/Library/imagemagick.php": {
+    "mode": 420,
+    "sha256": "672ecd3b17371e3c4f58378797f04afb6511f91827c776b8ec3c42ab2f410f83"
+  },
+  "src/Package/Library/imap.php": {
+    "mode": 420,
+    "sha256": "70d99b0640380dbcb91f6a5d7698dab45d2ab022eaa7aacb1ea9a2d0188d67be"
+  },
+  "src/Package/Library/jbig.php": {
+    "mode": 420,
+    "sha256": "7145d9613a54e30060695c6441df94a424a3371e61470e5e35ec0c5b55da63b3"
+  },
+  "src/Package/Library/krb5.php": {
+    "mode": 420,
+    "sha256": "10e0bcaaf927b0787fe873389c28c6f025f43049022950012f3decdaaa55b4f5"
+  },
+  "src/Package/Library/lcms2.php": {
+    "mode": 420,
+    "sha256": "055eb8c4c6564db50bcb2d03aa10bbf84d37b81771db6daa8d05a29d8a0fe775"
+  },
+  "src/Package/Library/ldap.php": {
+    "mode": 420,
+    "sha256": "dc0b5c694ad76e7193a75853b9e03223369cd2108da5bff836d3547aca48f4c2"
+  },
+  "src/Package/Library/lerc.php": {
+    "mode": 420,
+    "sha256": "87c560b2a1b296450fc60321c15bd50adbc9fce90c22ccb78e0c91dbcf8a3627"
+  },
+  "src/Package/Library/libacl.php": {
+    "mode": 420,
+    "sha256": "74d4c777614eeff066ca47435d40526b51bc07453f18893ea817c942fc9fe3cb"
+  },
+  "src/Package/Library/libaom.php": {
+    "mode": 420,
+    "sha256": "5893707ff118a9f891819f0d61be621a4090f54f7cad4c8501fbc4ff5fa40c28"
+  },
+  "src/Package/Library/libargon2.php": {
+    "mode": 420,
+    "sha256": "7319b5b78bb3ca8c178c2a19693451ee20658d196f4172ab59c6a7a519e04d53"
+  },
+  "src/Package/Library/libavif.php": {
+    "mode": 420,
+    "sha256": "ed33371c74221b15b7130dbccdf0dc41c86680ad88cc539913a75f7b61be33ce"
+  },
+  "src/Package/Library/libcares.php": {
+    "mode": 420,
+    "sha256": "694f692798f6d911ff00adae62596e1044109d7695e170b6d3d531c5203a33bf"
+  },
+  "src/Package/Library/libde265.php": {
+    "mode": 420,
+    "sha256": "034d58414da26287cdc6968d1487521d6ff6c55d43f5b84ff087785aa9faf7ec"
+  },
+  "src/Package/Library/libedit.php": {
+    "mode": 420,
+    "sha256": "0b4a01b1dbba678c4638cd785f2679d862dd52b5663ecb65f70571013271d583"
+  },
+  "src/Package/Library/libevent.php": {
+    "mode": 420,
+    "sha256": "64a29f64dabae5f0649bd2c0caa6ca35b6db2979459369eab49ff841a7497162"
+  },
+  "src/Package/Library/libffi.php": {
+    "mode": 420,
+    "sha256": "84cb22c0a6de72d9f8591201c7d3f575eec277ab404d8fb11fd3f65297a71532"
+  },
+  "src/Package/Library/libffi_win.php": {
+    "mode": 420,
+    "sha256": "8606a4d8e7053fbd128fb7be43badfa4b8d56ed24b28b2839f888a44a8ffce0d"
+  },
+  "src/Package/Library/libgearman.php": {
+    "mode": 420,
+    "sha256": "20687bbf995b7f12f23d98e75e7f5f0f8fc3d83d30b1fa383dff6fcb400ea02a"
+  },
+  "src/Package/Library/libheif.php": {
+    "mode": 420,
+    "sha256": "68fa62905252691be1677c266058c2b1931e3e23fbecad3593740b9f980f02fc"
+  },
+  "src/Package/Library/libiconv.php": {
+    "mode": 420,
+    "sha256": "25692585468ed8aff2936612f8a368df9649147538e95eee54a7d2e5e9abdeef"
+  },
+  "src/Package/Library/libiconv_win.php": {
+    "mode": 420,
+    "sha256": "b7be790c936f6d88593c89bdc619e52d7278eb4c83c7942bc14402ff9e870e53"
+  },
+  "src/Package/Library/libjpeg.php": {
+    "mode": 420,
+    "sha256": "a16ccde76cc053fa9b00f583486ab2183ad2e501365257f07b98839a009017c5"
+  },
+  "src/Package/Library/libjxl.php": {
+    "mode": 420,
+    "sha256": "2492843e2795f6ad8b7e654da2c8c8088102ba9a744647cb3049027f8209291b"
+  },
+  "src/Package/Library/liblz4.php": {
+    "mode": 420,
+    "sha256": "78ab105c0895743da5abd4a8540237023232a80f92509a160c928e356025df40"
+  },
+  "src/Package/Library/libmaxminddb.php": {
+    "mode": 420,
+    "sha256": "e530b7b5cadceecda4197cb9419d1064b67bded98ba4cf8850247cacb71f9931"
+  },
+  "src/Package/Library/libmemcached.php": {
+    "mode": 420,
+    "sha256": "2001e3b17b7c7e2361ac5eda729eb9bfb1193bf8392ee976f33fd4edfe56517a"
+  },
+  "src/Package/Library/libmpdec.php": {
+    "mode": 420,
+    "sha256": "cf9a99276d16692a3d7041cc0d4aa585db4b48f55dd23a4891c00036c87bfad2"
+  },
+  "src/Package/Library/libpng.php": {
+    "mode": 420,
+    "sha256": "fd778056679aa4cd6c4761a7e5b60a82fd708ad2875c1aa566727304c4c63a8e"
+  },
+  "src/Package/Library/librabbitmq.php": {
+    "mode": 420,
+    "sha256": "b9bfac6a5db4d385ac6b51ee05ce46bcd0884a6ed7d21b2ad45be194dc8fe73c"
+  },
+  "src/Package/Library/librdkafka.php": {
+    "mode": 420,
+    "sha256": "aca9d6878bedc272cd21003cfe5836dd8fde563308420ebb9f4331edaf6b5dd4"
+  },
+  "src/Package/Library/libsodium.php": {
+    "mode": 420,
+    "sha256": "b66191178c082b54fdcfd7edd2bc89d9606aad294d82d877c6de85cc083a6db0"
+  },
+  "src/Package/Library/libssh2.php": {
+    "mode": 420,
+    "sha256": "4b4e7defcfb4ba34e828311622e4a78cca7bbf583efb2f37bdcd93eba22ab848"
+  },
+  "src/Package/Library/libtiff.php": {
+    "mode": 420,
+    "sha256": "0984ff6bcefcdb4a0c2238f7b9e03ab0d9f59ab4c413b255643b940aba8d2c4d"
+  },
+  "src/Package/Library/libunistring.php": {
+    "mode": 420,
+    "sha256": "379963dec90a00d00746e3a9f27b6472f5b2375946b4a7e8c810e98473b2be69"
+  },
+  "src/Package/Library/liburing.php": {
+    "mode": 420,
+    "sha256": "e6d7b42e0b021b2cb5a2e1b290c2d2afedc5207112fc21b78fab29e6beb8bbd9"
+  },
+  "src/Package/Library/libuuid.php": {
+    "mode": 420,
+    "sha256": "1f84407951f36a84ca2d43d2ecf966b5964cb9f86668d712a2ad47817ada3b7b"
+  },
+  "src/Package/Library/libuv.php": {
+    "mode": 420,
+    "sha256": "e5f30393a69519e991f3b717e158da70786f43b9965caaf0a2c5df65180d0e2c"
+  },
+  "src/Package/Library/libwebp.php": {
+    "mode": 420,
+    "sha256": "0c4179b380b5a597b0fae2a1b651e3506cb067eab9a6f168e232510c251de201"
+  },
+  "src/Package/Library/libxml2.php": {
+    "mode": 420,
+    "sha256": "2154c5ac54cd061a182146b69273fd956caabb4999a61aca3bbe153bc1c131b7"
+  },
+  "src/Package/Library/libxslt.php": {
+    "mode": 420,
+    "sha256": "4703ef7cc610c6dc1489ed98a8e5afca6abc30b7dfeb225011117f9205129765"
+  },
+  "src/Package/Library/libyaml.php": {
+    "mode": 420,
+    "sha256": "cdb4aea44f3aa3869f86a9cd46169deeb86f17359b3213a90b55077e764a64e9"
+  },
+  "src/Package/Library/libzip.php": {
+    "mode": 420,
+    "sha256": "3a8190e908423d934d52c6f6169a150514404f717f959d57311b838b34c5e977"
+  },
+  "src/Package/Library/mimalloc.php": {
+    "mode": 420,
+    "sha256": "63a784cc92de4b5dd76eb8cfa489f60c0c8c008408fa1cb020caff971c13d598"
+  },
+  "src/Package/Library/mpir.php": {
+    "mode": 420,
+    "sha256": "79995a67ba962d4174d9e8aad1259fc45de1442b0b341b533b96c0138d59adec"
+  },
+  "src/Package/Library/ncurses.php": {
+    "mode": 420,
+    "sha256": "bf3547990774b0c06c8abce44f3105b88dee5d1a87071767b9e550a7c91342e4"
+  },
+  "src/Package/Library/net_snmp.php": {
+    "mode": 420,
+    "sha256": "aa0cd4ba506f1265cf89e71cb057a0eb7e3d5694f7066b3af8262a4719ab9005"
+  },
+  "src/Package/Library/nghttp2.php": {
+    "mode": 420,
+    "sha256": "055c424e85529263fdbad1605929580c7da67f6bbaa20cc9ed1e18f194b80d60"
+  },
+  "src/Package/Library/nghttp3.php": {
+    "mode": 420,
+    "sha256": "89648757850efa3bb58ae99065801a6e29084ec1d4e6c75094956bb2b910da66"
+  },
+  "src/Package/Library/ngtcp2.php": {
+    "mode": 420,
+    "sha256": "6497f8dff391194f7667415f0d1e94f6cfa9532cac41c6f5189c0f3598190b50"
+  },
+  "src/Package/Library/onig.php": {
+    "mode": 420,
+    "sha256": "a6234777aca3ea82f5c4a9528a608e4fcebba1c324330ae83cd018c2e4fe31bc"
+  },
+  "src/Package/Library/openssl.php": {
+    "mode": 420,
+    "sha256": "3f68e7bb972d6aa76dc7587dbfd77edcd1f3a58231727496610cab6334776a61"
+  },
+  "src/Package/Library/postgresql.php": {
+    "mode": 420,
+    "sha256": "0f1304c9c86a25907eefcf2e08e0c451b8144426fa4d48cf6c3f2d24810cb56b"
+  },
+  "src/Package/Library/pthreads4w.php": {
+    "mode": 420,
+    "sha256": "8d0ddd47b762a1dc326e197d2df5428f77e6da2d56749c981a3e39338b2bcce5"
+  },
+  "src/Package/Library/qdbm.php": {
+    "mode": 420,
+    "sha256": "216ebe276e13504620b4437ed6c4d250efa09f38e11acb5150a6d095eb575042"
+  },
+  "src/Package/Library/readline.php": {
+    "mode": 420,
+    "sha256": "0b52a1154b832f9fae1bc10ed04293153f9dcaf1cdf7964097117a2bc95e2ed0"
+  },
+  "src/Package/Library/snappy.php": {
+    "mode": 420,
+    "sha256": "a40788e33fab0267ef305994099d67ed17bdf17d6b6fe4f72693f6d6765bee63"
+  },
+  "src/Package/Library/sqlite.php": {
+    "mode": 420,
+    "sha256": "b64c15c2fb11de7f4247ceec6a1a400ceae10470d83de6923fe25f4a41b3421b"
+  },
+  "src/Package/Library/tidy.php": {
+    "mode": 420,
+    "sha256": "d3eb1108231b5e0a80c4d1d768f817aa92376d821a1f02dec5fb14ad662f670f"
+  },
+  "src/Package/Library/unixodbc.php": {
+    "mode": 420,
+    "sha256": "fceb6a7d05ffeb12983cce210ff677fbc816f20914955307546ab2e4dabc65ed"
+  },
+  "src/Package/Library/watcher.php": {
+    "mode": 420,
+    "sha256": "2454cdc56fd2b760f7fcdcd330e65873ab10b903cc94b400d7a4d0343e0125e8"
+  },
+  "src/Package/Library/wineditline.php": {
+    "mode": 420,
+    "sha256": "30270eb139a04d6c740b03157f8ca7efa6c3db317f1f1fff2b8df9ccab0d7af5"
+  },
+  "src/Package/Library/xz.php": {
+    "mode": 420,
+    "sha256": "6af2a4a30e7577d71efd5ff4e36087ef8c76a7f291b89a54d5566815a12ef3f9"
+  },
+  "src/Package/Library/zlib.php": {
+    "mode": 420,
+    "sha256": "02b4183fc936f8f8a1ed6ba9fce1c5ddba4c835d2155d11edde5b66279eb005c"
+  },
+  "src/Package/Library/zstd.php": {
+    "mode": 420,
+    "sha256": "ba62ffebeef4192e141b6ddabd5d5914a82ebecdb30387678e8b78e5c4c04ecb"
+  },
+  "src/Package/README.md": {
+    "mode": 420,
+    "sha256": "8782a9b556c41c9ad3c842dcb8c0b1e1989ca65cfba510bf88f8652f6c3e9b47"
+  },
+  "src/Package/Target/curl.php": {
+    "mode": 420,
+    "sha256": "35bf01de34f3b4a398acd747864acf3c404da7de8a8b22813155f55a46ddd066"
+  },
+  "src/Package/Target/htop.php": {
+    "mode": 420,
+    "sha256": "481c24487b3058bdf9ada148b4a78ad3a523dd82fd358903c1489e7c922547b5"
+  },
+  "src/Package/Target/llvm_compiler_rt.php": {
+    "mode": 420,
+    "sha256": "cc2c0b7091b113756f9df1f7d4a8736ce278bb5d65a6f60ea6805416cd42e7ee"
+  },
+  "src/Package/Target/micro.php": {
+    "mode": 420,
+    "sha256": "89f43bcbb30269bca35585124bb2e58b75011705768bf814338d9688a4b23e02"
+  },
+  "src/Package/Target/php.php": {
+    "mode": 420,
+    "sha256": "973eb5735199cab87e424042d0811d4ca53e33543b63906b2b4ef3dac30319c1"
+  },
+  "src/Package/Target/php/frankenphp.php": {
+    "mode": 420,
+    "sha256": "49968b49245516e373f696678c949f1bddffb3a4e06109875b07620845485f34"
+  },
+  "src/Package/Target/php/unix.php": {
+    "mode": 420,
+    "sha256": "486f48dd834dbe26686f55738532fe293d7782c842f6e570c9b0fe14c00be7da"
+  },
+  "src/Package/Target/php/windows.php": {
+    "mode": 420,
+    "sha256": "96d29c132d8712a3c5089c1ed7f38fadd328d7c4cc9ed170a566a2f4db449988"
+  },
+  "src/Package/Target/re2c.php": {
+    "mode": 420,
+    "sha256": "a442ea0971681f2a12d7111c32308078ddecc2a2a7e95dd5f1e97c7c47201888"
+  },
+  "src/Package/Tool/llvm_tools.php": {
+    "mode": 420,
+    "sha256": "a9481ceefd5dd30c85a2bf37bd478ea0ae6ab29948133cfe0fdd88c17fb82999"
+  },
+  "src/Package/Tool/pkgconfig.php": {
+    "mode": 420,
+    "sha256": "e0facd6f98bb978ece9e451c9dc05c6565aac95a48509a4d939969f2882052e1"
+  },
+  "src/StaticPHP/Artifact/Artifact.php": {
+    "mode": 420,
+    "sha256": "d3e44ed0cf55e12585634f2188a748f988b8be5ea493a00976436923bc00c869"
+  },
+  "src/StaticPHP/Artifact/ArtifactCache.php": {
+    "mode": 420,
+    "sha256": "91a6bb9eb397bd753784d43ae785d6983a6284794da5caed77dd726af84d0d01"
+  },
+  "src/StaticPHP/Artifact/ArtifactDownloader.php": {
+    "mode": 420,
+    "sha256": "ca90a29150028c959c98914068441c88c7dd49d113e22651091680ed4661e53a"
+  },
+  "src/StaticPHP/Artifact/ArtifactExtractor.php": {
+    "mode": 420,
+    "sha256": "cada9ca42fe1f936c8e41e2262b344a700c089a89065bc182a2493b3cf18ef6d"
+  },
+  "src/StaticPHP/Artifact/Downloader/DownloadResult.php": {
+    "mode": 420,
+    "sha256": "18bef984ff4cdf0d41a9ae5e9e92e2403c1b49c5486f21b6bf06a284874a7c5a"
+  },
+  "src/StaticPHP/Artifact/Downloader/Type/BitBucketTag.php": {
+    "mode": 420,
+    "sha256": "0e279b5425b66a26b6158f53dd5f474ee1bf634f03fd8185dbb85fa894e42bcf"
+  },
+  "src/StaticPHP/Artifact/Downloader/Type/CacheMatchInterface.php": {
+    "mode": 420,
+    "sha256": "e6621f768ccc68da69938364ad4e5f6cdb82de8d8f9e68d485b6bdcdd27418d3"
+  },
+  "src/StaticPHP/Artifact/Downloader/Type/CheckUpdateInterface.php": {
+    "mode": 420,
+    "sha256": "516a194019c282c995297166246f2285390c042cb1fd09dfacfc2b01e4efdb83"
+  },
+  "src/StaticPHP/Artifact/Downloader/Type/CheckUpdateResult.php": {
+    "mode": 420,
+    "sha256": "7bb1502238f53495f94ac0a9ab52e172895744f8f95e8945dc58f7efab1178a6"
+  },
+  "src/StaticPHP/Artifact/Downloader/Type/DownloadTypeInterface.php": {
+    "mode": 420,
+    "sha256": "de0b0655ec95171f0fa7ef996c6a179ac306e059fbe7e3ac4861f5af45704eb3"
+  },
+  "src/StaticPHP/Artifact/Downloader/Type/FileList.php": {
+    "mode": 420,
+    "sha256": "8336aa20b3f959c4fc52e3a543564483692fd981f59b3fbe12688961bc554524"
+  },
+  "src/StaticPHP/Artifact/Downloader/Type/Git.php": {
+    "mode": 420,
+    "sha256": "d6bc2eaf8ad3b0cd9be8b8a2bc357db90f82e436a860b01c699ecf90507f83ab"
+  },
+  "src/StaticPHP/Artifact/Downloader/Type/GitHubRelease.php": {
+    "mode": 420,
+    "sha256": "0d87a41219fd740f09455ca9f601117c01ced3d4d1ae4c6e2df16e52e9bd264d"
+  },
+  "src/StaticPHP/Artifact/Downloader/Type/GitHubTarball.php": {
+    "mode": 420,
+    "sha256": "ed46daa13238556265620873044b3e50e8a08e29a4afea11c77015e7febf75eb"
+  },
+  "src/StaticPHP/Artifact/Downloader/Type/GitHubTokenSetupTrait.php": {
+    "mode": 420,
+    "sha256": "defb6c6537bcd2cf87660ffb9ccd45683f400c8af916659c5659e8d2653b57ff"
+  },
+  "src/StaticPHP/Artifact/Downloader/Type/HostedPackageBin.php": {
+    "mode": 420,
+    "sha256": "dd2871993f1a6f93fe6cb8333468f988bd35b736259b93b7c970160c60430130"
+  },
+  "src/StaticPHP/Artifact/Downloader/Type/LocalDir.php": {
+    "mode": 420,
+    "sha256": "e64cd309af612a517bdeaf1c05c9ff01ba9cf88634cf2448c07bb4dd3254a816"
+  },
+  "src/StaticPHP/Artifact/Downloader/Type/PECL.php": {
+    "mode": 420,
+    "sha256": "f259edad396f89dc6d55b93200c8b4eb5e6d15b8de7f9f8ef9eab1ce4910c154"
+  },
+  "src/StaticPHP/Artifact/Downloader/Type/PIE.php": {
+    "mode": 420,
+    "sha256": "ace393bda60f184c42e8fa78dbdcaaf374aecdd5a03bd3b5eda9a323b0a273f7"
+  },
+  "src/StaticPHP/Artifact/Downloader/Type/PhpRelease.php": {
+    "mode": 420,
+    "sha256": "a6c4e1fc7afd305f7363e01f8936a066acef51b553d56d73445e4b2e63ab50a0"
+  },
+  "src/StaticPHP/Artifact/Downloader/Type/PhpTag.php": {
+    "mode": 420,
+    "sha256": "85efba21562329bb879996ddbaf5583f11d685b848383eedef917f795ac3cd4c"
+  },
+  "src/StaticPHP/Artifact/Downloader/Type/Url.php": {
+    "mode": 420,
+    "sha256": "ac9b13606298f40773f213b5171a5fc97d3177531708936e9a449f9490926177"
+  },
+  "src/StaticPHP/Artifact/Downloader/Type/ValidatorInterface.php": {
+    "mode": 420,
+    "sha256": "93bf50e28b23da67d9896e68a0b12c7c6357e47641fa6857ffa3afbce6cc25ba"
+  },
+  "src/StaticPHP/Artifact/DownloaderOptions.php": {
+    "mode": 420,
+    "sha256": "c14dc650a0b2c59b2e87d0eedfbd11cd42832d8ae5b15330ac341d7d834210cf"
+  },
+  "src/StaticPHP/Attribute/Artifact/AfterBinaryExtract.php": {
+    "mode": 420,
+    "sha256": "12df4fda94572108e6c3f207b9611fe1a5d4c04e0541631de571421bbdd424d2"
+  },
+  "src/StaticPHP/Attribute/Artifact/AfterSourceExtract.php": {
+    "mode": 420,
+    "sha256": "bf50971f22f85173c82dfe59c984436c68818a4a15fe4cddec38fcb3faa128d5"
+  },
+  "src/StaticPHP/Attribute/Artifact/BinaryExtract.php": {
+    "mode": 420,
+    "sha256": "584d440653ff68d5884cef369eab11e70cd979c733dd916e9d3391510ea4bff3"
+  },
+  "src/StaticPHP/Attribute/Artifact/CustomBinary.php": {
+    "mode": 420,
+    "sha256": "0d2968350ac885d50ca5fa58c70255198e74eecc8593aeb2f8906270bdb8f8c6"
+  },
+  "src/StaticPHP/Attribute/Artifact/CustomBinaryCheckUpdate.php": {
+    "mode": 420,
+    "sha256": "661f40ccaddb3f2b9d8d67bcd145409647ec3bcae55e147fe2ab7c40c1496ecc"
+  },
+  "src/StaticPHP/Attribute/Artifact/CustomSource.php": {
+    "mode": 420,
+    "sha256": "4a88f06ac44f7cfa34cacbe712660051dff35ae479205b4ff9724c2394cfa60d"
+  },
+  "src/StaticPHP/Attribute/Artifact/CustomSourceCheckUpdate.php": {
+    "mode": 420,
+    "sha256": "887c24512cb3b6f972522923f7b2be35a6680c5fccc8467de90823d1191d88b7"
+  },
+  "src/StaticPHP/Attribute/Artifact/SourceExtract.php": {
+    "mode": 420,
+    "sha256": "faa6fe13593ed2592632423b64f93b781a4a444d368f9e4b60867f97978ad045"
+  },
+  "src/StaticPHP/Attribute/Doctor/CheckItem.php": {
+    "mode": 420,
+    "sha256": "18aeded6308bd28b4c51140dfe684b6ce5cc782bde4b798070a2eae002658dcf"
+  },
+  "src/StaticPHP/Attribute/Doctor/FixItem.php": {
+    "mode": 420,
+    "sha256": "378ebccdbf4b19298cb9e2588af9b9ae555b5661f7cc9dfb048bd27e6cf8c5c6"
+  },
+  "src/StaticPHP/Attribute/Doctor/OptionalCheck.php": {
+    "mode": 420,
+    "sha256": "91dda22c3335d8aaaae74f5d98e45fff86a5f9231a97f0f4b953055fad202cd4"
+  },
+  "src/StaticPHP/Attribute/Package/AfterStage.php": {
+    "mode": 420,
+    "sha256": "c845a03061f0931d1cdb3db724588798fc9df40fbb125bc96a1dbab3f47baa79"
+  },
+  "src/StaticPHP/Attribute/Package/BeforeStage.php": {
+    "mode": 420,
+    "sha256": "6de2d0a422e91622580c018be742c34a329b64d350a5d48a6688eaef11eb493b"
+  },
+  "src/StaticPHP/Attribute/Package/BuildFor.php": {
+    "mode": 420,
+    "sha256": "ecc43cc22b87568950ce0c15732538f1804d017cc8d879320daf457828389e02"
+  },
+  "src/StaticPHP/Attribute/Package/ConditionalOn.php": {
+    "mode": 420,
+    "sha256": "e6e555a188896d4fd9bf29c0fa6bce22c3525ed12c31ff4b441aac3adb71b1cb"
+  },
+  "src/StaticPHP/Attribute/Package/CustomPhpConfigureArg.php": {
+    "mode": 420,
+    "sha256": "0f5a9eb04b30fd3c1abfaf8bed6eae8d6c4a8ad8421848f3a63c6341124bd827"
+  },
+  "src/StaticPHP/Attribute/Package/Extension.php": {
+    "mode": 420,
+    "sha256": "8228b23da64298a95df91a209e756d8a397a025e9ed4b5c60e768cf66f695d70"
+  },
+  "src/StaticPHP/Attribute/Package/Info.php": {
+    "mode": 420,
+    "sha256": "042fef8037df48f548305e6780403c60d7924e56088e8f7ca78a45a3b91ba1da"
+  },
+  "src/StaticPHP/Attribute/Package/InitPackage.php": {
+    "mode": 420,
+    "sha256": "8116bb898217cee85058bd8309b175e85b83269607f78283aec24a7c38dd54e7"
+  },
+  "src/StaticPHP/Attribute/Package/Library.php": {
+    "mode": 420,
+    "sha256": "a0ddb9c6ac220615ccb9163a7840fc3f2a3b9e5a3d91c53879a15ef5a926074a"
+  },
+  "src/StaticPHP/Attribute/Package/PatchBeforeBuild.php": {
+    "mode": 420,
+    "sha256": "e14c5ac8644923b7d242580489c2de6c93caffab3878ac62c78dc52a618b986e"
+  },
+  "src/StaticPHP/Attribute/Package/ResolveBuild.php": {
+    "mode": 420,
+    "sha256": "0895034821e88cca2163d4870d31a5a4fb481f27b525e628da19a3db1000f75d"
+  },
+  "src/StaticPHP/Attribute/Package/Stage.php": {
+    "mode": 420,
+    "sha256": "0c92c8cb76872b404b5a74b7a40cdb86bdde0eeca42dcda80cd0f82f8eddcd85"
+  },
+  "src/StaticPHP/Attribute/Package/Target.php": {
+    "mode": 420,
+    "sha256": "1a8ca052a7e17b79e2d60405aca601f6e62142eaa3a944f336d7922b51ed0aca"
+  },
+  "src/StaticPHP/Attribute/Package/Tool.php": {
+    "mode": 420,
+    "sha256": "50cebe8d62e8bf84faf5fdd83843fe21ace59b0eb7494c694a52ccaad650df27"
+  },
+  "src/StaticPHP/Attribute/Package/Validate.php": {
+    "mode": 420,
+    "sha256": "152b91d8d5920b91513d88dd118cf954768021e50d5dc172275a7fdb52f122e2"
+  },
+  "src/StaticPHP/Attribute/PatchDescription.php": {
+    "mode": 420,
+    "sha256": "eadaa9772476fb345fdb4d713707cd90d30f43f6bb10812b0ab22b0b8862f76b"
+  },
+  "src/StaticPHP/Command/BaseCommand.php": {
+    "mode": 420,
+    "sha256": "38fbae82d85240b34857d523d872cc95a7cd18ac751e7229fad40f8835d320eb"
+  },
+  "src/StaticPHP/Command/BuildLibsCommand.php": {
+    "mode": 420,
+    "sha256": "2cc997eaecedb35ac960f778f1247e5386cfeab6ed0e7c8896d70494b647330e"
+  },
+  "src/StaticPHP/Command/BuildTargetCommand.php": {
+    "mode": 420,
+    "sha256": "8ccd7c03e36fff87b2dfd27a200bf4c507ad23126d7209b2d5b75ac633ca6ab6"
+  },
+  "src/StaticPHP/Command/CheckUpdateCommand.php": {
+    "mode": 420,
+    "sha256": "04065aa4f916d477befd9cd450a24e4b67e4ed63cedb075f92868951bd5f385b"
+  },
+  "src/StaticPHP/Command/CraftCommand.php": {
+    "mode": 420,
+    "sha256": "204f74671e3b929deebb25d218f04c155e5ac3c72cf027be940152b801d74a4c"
+  },
+  "src/StaticPHP/Command/Dev/DumpCapabilitiesCommand.php": {
+    "mode": 420,
+    "sha256": "d7cbb4b3ad1b3b7842bd15628cfd06d46a831da862515045caea204716b027f1"
+  },
+  "src/StaticPHP/Command/Dev/DumpStagesCommand.php": {
+    "mode": 420,
+    "sha256": "bbaa0d26911ace2823baabe7e7f3e09559e665c0f3700d357bdec0569c513cf4"
+  },
+  "src/StaticPHP/Command/Dev/EnvCommand.php": {
+    "mode": 420,
+    "sha256": "a02a9eac427870eb274a8e0ee32acac95ad609a0d89872fa967c8571621bf28d"
+  },
+  "src/StaticPHP/Command/Dev/GenDepsDataCommand.php": {
+    "mode": 420,
+    "sha256": "2bdbdd097820bc637d4fa1a0164a908e1da4ffe7e366f38db41fa5c1597b3512"
+  },
+  "src/StaticPHP/Command/Dev/GenExtDocsCommand.php": {
+    "mode": 420,
+    "sha256": "3f023c338059f38db336b4e423e72e868657c29d59f35a514c2074710509b045"
+  },
+  "src/StaticPHP/Command/Dev/GenExtTestMatrixCommand.php": {
+    "mode": 420,
+    "sha256": "c9a5f4bffccd67a06303707e0120e5f585814d27e3bd53e8cbf40f4490c2aa13"
+  },
+  "src/StaticPHP/Command/Dev/IsInstalledCommand.php": {
+    "mode": 420,
+    "sha256": "a0c34dcec83466f163699dfbe3a1ddd6d15734650de6ec3d651248eb8d72f694"
+  },
+  "src/StaticPHP/Command/Dev/LintConfigCommand.php": {
+    "mode": 420,
+    "sha256": "836dccf12b2671de196b13177ba8499b7ae977a00c49a1918a733dcdea5db8f5"
+  },
+  "src/StaticPHP/Command/Dev/PackLibCommand.php": {
+    "mode": 420,
+    "sha256": "9db135aea1dc9a2807c2569707a9b5278afb23140f83f01822d70e64f075d9b0"
+  },
+  "src/StaticPHP/Command/Dev/PackageInfoCommand.php": {
+    "mode": 420,
+    "sha256": "3dc866bda416aad198de99053801b84764799a2b18d73bdff4ffa669c93419f7"
+  },
+  "src/StaticPHP/Command/Dev/ShellCommand.php": {
+    "mode": 420,
+    "sha256": "01253d847a9aeea0b9e01a0cbdca934d7c51b9350a8b25a1d33d9145826c71d3"
+  },
+  "src/StaticPHP/Command/Dev/TestBotCommand.php": {
+    "mode": 420,
+    "sha256": "009eb2c795af9276466cb08ef6a817b31d164a6a91702a5933d0ed6707fc3611"
+  },
+  "src/StaticPHP/Command/DoctorCommand.php": {
+    "mode": 420,
+    "sha256": "77e080d599aef02cd4bef39119a8c449898a1e9983740626d7f7d3063c9a3681"
+  },
+  "src/StaticPHP/Command/DownloadCommand.php": {
+    "mode": 420,
+    "sha256": "36cebeb83bc522c3199c794c5ad0ce4314fa4d79311abb7244bf9b755fed7cf7"
+  },
+  "src/StaticPHP/Command/DumpExtensionsCommand.php": {
+    "mode": 420,
+    "sha256": "15adbc214569989dee0a4fefb55aec607fe4c3535229423b2e1e597102a2117b"
+  },
+  "src/StaticPHP/Command/DumpLicenseCommand.php": {
+    "mode": 420,
+    "sha256": "684c5ba593ba63c2229c34d991e988dc4e6e1674ac44c5c304a9f730eda6c941"
+  },
+  "src/StaticPHP/Command/ExtractCommand.php": {
+    "mode": 420,
+    "sha256": "8ab4a5915d871b79d43a32745ef2e122c5bf74fb3661d18af009d2ce289afe67"
+  },
+  "src/StaticPHP/Command/InstallPackageCommand.php": {
+    "mode": 420,
+    "sha256": "39eabe430f49c4a94d893971197e27129496f54439dcd23fbba6aa6db780d4b0"
+  },
+  "src/StaticPHP/Command/MicroCombineCommand.php": {
+    "mode": 420,
+    "sha256": "72e806c283691044f62e7ba321d6730772c1d7c311247782b683104f242a25ed"
+  },
+  "src/StaticPHP/Command/ResetCommand.php": {
+    "mode": 420,
+    "sha256": "d528a2cf6d72837a51d2144d80ceeb0b0b36f993e33f1a8f0d8523f887214dbc"
+  },
+  "src/StaticPHP/Command/ReturnCode.php": {
+    "mode": 420,
+    "sha256": "d14801c33f7ccfe8f749e614f96a2a55b1ff6fcee0f7a39cafb0112fcadf7614"
+  },
+  "src/StaticPHP/Command/SPCConfigCommand.php": {
+    "mode": 420,
+    "sha256": "0330bd164d69240322f508df075029e06e87a02b21997d26e18be85cc0389ef5"
+  },
+  "src/StaticPHP/Config/ArtifactConfig.php": {
+    "mode": 420,
+    "sha256": "6837782118c0e52e544089175db0956a88c7f566c5a2935269c71007433d109a"
+  },
+  "src/StaticPHP/Config/ConfigCache.php": {
+    "mode": 420,
+    "sha256": "f2bcda23c832c67e61a807bbf78fbcd6423877dd1e97410fa5f44f4b591fc2fb"
+  },
+  "src/StaticPHP/Config/ConfigType.php": {
+    "mode": 420,
+    "sha256": "3648b18df32ebb3d3fc2df4e6042b1e8037491c808c58f52dff4cdd6882f5069"
+  },
+  "src/StaticPHP/Config/ConfigValidator.php": {
+    "mode": 420,
+    "sha256": "bf905bc9f6d2d939003ec7ee591168bad4ac2354884d0f0faf150d40b5c4dcc4"
+  },
+  "src/StaticPHP/Config/PackageConfig.php": {
+    "mode": 420,
+    "sha256": "692b1805b554407335f52a22b48b33bdc5567e152671a973f458445a51c6c6a9"
+  },
+  "src/StaticPHP/ConsoleApplication.php": {
+    "mode": 420,
+    "sha256": "b4265197a984b7abfaf46d41bf232559c74fd5a1426472a00bc11c49d086684d"
+  },
+  "src/StaticPHP/DI/ApplicationContext.php": {
+    "mode": 420,
+    "sha256": "3f37c5d36130f6b955e42fc6f8392d9c3d0d49b2b7b735f7dba997bc74bb8ef1"
+  },
+  "src/StaticPHP/DI/CallbackInvoker.php": {
+    "mode": 420,
+    "sha256": "7cad77d64342a0fc658f3a9788f70373d95f3df17b8fe554276a349f7e8beaa5"
+  },
+  "src/StaticPHP/Doctor/CheckResult.php": {
+    "mode": 420,
+    "sha256": "9893402e380e86de2e074caa9962855480d59bd6eb4ba0ee060772d4dba441f0"
+  },
+  "src/StaticPHP/Doctor/Doctor.php": {
+    "mode": 420,
+    "sha256": "235ddb5b26577d30ccbfe7546e23ec83b469efb21ef02314df2fa32f52694ff5"
+  },
+  "src/StaticPHP/Doctor/Item/LinuxToolCheck.php": {
+    "mode": 420,
+    "sha256": "dbb7f9d8d82779c53dd90e0829481310a8279ec3cef2985f64c6561440fb8f55"
+  },
+  "src/StaticPHP/Doctor/Item/MacOSToolCheck.php": {
+    "mode": 420,
+    "sha256": "ea52b389e10fd1b724f636ee300cad22a8a9870d2bdad53533b35b9546cc8102"
+  },
+  "src/StaticPHP/Doctor/Item/OSCheck.php": {
+    "mode": 420,
+    "sha256": "363a4f1e754b4d5c000a622bce36ed4f12c6741b8296f757c7338f8abbd7d8aa"
+  },
+  "src/StaticPHP/Doctor/Item/PkgConfigCheck.php": {
+    "mode": 420,
+    "sha256": "f36ed1f870d22f0e8ba7454ff893d5bdd5a6def14c4a74b8502ecd69b6e7b08f"
+  },
+  "src/StaticPHP/Doctor/Item/Re2cVersionCheck.php": {
+    "mode": 420,
+    "sha256": "a313cc7b13560996b848edc75adaeb056a06ca2eb28229ef21cceeabb6443203"
+  },
+  "src/StaticPHP/Doctor/Item/RegistryCheck.php": {
+    "mode": 420,
+    "sha256": "1fcff8cf77f8f1448f86e5287e2d9252bf4a464c550142eeff4b9101878a2dff"
+  },
+  "src/StaticPHP/Doctor/Item/WindowsToolCheck.php": {
+    "mode": 420,
+    "sha256": "19785841d8e3fd97f00cf4b744d7c7c8345c744ba91239c9889ec6a7c6952031"
+  },
+  "src/StaticPHP/Doctor/Item/ZigCheck.php": {
+    "mode": 420,
+    "sha256": "ab649306d2bb0720a869393017912d99b6021a5cb86d7e25277fd470e239a11d"
+  },
+  "src/StaticPHP/Exception/BuildFailureException.php": {
+    "mode": 420,
+    "sha256": "818d2fa8a4257bf13e9fb36a7db80f85b304558855e3a28aecdb9a5e1e6e89d8"
+  },
+  "src/StaticPHP/Exception/DownloaderException.php": {
+    "mode": 420,
+    "sha256": "f7401dfc7e0584ef667556cc4af282cf42dc0809a65e73f491f31ceaab92aaf2"
+  },
+  "src/StaticPHP/Exception/EnvironmentException.php": {
+    "mode": 420,
+    "sha256": "c7afe3aca1a514401b94f0c11f6f0edefaa45bdae1903fed80f4870cef8f0776"
+  },
+  "src/StaticPHP/Exception/ExceptionHandler.php": {
+    "mode": 420,
+    "sha256": "830d93c6404f499df78bc1c8746a8a478abf404b9d21958cbeb24fa27fa5add3"
+  },
+  "src/StaticPHP/Exception/ExecutionException.php": {
+    "mode": 420,
+    "sha256": "835630c5ae00cc91fc054153758c1d04563408b388c437d22f1f45b2e470af02"
+  },
+  "src/StaticPHP/Exception/FileSystemException.php": {
+    "mode": 420,
+    "sha256": "ea66f4cf0d41dfb8f6f11ca9c5a0da31f72196fa43670848c1984dbb0d0f4853"
+  },
+  "src/StaticPHP/Exception/InterruptException.php": {
+    "mode": 420,
+    "sha256": "a7a2843077e281bfeee252463eb94c9fb1cadf35865be032c18ef915a084c54e"
+  },
+  "src/StaticPHP/Exception/PatchException.php": {
+    "mode": 420,
+    "sha256": "14fab21901591e68a232320c59be2abece44aa3e75269d31090634ad3c13925f"
+  },
+  "src/StaticPHP/Exception/RegistryException.php": {
+    "mode": 420,
+    "sha256": "c6e6f8bb032204844f3bdc19e1ef2b7963df5a78508d7f0b9c7b92e197f7e143"
+  },
+  "src/StaticPHP/Exception/SPCException.php": {
+    "mode": 420,
+    "sha256": "29da88a87418b4725e5c7513369291d64c1ac8d7f5a790d25e20064a1f1bdee2"
+  },
+  "src/StaticPHP/Exception/SPCInternalException.php": {
+    "mode": 420,
+    "sha256": "f15713ad9f914ef0c7c87bbe05f489cc75d4f42e352cbf281547c4d3d0d7bcf6"
+  },
+  "src/StaticPHP/Exception/SkipException.php": {
+    "mode": 420,
+    "sha256": "614c50c9ba6ee3389542fe1199933eda50b464e9b433eef608e614791c6a098e"
+  },
+  "src/StaticPHP/Exception/ValidationException.php": {
+    "mode": 420,
+    "sha256": "8a07c96e1e663fbbc25aa612c9721456a9a52d06b460c1269118d6e4484035be"
+  },
+  "src/StaticPHP/Exception/WrongUsageException.php": {
+    "mode": 420,
+    "sha256": "e295d984ae0b1da16dc957bd7884059ea917016473cf194fe26bb25ff260484c"
+  },
+  "src/StaticPHP/Package/InstallStamp.php": {
+    "mode": 420,
+    "sha256": "5292a2b38e6586f251abbfe442a8d1015ee46831170a85c3b54d90f56279f507"
+  },
+  "src/StaticPHP/Package/LibraryPackage.php": {
+    "mode": 420,
+    "sha256": "28a00f2590118d1fd7bceeedda32c7f13b8751cbe9b09efd579cb861125c40e3"
+  },
+  "src/StaticPHP/Package/Package.php": {
+    "mode": 420,
+    "sha256": "b360ae70dd6895e440bac33d961344e71f0098c139b030041665ceca5948b8ea"
+  },
+  "src/StaticPHP/Package/PackageBuilder.php": {
+    "mode": 420,
+    "sha256": "1e1863b8526e273a4d1b03900604d7423b951fe4bed904424161a88bde0b01b4"
+  },
+  "src/StaticPHP/Package/PackageCallbacksTrait.php": {
+    "mode": 420,
+    "sha256": "8937cf3b8a101bf1bf521672df72b93ce055342636f2a4a8b5a16c6697ba4f75"
+  },
+  "src/StaticPHP/Package/PackageInstaller.php": {
+    "mode": 420,
+    "sha256": "1830894c327d795d8744440af7ec21dc78e77d45d99f3e7238fb423960486354"
+  },
+  "src/StaticPHP/Package/PhpExtensionPackage.php": {
+    "mode": 420,
+    "sha256": "d0dacb8b2ce2496a8620d867e11984ff059767a8088e83e0f919dc1543433d8d"
+  },
+  "src/StaticPHP/Package/TargetPackage.php": {
+    "mode": 420,
+    "sha256": "915956ba336129a75f2a9d4c3e2d71229b82032688b43fd7bf6d0e0dd3983682"
+  },
+  "src/StaticPHP/Package/ToolPackage.php": {
+    "mode": 420,
+    "sha256": "28ce53a800f98a4ce6f7fdf855f748c3960243b8375bc6466984050d4d9c12d2"
+  },
+  "src/StaticPHP/Package/ToolVersionRegistry.php": {
+    "mode": 420,
+    "sha256": "b0261284d9cd84c6f650a2c87a5af2b89f5c4b0aa988f63bc1a36f17d82cbc54"
+  },
+  "src/StaticPHP/Registry/ArtifactLoader.php": {
+    "mode": 420,
+    "sha256": "40d359403df7b101e9f8bc4658075b0ed76137c7953d6d91263dc3b4fb105a1a"
+  },
+  "src/StaticPHP/Registry/DoctorLoader.php": {
+    "mode": 420,
+    "sha256": "88b18bd855c6e8fc5a05a0b840c209cb6cc357275cf0a9fd52a50403397b125b"
+  },
+  "src/StaticPHP/Registry/PackageLoader.php": {
+    "mode": 420,
+    "sha256": "52acd223d387f2e6438b8dceee97eced46acd36519ebbd5a3a7ef97f1bdf567d"
+  },
+  "src/StaticPHP/Registry/Registry.php": {
+    "mode": 420,
+    "sha256": "4ad6591a3177d6c4e4ea7a40d0ab7f15c6f7e2bce4d9210aaa0aa7890a1ee478"
+  },
+  "src/StaticPHP/Runtime/Executor/Executor.php": {
+    "mode": 420,
+    "sha256": "c67a701635c504d6189153ec1c1f958327166ee922ef033cd7356c373afd7fc3"
+  },
+  "src/StaticPHP/Runtime/Executor/UnixAutoconfExecutor.php": {
+    "mode": 420,
+    "sha256": "53a7265a33c86ce23a8b9aa73e4cc12e5605e28f4d177b9138febb1c98563f1e"
+  },
+  "src/StaticPHP/Runtime/Executor/UnixCMakeExecutor.php": {
+    "mode": 420,
+    "sha256": "cf2620497a4f8fc1f082ab96fc0965367798314b61ceef28a0ed9e0e503787d6"
+  },
+  "src/StaticPHP/Runtime/Executor/WindowsCMakeExecutor.php": {
+    "mode": 420,
+    "sha256": "6ee6bdbafcae23003a640d805c4a5f53483b9db3daa52ce7351f663230ee66de"
+  },
+  "src/StaticPHP/Runtime/Shell/DefaultShell.php": {
+    "mode": 420,
+    "sha256": "0aa2a38abca567208ad458d1ef525c97781d56eefe78271f21686c8ce6537990"
+  },
+  "src/StaticPHP/Runtime/Shell/Shell.php": {
+    "mode": 420,
+    "sha256": "bdfc7b6e138a4f66e987dfd147477cae3bec820691c58136e667e06e90fbe6ec"
+  },
+  "src/StaticPHP/Runtime/Shell/UnixShell.php": {
+    "mode": 420,
+    "sha256": "5e819758303e2ccbc7d9f727eaf4e48e73d804567830e83ddbbe118fd90b9b9c"
+  },
+  "src/StaticPHP/Runtime/Shell/WindowsCmd.php": {
+    "mode": 420,
+    "sha256": "95accac08c92d78fcd810803c7fbd405738318897906c9d2f8dee25a92247c19"
+  },
+  "src/StaticPHP/Runtime/SystemTarget.php": {
+    "mode": 420,
+    "sha256": "4fa5e2348420ae973b8f93f51855632e2976a578ef83e3e990960cd7c8bf215d"
+  },
+  "src/StaticPHP/Skeleton/ExecutorGenerator.php": {
+    "mode": 420,
+    "sha256": "f262e11e296703f869ee666e7e5415d6a7efb08032cdf0d75493f94db36d0f8d"
+  },
+  "src/StaticPHP/Toolchain/ClangBrewToolchain.php": {
+    "mode": 420,
+    "sha256": "2bc60be603c385ad0cd399ecdc694fba468463d7fdfd6be3edaff394721488b5"
+  },
+  "src/StaticPHP/Toolchain/ClangNativeToolchain.php": {
+    "mode": 420,
+    "sha256": "6abc1cde15fc31f4b95b5546571cfa283e20c304671dc7a9ea60eb0763385cf7"
+  },
+  "src/StaticPHP/Toolchain/ClangPortsToolchain.php": {
+    "mode": 420,
+    "sha256": "7e3893e8958ce37a483d4ff6cccbe9fee84317cd5e0d60ab90a72fb531e1e04b"
+  },
+  "src/StaticPHP/Toolchain/GccNativeToolchain.php": {
+    "mode": 420,
+    "sha256": "3852d67a3ac9192aed2cc5febc1bc30611e4f16eb2672853eab37dcce4c655fb"
+  },
+  "src/StaticPHP/Toolchain/Interface/PackageRequirementsInterface.php": {
+    "mode": 420,
+    "sha256": "0328729ddc4553f514ab38c2998c730f99672064107a5e7c90b9f936479d4df9"
+  },
+  "src/StaticPHP/Toolchain/Interface/ToolchainInterface.php": {
+    "mode": 420,
+    "sha256": "6009618f2d7ba21e7c8b6ad039e9a70b16f287655dcc3f7380bf911aad95b6dc"
+  },
+  "src/StaticPHP/Toolchain/Interface/UnixToolchainInterface.php": {
+    "mode": 420,
+    "sha256": "31dd3b86943652e550f10d27f9b6149463ea62b628098c0cb6ed0f3d3dd639de"
+  },
+  "src/StaticPHP/Toolchain/MSVCToolchain.php": {
+    "mode": 420,
+    "sha256": "510105b8909d2690feff3b4e1bd02a0f0921126497b2df45abe599c437e22e8d"
+  },
+  "src/StaticPHP/Toolchain/MuslToolchain.php": {
+    "mode": 420,
+    "sha256": "f9adb31134d1b5b3926441c7be9dc6f90a5c7ef42615c2d9cb4ba767f2044412"
+  },
+  "src/StaticPHP/Toolchain/ToolchainManager.php": {
+    "mode": 420,
+    "sha256": "31570571dbabdf8d44cbd1a5f12930d0e1a8ee128998032877f4d8abb615220f"
+  },
+  "src/StaticPHP/Toolchain/ZigToolchain.php": {
+    "mode": 420,
+    "sha256": "c184234deaadba194237bf0f9420813dedee89adb4dd021e09e6e22190218fca"
+  },
+  "src/StaticPHP/Util/BuildManifestDumper.php": {
+    "mode": 420,
+    "sha256": "437ab61cedd78cd4b4e4a18016602942887190771ebae51beb74cc9561e83b8f"
+  },
+  "src/StaticPHP/Util/BuildRootTracker.php": {
+    "mode": 420,
+    "sha256": "15c1a9ba58be97dd5e2bd57501a1fde45a921da07074dcb8115c088a4816f623"
+  },
+  "src/StaticPHP/Util/DependencyResolver.php": {
+    "mode": 420,
+    "sha256": "92be69266fb31d4dd95c817a77445a5ff1f414b3e40e4d3fcbfc8ed8f0762d8b"
+  },
+  "src/StaticPHP/Util/DirDiff.php": {
+    "mode": 420,
+    "sha256": "8935fd462e568cd6bdf4967325478556781ddcf3417abd0b30c9c8c8749da14a"
+  },
+  "src/StaticPHP/Util/FileSystem.php": {
+    "mode": 420,
+    "sha256": "9139d1017721133eea9f7056c597a5d3e4a2178e4c57ad43fd4532691ae26565"
+  },
+  "src/StaticPHP/Util/GlobalEnvManager.php": {
+    "mode": 420,
+    "sha256": "3fe4413cb2124a3cb7b452e26b16841320554cedd54f7e27533d6d4bbd93e944"
+  },
+  "src/StaticPHP/Util/GlobalPathTrait.php": {
+    "mode": 420,
+    "sha256": "54962980b42bdbc8f2c6b7aacb8abff5a9aa5f7ab1fe1be8aa52b121187b6ed1"
+  },
+  "src/StaticPHP/Util/InteractiveTerm.php": {
+    "mode": 420,
+    "sha256": "62050856418370674519b869d94f70f7626e4862191c5dcc99b46bc360ef8a18"
+  },
+  "src/StaticPHP/Util/LicenseDumper.php": {
+    "mode": 420,
+    "sha256": "60cb2704515587713d23c7d470ddac0ae38cc7fc365d78e49e83f397ef7286ad"
+  },
+  "src/StaticPHP/Util/PkgConfigUtil.php": {
+    "mode": 420,
+    "sha256": "1fa435e5246c441c50b49fa6f91424ddb6f0b207b28422f52fa2dab4bf94c6cb"
+  },
+  "src/StaticPHP/Util/SPCConfigUtil.php": {
+    "mode": 420,
+    "sha256": "5c9e7de1797bd177a1f588faf9353016400ec5cbd55b6bc4a377df515d1ad63f"
+  },
+  "src/StaticPHP/Util/SourcePatcher.php": {
+    "mode": 420,
+    "sha256": "eab1e3529e6619adbcce35a428036552d861280fcce120d8f1b38a9d5ed2b17e"
+  },
+  "src/StaticPHP/Util/System/LinuxUtil.php": {
+    "mode": 420,
+    "sha256": "4960d0e6a91cdf155744ad35b52313d69e58f6a61dbd195cf0b45a9ebcb81c5a"
+  },
+  "src/StaticPHP/Util/System/MacOSUtil.php": {
+    "mode": 420,
+    "sha256": "74a8ac106ea9b21e30e8c582c430c446951b4ed097feff6dc3ad32063c309df2"
+  },
+  "src/StaticPHP/Util/System/UnixUtil.php": {
+    "mode": 420,
+    "sha256": "8be37c4b71eaa97a9b37c0293f00f9c81e09dfc72b9351eb66112046d3aa64b8"
+  },
+  "src/StaticPHP/Util/System/WindowsUtil.php": {
+    "mode": 420,
+    "sha256": "cf49b7757099cb2d036d7d34c58801d581ad837360c5d787506c7d56b463f0b7"
+  },
+  "src/StaticPHP/Util/V2CompatLayer.php": {
+    "mode": 420,
+    "sha256": "30f698b5f9a80d28176b84fed9a6e8354e5ad1e6699d939e55e522e9950296b5"
+  },
+  "src/bootstrap.php": {
+    "mode": 420,
+    "sha256": "094df3269a8ed51b7154dca2c67053654c7d6cd7033452df2d191dd21195258e"
+  },
+  "src/globals/common-tests/embed.c": {
+    "mode": 420,
+    "sha256": "fc971f41c9ff1e0004739cb817392c4d121660f731334f96f65ab43af38446e6"
+  },
+  "src/globals/common-tests/embed.php": {
+    "mode": 420,
+    "sha256": "5040d624c2aff71f8896e61fc06c92e1a5fc0bfeb31144a24680e6109f5d3e8e"
+  },
+  "src/globals/common-tests/micro_zend_mm_heap_corrupted.txt": {
+    "mode": 420,
+    "sha256": "51dc1c70538ac57d2d4c353dd6033ba5173c1edc8470adfc4deca7d984cc1c13"
+  },
+  "src/globals/defines.php": {
+    "mode": 420,
+    "sha256": "9cb3653e45b506769f09d175a001418b1ad5ead3adccf06aa73f04bf32daecb3"
+  },
+  "src/globals/ext-tests/ast.php": {
+    "mode": 420,
+    "sha256": "b926b2d7f86e21d42b1a634e754a92886e10bb4907e849fb4848919751a7a49f"
+  },
+  "src/globals/ext-tests/bcmath.php": {
+    "mode": 420,
+    "sha256": "cf605a909db5964648343896ae9d916779bd6eee95a91395baa177a583a521e7"
+  },
+  "src/globals/ext-tests/brotli.php": {
+    "mode": 420,
+    "sha256": "6d809ce02c44c4801ae08ca8423524c6435b18a11cdb92ef7ffac657a08ef6aa"
+  },
+  "src/globals/ext-tests/bz2.php": {
+    "mode": 420,
+    "sha256": "2372edc13e3d63b938794d378019ac986f9e4ae64c8f11b294981b85b4851eca"
+  },
+  "src/globals/ext-tests/calendar.php": {
+    "mode": 420,
+    "sha256": "715b6e1d422aff0454068608cf23d097c879eb1d5a315bf4838e15711199ab66"
+  },
+  "src/globals/ext-tests/curl.php": {
+    "mode": 420,
+    "sha256": "c8ef7a1f79315963b17a742b1891df8b97e9e21a43b0f70469e8d410b8ac2536"
+  },
+  "src/globals/ext-tests/decimal.php": {
+    "mode": 420,
+    "sha256": "75376fd550e15bc2802f0b211ce08537b598aee7552dc57dc194bcfa6e538259"
+  },
+  "src/globals/ext-tests/dio.php": {
+    "mode": 420,
+    "sha256": "c6abc17643d3530b8f9de384fc40427b8f24525df3dd6536d5da87b94eef9c1f"
+  },
+  "src/globals/ext-tests/dom.php": {
+    "mode": 420,
+    "sha256": "0fd57478bc8a9ea608d10bcff64dce8f49cbaff60eeb28f888c84f3ae3ed5287"
+  },
+  "src/globals/ext-tests/filter.php": {
+    "mode": 420,
+    "sha256": "7c7af5c53f1d5ef768b19ff914ccb9537f10c97560e4c445078ebd2860fb55bf"
+  },
+  "src/globals/ext-tests/gd.php": {
+    "mode": 420,
+    "sha256": "4f88b8c9206e07c487fb62a866004ea8c251a69a141e8cdc4bbacc89e4d35f1f"
+  },
+  "src/globals/ext-tests/gettext.php": {
+    "mode": 420,
+    "sha256": "858db0e2ab550932c4b9c9a8e70bf93ba9cec3dac3efc900aaff687640ecf42f"
+  },
+  "src/globals/ext-tests/gmssl.php": {
+    "mode": 420,
+    "sha256": "d98c264cb6063dcad38027d03adbf50f601c4368908463c9751b5b37a0b16bf9"
+  },
+  "src/globals/ext-tests/grpc.php": {
+    "mode": 420,
+    "sha256": "fd31d0e30b55fe62fd96ee1f2a46fdeb55df9af2c2ac88531a36996871dadbb2"
+  },
+  "src/globals/ext-tests/iconv.php": {
+    "mode": 420,
+    "sha256": "3b84bf910e8d4f001b2e272bfa5bf4ef6aabf4f15d722bd8ec333520f1ac6ad2"
+  },
+  "src/globals/ext-tests/imagick.php": {
+    "mode": 420,
+    "sha256": "f7c5102422911a6c6b2430552f9aedf54dc7ca8e8d6181e6a907dac9f74909cf"
+  },
+  "src/globals/ext-tests/intl.php": {
+    "mode": 420,
+    "sha256": "4e04db65c70d03d735110ee651defa47c4ed0c7ad7f27e8d761e093f14b5a740"
+  },
+  "src/globals/ext-tests/lz4.php": {
+    "mode": 420,
+    "sha256": "3f97cb97953ab221b00890c10fa676fcf060370acd6de62ccb357f3a42c2afef"
+  },
+  "src/globals/ext-tests/msgpack.php": {
+    "mode": 420,
+    "sha256": "7c97728c9e049e74cc433acad4091ea412c4aab819687d775ca229ea5cb03d4f"
+  },
+  "src/globals/ext-tests/openssl.php": {
+    "mode": 420,
+    "sha256": "900f513bb2283865537baebe741701c28ccf758e7789c48892097cffd823118f"
+  },
+  "src/globals/ext-tests/opentelemetry.php": {
+    "mode": 420,
+    "sha256": "4fa2f1d6e09d021f94e77e0ce230e40ce8917ebb68e0af91ee03fd8d8a4657fe"
+  },
+  "src/globals/ext-tests/parallel.php": {
+    "mode": 420,
+    "sha256": "48a331cee221daf426c5cba67871415205cfa52b833ab3d458799096b325efeb"
+  },
+  "src/globals/ext-tests/pdo_sqlite.php": {
+    "mode": 420,
+    "sha256": "92da3b86c423ab3ae9792750a611f2e5943156aac2525144b87d85dfdeeafa66"
+  },
+  "src/globals/ext-tests/redis.php": {
+    "mode": 420,
+    "sha256": "a9dbbd898faf9fd310ebf415fdfe068f676aa3f9a70f156ff3752271927e8186"
+  },
+  "src/globals/ext-tests/sqlite3.php": {
+    "mode": 420,
+    "sha256": "d33963f36df8c9682f21a45291849e700fc0bb7d50f800fe5034f6fa740cdd2f"
+  },
+  "src/globals/ext-tests/swoole.php": {
+    "mode": 420,
+    "sha256": "c294458df65c3ec28f26023458b768f3110a889342a15b09e9c29f42ab10b7c6"
+  },
+  "src/globals/ext-tests/uuid.php": {
+    "mode": 420,
+    "sha256": "e07543a00c26effcd49b53564a57efde140ef84011735591db2ca6c491af7f8a"
+  },
+  "src/globals/ext-tests/xz.php": {
+    "mode": 420,
+    "sha256": "ea7c5da7dced4dc631c6fb8c733b8c11bf17abe20a90303550dcaf10ff68af59"
+  },
+  "src/globals/ext-tests/zip.php": {
+    "mode": 420,
+    "sha256": "003180490d6f2af41d34db2ba376127c870130daef2ad0bfebb2c20f4fe66b44"
+  },
+  "src/globals/ext-tests/zlib.php": {
+    "mode": 420,
+    "sha256": "c8581ca447dc156adf5c3bc2d3e2bdfb96f801e008788e0a96e68ef6d17d885d"
+  },
+  "src/globals/ext-tests/zstd.php": {
+    "mode": 420,
+    "sha256": "f5808c2171d72344e549695e4b643dc1968bf83b8010c8c4b7f87dabfa4bcefe"
+  },
+  "src/globals/extra/Apache_LICENSE": {
+    "mode": 420,
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "src/globals/extra/Makefile-sqlite": {
+    "mode": 420,
+    "sha256": "87f367b88613c7a0f4032274e96defdd6c9aef37363f3517e370569ed910df9b"
+  },
+  "src/globals/extra/gd_config_80.w32": {
+    "mode": 420,
+    "sha256": "2189637f07a155c97d463d5fd3da878c1d780024d0a61d1e1ddc38683d6c5632"
+  },
+  "src/globals/extra/gd_config_81.w32": {
+    "mode": 420,
+    "sha256": "d322253bc23c1ccffcf2bb0be0b21cd6b926ba43049dad1264d0bbfeec2cd7d0"
+  },
+  "src/globals/extra/gd_config_85.w32": {
+    "mode": 420,
+    "sha256": "4b6115f175e7e2db3d12f16ceeb899cb2fc999873f9b381aedf9b6d59358e25a"
+  },
+  "src/globals/extra/gd_config_86.w32": {
+    "mode": 420,
+    "sha256": "0227e4d30f6d3a52e18b0b97fe286d011121838ab55d2312a05fdebe4374ee9d"
+  },
+  "src/globals/extra/libcares_dnsinfo.h": {
+    "mode": 420,
+    "sha256": "cf78f8d07b6ba38031ddc1ede90b87b6a2d27a6ca89efe9a4010d07557b667cf"
+  },
+  "src/globals/extra/libyaml_config.h.in": {
+    "mode": 420,
+    "sha256": "7423a3713cc67f96c18ed44886f6045fc0e125e0344b0a3314ba75af3da2bed3"
+  },
+  "src/globals/extra/libyaml_yamlConfig.cmake.in": {
+    "mode": 420,
+    "sha256": "ccfdb7ce5ae6fa0617e97dbe8071ddb44b77ad3d68660c1e5e41b33e0cfa2d24"
+  },
+  "src/globals/extra/micro-triple-Makefile.frag": {
+    "mode": 420,
+    "sha256": "904e6ad3d582a379baceffa2eb14e45b1e447a8990b66cec3ad2df5cf276a1eb"
+  },
+  "src/globals/extra/snmp-ext-config-old.m4": {
+    "mode": 420,
+    "sha256": "eca4f56f42adc165ad99b0b91428c2de984418e7bac242fabd12d2df111daa1c"
+  },
+  "src/globals/functions.php": {
+    "mode": 420,
+    "sha256": "99e121ac2c309ed5a12381cac627d8b9ca397beb31449f375d3a212bec815141"
+  },
+  "src/globals/internal-env.php": {
+    "mode": 420,
+    "sha256": "9a78ef7145f23065822c3443fb7f208ca3f489bd558d4e2acd8848ce4d8ff902"
+  },
+  "src/globals/licenses/bzip2.txt": {
+    "mode": 420,
+    "sha256": "d572faac0098a07d00e299803df4acc61036ad595f1bd95f2da792f362462a01"
+  },
+  "src/globals/licenses/gmp.txt": {
+    "mode": 420,
+    "sha256": "e6f4537e9aba6fb633d8a5677a8a805edc9950a009581e2249b1f2aca0b843a9"
+  },
+  "src/globals/licenses/icu.txt": {
+    "mode": 420,
+    "sha256": "e55522d81edc687a341a4411e0776e54ca654e90147f354a90458aaced4116af"
+  },
+  "src/globals/licenses/postgresql.txt": {
+    "mode": 420,
+    "sha256": "3d6af92ff8a4c2cdf69afb1cf44edea727922f5cd0cf8b5f72b11cdecac8fdfd"
+  },
+  "src/globals/licenses/sqlite.txt": {
+    "mode": 420,
+    "sha256": "9c6479123f32a1ed50d9a0af203dfe8972e65035b0cdeef436b5f8d0924517fe"
+  },
+  "src/globals/licenses/zlib.txt": {
+    "mode": 420,
+    "sha256": "73be3aac4576e17468a4315d385a8387e1c898dbc96de4e55dae04b012eb2b35"
+  },
+  "src/globals/patch/0001_imap_macos.patch": {
+    "mode": 420,
+    "sha256": "1d25845bdc5dc208a4f5bbb439642ccfdddf4a0d04bed9c9df62206728d76d37"
+  },
+  "src/globals/patch/attr_alpine_gethostname.patch": {
+    "mode": 420,
+    "sha256": "d7565809a50ed5cc704af9a1078d4d90b12f29574879d86db1751e751c9b5b7b"
+  },
+  "src/globals/patch/ffi_centos7_fix_O3_strncmp.patch": {
+    "mode": 420,
+    "sha256": "4eeb73bbc79b8dc1cbdf9be8735717ce74975d90c7c41eda7929efcc3381e22e"
+  },
+  "src/globals/patch/imagick_php84_before_30800.patch": {
+    "mode": 420,
+    "sha256": "b36f85483570905219687688683194405c58e7f3fcea9b866b879e1b577ace84"
+  },
+  "src/globals/patch/libaom_posix_implict.patch": {
+    "mode": 420,
+    "sha256": "9b67732b5eafa320d7cf3f003bbaeef8f14b0705f74564c8dfa5946b91e77cd0"
+  },
+  "src/globals/patch/musl-1.2.5_CVE-2025-26519_0001.patch": {
+    "mode": 420,
+    "sha256": "8f84c6c23e34c5cb839a4009537d2dbcd90bb2a42d4dd1873120449a0be7adba"
+  },
+  "src/globals/patch/musl-1.2.5_CVE-2025-26519_0002.patch": {
+    "mode": 420,
+    "sha256": "fa82af1748d279dd66b8cbff08456a54a4dde7f5ccf40741fc211f1cfa188ec3"
+  },
+  "src/globals/patch/musl_static_readline.patch": {
+    "mode": 420,
+    "sha256": "6b40fd7beb627fe49a2382900cc02b6550b040203562eff1351a79ccb266b6fb"
+  },
+  "src/globals/patch/php-src-patches/Readme.md": {
+    "mode": 420,
+    "sha256": "e02106ea5dee36e956407344b0760c25d719929bf0f4518d12555fb40c58d981"
+  },
+  "src/globals/patch/php-src-patches/cli_checks_80.patch": {
+    "mode": 420,
+    "sha256": "2c562d0e02e96a90a7b77de504f5f98a61e33c2811c1398cf2bc04a2282c1ea6"
+  },
+  "src/globals/patch/php-src-patches/cli_checks_81.patch": {
+    "mode": 420,
+    "sha256": "6a57a31b46c62c76757e35cb8dff4ed84a80772f35356d718c7c99286f844270"
+  },
+  "src/globals/patch/php-src-patches/cli_checks_83.patch": {
+    "mode": 420,
+    "sha256": "4f0bcbf2126afd5bb896f8b2e5a0f4f8515eb07b816b635270094b001903178c"
+  },
+  "src/globals/patch/php-src-patches/cli_checks_84.patch": {
+    "mode": 420,
+    "sha256": "ed46e20b8d08cf156c5ab459df9c98d834e5f140cef697290e2539aaa60c7bcb"
+  },
+  "src/globals/patch/php-src-patches/cli_checks_85.patch": {
+    "mode": 420,
+    "sha256": "8590cd4e4dd0b4cab94d6a38185feb88ce836559cd7891c6427efda485c67315"
+  },
+  "src/globals/patch/php-src-patches/cli_checks_86.patch": {
+    "mode": 420,
+    "sha256": "c78176c506debc59af756b8de0d7f786964bbaa709dbdef45b57d8f9088dbcff"
+  },
+  "src/globals/patch/php-src-patches/cli_static_80.patch": {
+    "mode": 420,
+    "sha256": "6e914fe67c4de2b6290caf10276d072b211ce2110493612a90ba45c38895c3a8"
+  },
+  "src/globals/patch/php-src-patches/cli_static_84.patch": {
+    "mode": 420,
+    "sha256": "2fd01f6747a9f4806f2d49aee38f8f1e4df89cf21ac2788ead20ab639745c75d"
+  },
+  "src/globals/patch/php-src-patches/cli_static_85.patch": {
+    "mode": 420,
+    "sha256": "d7d8adbf5cf8551efbf001584bdadb1c519d5961789ff13ac3a045f3fc49bbd8"
+  },
+  "src/globals/patch/php-src-patches/comctl32.patch": {
+    "mode": 420,
+    "sha256": "ffac00a52f815ba52f9f72e2a72c8faa535ff59b907c8221f4250851415f352f"
+  },
+  "src/globals/patch/php-src-patches/disable_huge_page_80.patch": {
+    "mode": 420,
+    "sha256": "354f578bf3c086a87eb662819e02d2475524d03144a3134f76c1a06d45c446c1"
+  },
+  "src/globals/patch/php-src-patches/disable_huge_page_84.patch": {
+    "mode": 420,
+    "sha256": "fde4dc67c484208af231f9476562ce9386325109be6b584fad550be5da59241b"
+  },
+  "src/globals/patch/php-src-patches/macos_iconv_80.patch": {
+    "mode": 420,
+    "sha256": "3528f91cb88c13b0498c5020784ceb0f902417aed67abb1919a91d133c5cfc03"
+  },
+  "src/globals/patch/php-src-patches/macos_iconv_81.patch": {
+    "mode": 420,
+    "sha256": "3528f91cb88c13b0498c5020784ceb0f902417aed67abb1919a91d133c5cfc03"
+  },
+  "src/globals/patch/php-src-patches/macos_iconv_82.patch": {
+    "mode": 420,
+    "sha256": "3528f91cb88c13b0498c5020784ceb0f902417aed67abb1919a91d133c5cfc03"
+  },
+  "src/globals/patch/php-src-patches/macos_iconv_83.patch": {
+    "mode": 420,
+    "sha256": "3528f91cb88c13b0498c5020784ceb0f902417aed67abb1919a91d133c5cfc03"
+  },
+  "src/globals/patch/php-src-patches/macos_iconv_84.patch": {
+    "mode": 420,
+    "sha256": "f0f19642ee82cc58b16386c21be9eaad9cd7049bc71954a15572e967acde57ec"
+  },
+  "src/globals/patch/php-src-patches/phar_80.patch": {
+    "mode": 420,
+    "sha256": "b74a9391a9fd70b3f970b29639109edcbf1fbec775daac1c25aa02fc4e6efd6b"
+  },
+  "src/globals/patch/php-src-patches/phar_81.patch": {
+    "mode": 420,
+    "sha256": "d54d69d5321bdd17b767a5bba89f8f75ffe1e700de3af0edb2e96eadacee5397"
+  },
+  "src/globals/patch/php-src-patches/php2shell_74.patch": {
+    "mode": 420,
+    "sha256": "5fe57ca6ee96d59b36c6e0ca842843c50884f177bef1e85234cf669b577f5e48"
+  },
+  "src/globals/patch/php-src-patches/php2shell_80.patch": {
+    "mode": 420,
+    "sha256": "534478c973cef6f493605b7af907f639a364912ee92c24598ddae44c3bc72d1c"
+  },
+  "src/globals/patch/php-src-patches/php2shell_81.patch": {
+    "mode": 420,
+    "sha256": "c85ad0fddcbff7f2318617eeaa54d271135463b5bf70a01228447e3ed78de96e"
+  },
+  "src/globals/patch/php-src-patches/static_extensions_win32_80.patch": {
+    "mode": 420,
+    "sha256": "0c20ed82d96132fe8b3fdac7f20b6e5454e9408a530c0c45f1073196443bee18"
+  },
+  "src/globals/patch/php-src-patches/static_extensions_win32_83.patch": {
+    "mode": 420,
+    "sha256": "ee6f6efd4e7d5ba298fbef477b7cb2b799ed527759a2148d2b5d2584948638c9"
+  },
+  "src/globals/patch/php-src-patches/static_extensions_win32_84.patch": {
+    "mode": 420,
+    "sha256": "598e81cb612f5d1c500ba9cd17ec08ffcc2d98b83f6a45bb84659315bca6bc3a"
+  },
+  "src/globals/patch/php-src-patches/static_extensions_win32_85.patch": {
+    "mode": 420,
+    "sha256": "6c1ecf6bd4d185bfaaf58cc08f24bd4eab10bc28a108a965f9841981406a1f49"
+  },
+  "src/globals/patch/php-src-patches/static_opcache_80.patch": {
+    "mode": 420,
+    "sha256": "aa1fadae401a94d40312a48af6794977c5069bf86f0ac80a7a19897ffd5ea8c6"
+  },
+  "src/globals/patch/php-src-patches/static_opcache_81.patch": {
+    "mode": 420,
+    "sha256": "b766d797cfe40ffc1e1602d486b1b3a35ec163567d2dd45cc29bf7198fff5d3f"
+  },
+  "src/globals/patch/php-src-patches/static_opcache_82.patch": {
+    "mode": 420,
+    "sha256": "36e0cbbca936d10d1a9184f52598f9ed5a059648702d01ab5d0b7aaebd205a7a"
+  },
+  "src/globals/patch/php-src-patches/static_opcache_83.patch": {
+    "mode": 420,
+    "sha256": "b35980cca7102a5335c19fa2b340dee3101f2ceed7c489966c9edc3ba035d6d4"
+  },
+  "src/globals/patch/php-src-patches/static_opcache_84.patch": {
+    "mode": 420,
+    "sha256": "be604e91b275b3de5c86096f1defff043f702c1207d6c28c446bb2637b1e9882"
+  },
+  "src/globals/patch/php-src-patches/static_opcache_85.patch": {
+    "mode": 420,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "src/globals/patch/php-src-patches/vcruntime140_74.patch": {
+    "mode": 420,
+    "sha256": "c25cca415d4254cbc3e5a1de165ea5a80b16bc915e162b3637c9e51675628e1f"
+  },
+  "src/globals/patch/php-src-patches/vcruntime140_80.patch": {
+    "mode": 420,
+    "sha256": "62d0a66aa5ea58a1f6a82dd84911cf0ccd6ce9dbc5655caf6d848a249da290e8"
+  },
+  "src/globals/patch/php-src-patches/win32_74.patch": {
+    "mode": 420,
+    "sha256": "59d1a1391f2a40b42ac6504937f843057b4956f045929590776120a46f028d55"
+  },
+  "src/globals/patch/php-src-patches/win32_80.patch": {
+    "mode": 420,
+    "sha256": "5fb3006a721e178bb97df10faa3d1610f46d413beedba06ea655ca90cc4a9eed"
+  },
+  "src/globals/patch/php-src-patches/win32_82.patch": {
+    "mode": 420,
+    "sha256": "2280595064af92aa4a0e48c625f639dc35b0e47f45a933022e2d90301ca844ef"
+  },
+  "src/globals/patch/php-src-patches/win32_85.patch": {
+    "mode": 420,
+    "sha256": "e2374e18e0751705a29a279beb3f544e390d0a69a86a7cef0a79ed9a6969d46a"
+  },
+  "src/globals/patch/php-src-patches/win32_api_80.patch": {
+    "mode": 420,
+    "sha256": "a04575d9e5c2f55b9ed7a59b96da60e976068a97f45f2dc1d3d45776b316e08b"
+  },
+  "src/globals/patch/php-src-patches/win32_api_84.patch": {
+    "mode": 420,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "src/globals/patch/php-src-patches/zend_stream.patch": {
+    "mode": 420,
+    "sha256": "c555cac5790946de1e31c41f8f018052c0569bd73085eb559cc375d730d7e8ae"
+  },
+  "src/globals/patch/pkg-config_gcc15.patch": {
+    "mode": 420,
+    "sha256": "f7d32024b393db9afd7369454f0687a2421000d55c1ce546f685538eb0898e54"
+  },
+  "src/globals/patch/rar_unrar_get_cpuid.patch": {
+    "mode": 420,
+    "sha256": "977a061632e6f52389ef227935cfddcb084d26fa3421631564238bd22a0143f1"
+  },
+  "src/globals/patch/spc_fix_alpine_build_php80.patch": {
+    "mode": 420,
+    "sha256": "d49fb1ae8558e5fc6d03e21c220240ff79277071b2f9ae385b2e629a488073e4"
+  },
+  "src/globals/patch/spc_fix_avx512_cache_before_80400.patch": {
+    "mode": 420,
+    "sha256": "9a90df7cd15a667a4a6c6f60272cf0205318ce28841b60d9d1e9367b3e2652d4"
+  },
+  "src/globals/patch/spc_fix_libxml2_12_php80.patch": {
+    "mode": 420,
+    "sha256": "0711ade2e51cf504fe9847a03b6d0649476034aaa69de77a3c7cffb54a1cd3bb"
+  },
+  "src/globals/patch/spc_fix_libxml2_12_php81.patch": {
+    "mode": 420,
+    "sha256": "0a50f3b83ae36a96d8bb855467395656c48a63aed89440e29780ac94a0f603dd"
+  },
+  "src/globals/patch/spc_fix_static_opcache_before_80222.patch": {
+    "mode": 420,
+    "sha256": "4727319537322453b1e88403beb114bd192d68e3fddd7fb7d5d0a4d3f0a1286e"
+  },
+  "src/globals/patch/spc_fix_static_opcache_before_80310.patch": {
+    "mode": 420,
+    "sha256": "224337cd4155e949f947733562081bbb7d18e66d5c56ce19bea974b1164188aa"
+  },
+  "src/globals/patch/spc_fix_swoole_50513.patch": {
+    "mode": 420,
+    "sha256": "166b5b67311f1b64f765b0eb1ca3f2983fea3a8fa4ea62bf145eb4f4a1203390"
+  },
+  "src/globals/patch/spc_fix_xlswriter_win32.patch": {
+    "mode": 420,
+    "sha256": "3af86f6191322d25dde2447dc2bfacb489e5abbd06dd33715e67254574649e0a"
+  },
+  "src/globals/patch/swoole_fix_date_time.patch": {
+    "mode": 420,
+    "sha256": "a8ccb3bdfbfa2e8de7d1227952a107df1f2503aa6ce68978d39871208a002463"
+  },
+  "src/globals/patch/swoole_fix_odbclibs.patch": {
+    "mode": 420,
+    "sha256": "2df7f70f20ef11dbe51b1e3198c958264cf3485aaf289fcdcbf38eda87b1cf38"
+  },
+  "src/globals/scripts/zig-cc.sh": {
+    "mode": 493,
+    "sha256": "b2e4d09cf63ee7eb75c70ac32636db4392bc43b49def5ad11c9180c9fd7a7bc7"
+  },
+  "tests/GlobalsFunctionsTest.php": {
+    "mode": 420,
+    "sha256": "08f23a46897eb6117de3ea50333364c147e9f257a0c11f5db848c09b1437777b"
+  },
+  "tests/StaticPHP/Artifact/ArtifactCacheTest.php": {
+    "mode": 420,
+    "sha256": "a92b273710e660f91df32577a60cce27c55321463e248407ec4a6b65cd45cfda"
+  },
+  "tests/StaticPHP/Artifact/ArtifactDownloaderTest.php": {
+    "mode": 420,
+    "sha256": "a490bee64b34c6ef91b77c0eed412850553ff1266bb01873d250ceb2e16ac7c7"
+  },
+  "tests/StaticPHP/Artifact/ArtifactExtractorTest.php": {
+    "mode": 420,
+    "sha256": "2f986d57cbee3d5149ff729cf6cdfbcaf10cd115ce56155248e507b5a09229bd"
+  },
+  "tests/StaticPHP/Artifact/ArtifactTest.php": {
+    "mode": 420,
+    "sha256": "b5e76f2d2671a13c2f2f4c05fe4b59eee763bed9fb34f813cffbbaa387e12062"
+  },
+  "tests/StaticPHP/Artifact/DownloaderOptionsTest.php": {
+    "mode": 420,
+    "sha256": "5d1319f130aed8dd8614ba7797daa398fa1ff1a8fb237d767779afdba6c78945"
+  },
+  "tests/StaticPHP/Command/Dev/GenExtTestMatrixCommandTest.php": {
+    "mode": 420,
+    "sha256": "bd1fc5915dc24162905ade7c24a56c2ce9834422f64598ccfa1c399d4c37f80a"
+  },
+  "tests/StaticPHP/Command/SPCConfigCommandTest.php": {
+    "mode": 420,
+    "sha256": "8c7020476113ecf56eaf45fca70642eb4c77b4ba286e93bf9379e25b521bc312"
+  },
+  "tests/StaticPHP/Config/ArtifactConfigTest.php": {
+    "mode": 420,
+    "sha256": "1870f440870ab566a5e572f80c5f9eabe355ddc29a90d8b38d5b27d7cb0022f4"
+  },
+  "tests/StaticPHP/Config/ConfigTypeTest.php": {
+    "mode": 420,
+    "sha256": "ba82d4aa13437e0baa1a2ad87d6b4b2c3e9df26d3ce95f255f2b5f28048bef89"
+  },
+  "tests/StaticPHP/Config/ConfigValidatorTest.php": {
+    "mode": 420,
+    "sha256": "f243c5a362dbe346fb1a1483437782adbe3b2a61ec8f36413ec267e99e4d735a"
+  },
+  "tests/StaticPHP/Config/PackageConfigTest.php": {
+    "mode": 420,
+    "sha256": "c8095814497b6d17699659732f7e3ff7ddf55c1e51d9b662c42bb7f9cb1e8727"
+  },
+  "tests/StaticPHP/DI/ApplicationContextTest.php": {
+    "mode": 420,
+    "sha256": "dc00faade9df8010e148ae87fccb5f5c840772fc2515cd5925fddf65a8737fb9"
+  },
+  "tests/StaticPHP/DI/CallbackInvokerTest.php": {
+    "mode": 420,
+    "sha256": "e2b98520d96aa7a162d001c879c1c3f412b7f0405c784c47330a8d2662e11c3b"
+  },
+  "tests/StaticPHP/Package/PhpUnixConfigureTest.php": {
+    "mode": 420,
+    "sha256": "a622791e74711a5b54b96081b68071b0575e1d92d516dc02501ff5f4a69a3e35"
+  },
+  "tests/StaticPHP/Registry/ArtifactLoaderTest.php": {
+    "mode": 420,
+    "sha256": "319b5c4b20d9eb56025c0629e35775bf2c197d7931e884c424929b58c5fab6e3"
+  },
+  "tests/StaticPHP/Registry/DoctorLoaderTest.php": {
+    "mode": 420,
+    "sha256": "3aa1d4a1a9a28f4001e2ab3599fe26db761c04b0856a9839417d59e0f73d7a9a"
+  },
+  "tests/StaticPHP/Registry/PackageLoaderTest.php": {
+    "mode": 420,
+    "sha256": "5bf615fdff5401048dbf5753a965f9ac005036dbedc6989c946dc7801941f777"
+  },
+  "tests/StaticPHP/Registry/RegistryTest.php": {
+    "mode": 420,
+    "sha256": "6db884e4e5935b87e81767debc2cf4b5e1356d6d23ae710a8ff98ff17e3a2c99"
+  },
+  "tests/StaticPHP/Runtime/SystemTargetTest.php": {
+    "mode": 420,
+    "sha256": "822b7e69b929ef63b52241f224815302da8c0bf25d9d314b964ba50fbf85e987"
+  },
+  "tests/StaticPHP/Util/BuildManifestDumperTest.php": {
+    "mode": 420,
+    "sha256": "da6cc3da4544a645527b0b97f7b4a0e0246308cf7dc8e0b115687e19f31588b3"
+  },
+  "tests/StaticPHP/Util/DependencyResolverTest.php": {
+    "mode": 420,
+    "sha256": "851035aeecdb8fa437726bbe1f4b32702fc08d07d8ce77035197ed1cd814c210"
+  },
+  "tests/StaticPHP/Util/SPCConfigUtilTest.php": {
+    "mode": 420,
+    "sha256": "6c164f969a41d76ad8092325682d3106138c67cdef62ac6ffe9058fc40f6b502"
+  },
+  "tests/bootstrap.php": {
+    "mode": 420,
+    "sha256": "416338a0ec7b40aef508377638a3047309e39a0362c953cb95087305698a3530"
+  },
+  "tests/mock/SPC_store.php": {
+    "mode": 420,
+    "sha256": "673862ee4382e49a26482ed0fc76f301f3b271b87bac158a94e240fdbfa3fd12"
+  },
+  "vendor/autoload.php": {
+    "mode": 420,
+    "sha256": "975d64aa0f61d27d655d7535e7b411549d06422aa9709c53bb36009f8277c705"
+  },
+  "vendor/bin/yaml-lint": {
+    "mode": 493,
+    "sha256": "e952df62aee677886a13f850d34939b299c23480099972e2c56878b81f04cff0"
+  },
+  "vendor/composer/ClassLoader.php": {
+    "mode": 420,
+    "sha256": "d4b2313e562edf942838ec316d983c1a3459ca67da3e5658e861200b0b3693c2"
+  },
+  "vendor/composer/InstalledVersions.php": {
+    "mode": 420,
+    "sha256": "1e4525198301d1ed1f87ac3df2a8555a6f139f8df30a703d0b775a61963c96e4"
+  },
+  "vendor/composer/LICENSE": {
+    "mode": 420,
+    "sha256": "c8cce4b6b9729f264ffdf9296d505d63432497feeed1f586d1902b942197e024"
+  },
+  "vendor/composer/autoload_classmap.php": {
+    "mode": 420,
+    "sha256": "52ca01fba5ef7559cc799da5f89cd6ecb370814c009d8778496d5aead8e9d153"
+  },
+  "vendor/composer/autoload_files.php": {
+    "mode": 420,
+    "sha256": "b097836cc7b347192810b0d191ca2074e2a443c2842870a63b6973d0a870f84b"
+  },
+  "vendor/composer/autoload_namespaces.php": {
+    "mode": 420,
+    "sha256": "ede505407590638a435137f4e060136f1008de79fc169b3de9793423b0cea38c"
+  },
+  "vendor/composer/autoload_psr4.php": {
+    "mode": 420,
+    "sha256": "b84a2dc2066139dc8a35c7c277751b500b1d1dd6c65e5865a7e784d349a24fba"
+  },
+  "vendor/composer/autoload_real.php": {
+    "mode": 420,
+    "sha256": "92495ca093a6f968e5e76fee99b0e0fe3f93ac5e6d3b069d1159cf518aa47285"
+  },
+  "vendor/composer/autoload_static.php": {
+    "mode": 420,
+    "sha256": "aa2961141120f06e39897b0b55b38a8340cee633308fda4f42a8ea5a0842ceb6"
+  },
+  "vendor/composer/installed.json": {
+    "mode": 420,
+    "sha256": "de6fd780ae400e2c1b76c562a37ffa6ce3abd26a8e308e53e72cf69ade931abc"
+  },
+  "vendor/composer/installed.php": {
+    "mode": 420,
+    "sha256": "003c275ea90088c1debf1d90da553de0223c2003a8fcef6dcfb16423a90d5095"
+  },
+  "vendor/composer/platform_check.php": {
+    "mode": 420,
+    "sha256": "e27d0448a8c585a967dae8446998752d3402949c13373163b72c2fcfe8a0dc26"
+  },
+  "vendor/laravel/serializable-closure/LICENSE.md": {
+    "mode": 420,
+    "sha256": "7b4f9149597fbae2ce689bc9317d1869e17f1b3fa5f01c289998c108f8c37cf7"
+  },
+  "vendor/laravel/serializable-closure/README.md": {
+    "mode": 420,
+    "sha256": "1cd14622e31f7bd0856be503ad87fc0498668221411a198b3789b9c244eb592f"
+  },
+  "vendor/laravel/serializable-closure/composer.json": {
+    "mode": 420,
+    "sha256": "3dbf73c5a078db9cf65e9687c4c80f40cb3823a022f996f90edaaabfdd76e0c7"
+  },
+  "vendor/laravel/serializable-closure/src/Contracts/Serializable.php": {
+    "mode": 420,
+    "sha256": "79b41fc264a780c02b44dc2e6bc39a45a5f2ae5a3c65e9b9ba8a479274b723d8"
+  },
+  "vendor/laravel/serializable-closure/src/Contracts/Signer.php": {
+    "mode": 420,
+    "sha256": "ea0d8bae268556e4ceada6cfab250e81cf5159299a3c423e2e8e7ec10b5f44f9"
+  },
+  "vendor/laravel/serializable-closure/src/Exceptions/InvalidSignatureException.php": {
+    "mode": 420,
+    "sha256": "48d8a92e8d123173fa22b0fe4b73d4c479782c0d700738c9d2dd089964c136b1"
+  },
+  "vendor/laravel/serializable-closure/src/Exceptions/MissingSecretKeyException.php": {
+    "mode": 420,
+    "sha256": "fa23f20825fec450ccd6aabeb265f4a24b0c88b394e9411f1942d0243f8b6fb9"
+  },
+  "vendor/laravel/serializable-closure/src/SerializableClosure.php": {
+    "mode": 420,
+    "sha256": "4cd73688e3954d96355e9bf13d6da83a36a7372bd40703f288db3b10987784e2"
+  },
+  "vendor/laravel/serializable-closure/src/Serializers/Native.php": {
+    "mode": 420,
+    "sha256": "472a76143b7d79286b1160ab015634b6345e39000439d435db3659fa21eff51e"
+  },
+  "vendor/laravel/serializable-closure/src/Serializers/Signed.php": {
+    "mode": 420,
+    "sha256": "9aa6e67489b22c4fb30774c0093f991430a974031c5aca937951400167d1e3af"
+  },
+  "vendor/laravel/serializable-closure/src/Signers/Hmac.php": {
+    "mode": 420,
+    "sha256": "98787868794c6fbc2cef01f4bd9b2e4c3176fe276ec5228613b7ac0cecf7fe9b"
+  },
+  "vendor/laravel/serializable-closure/src/Support/ClosureScope.php": {
+    "mode": 420,
+    "sha256": "f572fd7333540f2d9866e8627c05db532c89d59015bb2d1101d73883fd4a5019"
+  },
+  "vendor/laravel/serializable-closure/src/Support/ClosureStream.php": {
+    "mode": 420,
+    "sha256": "a7743b54d1366d9701c2b1cc936dbc208c7f42c45b2faf3db31cfc231821ef25"
+  },
+  "vendor/laravel/serializable-closure/src/Support/ReflectionClosure.php": {
+    "mode": 420,
+    "sha256": "f747b235be3c75abac27c65f1665d96ca72746f54be433c5ce2745ad3961e44f"
+  },
+  "vendor/laravel/serializable-closure/src/Support/SelfReference.php": {
+    "mode": 420,
+    "sha256": "893fe6ea49c05a95e475735f0044ecde606a4d828f74444e4ef3fadc753e0234"
+  },
+  "vendor/laravel/serializable-closure/src/UnsignedSerializableClosure.php": {
+    "mode": 420,
+    "sha256": "e25a2e489c87a0a326273bf31658c1fe4633d02e5a2ec37abc7427dab97d63cf"
+  },
+  "vendor/php-di/invoker/LICENSE": {
+    "mode": 420,
+    "sha256": "7d4d13e96f05ca304a601fb84e052c03efa0c134ac3d1d639ea4fab6b0e1572f"
+  },
+  "vendor/php-di/invoker/README.md": {
+    "mode": 420,
+    "sha256": "634d3225ddfe3104ac8bf3c146f1b93f86b4fcc666f36384447af8e6b3b587e5"
+  },
+  "vendor/php-di/invoker/composer.json": {
+    "mode": 420,
+    "sha256": "02d610097adbed4baafe93aa07e39d0dc1cf2caebc0e678a168529bc699af357"
+  },
+  "vendor/php-di/invoker/src/CallableResolver.php": {
+    "mode": 420,
+    "sha256": "e7f01f292d2a216e031afbd0d6f7d04ef5923002ee36ca2e1491d172746d18c9"
+  },
+  "vendor/php-di/invoker/src/Exception/InvocationException.php": {
+    "mode": 420,
+    "sha256": "72e9426b9970e64f516b1c286a2b3de43a26552ffddaba49dbc8eaaac71f726e"
+  },
+  "vendor/php-di/invoker/src/Exception/NotCallableException.php": {
+    "mode": 420,
+    "sha256": "658bd1f4316f39d3529a8aa9f57643c99e665efd2ceac64e108abd847e82cf39"
+  },
+  "vendor/php-di/invoker/src/Exception/NotEnoughParametersException.php": {
+    "mode": 420,
+    "sha256": "3470ef72c233170ced17502347d260f26371c89838aefbd0a06092f069cf1618"
+  },
+  "vendor/php-di/invoker/src/Invoker.php": {
+    "mode": 420,
+    "sha256": "f281a50f84c7bda662758bb49165ae7ad29180819c772af74002d84ca17526f8"
+  },
+  "vendor/php-di/invoker/src/InvokerInterface.php": {
+    "mode": 420,
+    "sha256": "3bad426241de52af48b6e18b8b56d2cc905fa3e8efd2c4fe7c4dccaad47238ea"
+  },
+  "vendor/php-di/invoker/src/ParameterResolver/AssociativeArrayResolver.php": {
+    "mode": 420,
+    "sha256": "6614489a17bb126c572439a93989c5f5258bc5453bee799a95a1e39911666345"
+  },
+  "vendor/php-di/invoker/src/ParameterResolver/Container/ParameterNameContainerResolver.php": {
+    "mode": 420,
+    "sha256": "a04743f49d076da2c14a997ff246f33a002399644506e4874819071961718c0a"
+  },
+  "vendor/php-di/invoker/src/ParameterResolver/Container/TypeHintContainerResolver.php": {
+    "mode": 420,
+    "sha256": "560bb0d9f8dd0f0a60c4f8d295edce8125fdecb98f5037ce60f10abf0b65528c"
+  },
+  "vendor/php-di/invoker/src/ParameterResolver/DefaultValueResolver.php": {
+    "mode": 420,
+    "sha256": "77e75d57d585f400416819d37a16ab9941b9f5ece279d0f2a749737c48202cc6"
+  },
+  "vendor/php-di/invoker/src/ParameterResolver/NumericArrayResolver.php": {
+    "mode": 420,
+    "sha256": "5573a18cc28297b966c0be65784a8dba46a9944c75a30383b2877332296c0a57"
+  },
+  "vendor/php-di/invoker/src/ParameterResolver/ParameterResolver.php": {
+    "mode": 420,
+    "sha256": "f9cdc422caad0f77a937d571a1a7c781af54a2d07089f767ba1c55efd07ff13c"
+  },
+  "vendor/php-di/invoker/src/ParameterResolver/ResolverChain.php": {
+    "mode": 420,
+    "sha256": "cf46519ec4bf835bd28f9d238e05b482c8b8ae1b0b36f973de1433d4431347e2"
+  },
+  "vendor/php-di/invoker/src/ParameterResolver/TypeHintResolver.php": {
+    "mode": 420,
+    "sha256": "cb9a7e0446584f0d04b0e89463e309b9f21a969b2cfb6b9abfc5af0f4614a84e"
+  },
+  "vendor/php-di/invoker/src/Reflection/CallableReflection.php": {
+    "mode": 420,
+    "sha256": "acf92c2f7f356e713f2654a9ef5dbde7d3393432d61991131b931186819094cd"
+  },
+  "vendor/php-di/php-di/LICENSE": {
+    "mode": 420,
+    "sha256": "aede4a8f996d51c8c8b484858f5c650ab9e7ab6975478c7c66d629586b182229"
+  },
+  "vendor/php-di/php-di/README.md": {
+    "mode": 420,
+    "sha256": "dce0997cd472ddcb2c432621d97e9220cfb05a8546f161afc8ce1c57c15e1f15"
+  },
+  "vendor/php-di/php-di/change-log.md": {
+    "mode": 420,
+    "sha256": "cf9bdfe896ecb852e5a025b4700bee976905e0ef91cb6e422d68f9b984b8e687"
+  },
+  "vendor/php-di/php-di/composer.json": {
+    "mode": 420,
+    "sha256": "3dbb125756359af75e1d59791a3c93070aef1ff5cd47cae47ab1cb9321b57793"
+  },
+  "vendor/php-di/php-di/src/Attribute/Inject.php": {
+    "mode": 420,
+    "sha256": "94afba2de22dccad0cd9804eb79da18299cc5a76509701f3a608ccfc1af823e2"
+  },
+  "vendor/php-di/php-di/src/Attribute/Injectable.php": {
+    "mode": 420,
+    "sha256": "fa17ea6b205d30fc26a7f5593ef2d7378bc8b6f7463bf84f2b681e0ab7ffbfd8"
+  },
+  "vendor/php-di/php-di/src/CompiledContainer.php": {
+    "mode": 420,
+    "sha256": "28b49dc79a1fe4e61efb834f0329a0dea165c1cb9ef4940ec6183d56ad1f7261"
+  },
+  "vendor/php-di/php-di/src/Compiler/Compiler.php": {
+    "mode": 420,
+    "sha256": "5b129235f9e475f27b7cb0872a7113e7258d95626f7266f40f87f137f8e36a2d"
+  },
+  "vendor/php-di/php-di/src/Compiler/ObjectCreationCompiler.php": {
+    "mode": 420,
+    "sha256": "cebfa8b954e3805bc585399d9d64c1bd6daba31357a984c54eb9895ca5f4c0b0"
+  },
+  "vendor/php-di/php-di/src/Compiler/RequestedEntryHolder.php": {
+    "mode": 420,
+    "sha256": "9f358ace84f96d4b7257a75a9c02dde4960ca213a625c832a77126962964f2f2"
+  },
+  "vendor/php-di/php-di/src/Compiler/Template.php": {
+    "mode": 420,
+    "sha256": "03ccba86df808ad0ec0a0b05d6344723d7ccbd7386c914f0271acf7961f2b6a0"
+  },
+  "vendor/php-di/php-di/src/Container.php": {
+    "mode": 420,
+    "sha256": "ba86a757420f780457f034a3bd89cab00720a01c6d5841fb0ab1876a0f8ab842"
+  },
+  "vendor/php-di/php-di/src/ContainerBuilder.php": {
+    "mode": 420,
+    "sha256": "cae21353e65a68b5e6a635275006dc4fd4a920671e825b0718fda6efc5d7bc81"
+  },
+  "vendor/php-di/php-di/src/Definition/ArrayDefinition.php": {
+    "mode": 420,
+    "sha256": "bc189467b58856a5bbab3ea637fd4bb6624421bdc74870391e846f98ce8c7a27"
+  },
+  "vendor/php-di/php-di/src/Definition/ArrayDefinitionExtension.php": {
+    "mode": 420,
+    "sha256": "9e0c15f1f6f801624ebfdd48c2187aa05b8ea3aca1b18e22c265fa0f3aea9dd2"
+  },
+  "vendor/php-di/php-di/src/Definition/AutowireDefinition.php": {
+    "mode": 420,
+    "sha256": "6e234ac28634ede1b43da0db3a173f3be23a7898432727f1375751cc687d913d"
+  },
+  "vendor/php-di/php-di/src/Definition/DecoratorDefinition.php": {
+    "mode": 420,
+    "sha256": "3ea91e8fc7442316e148d83f8d5da409717a4d837f1b4284247cf5e4f9737a9f"
+  },
+  "vendor/php-di/php-di/src/Definition/Definition.php": {
+    "mode": 420,
+    "sha256": "d15808fbb1fd4951529177247a995a8a0e8897f99697eb9ebe01e8ce5e391229"
+  },
+  "vendor/php-di/php-di/src/Definition/Dumper/ObjectDefinitionDumper.php": {
+    "mode": 420,
+    "sha256": "7aae8cd8f5c24ca70e7c5846c3dcde2a4997d6c0dd826eaebfe34aceae9e0582"
+  },
+  "vendor/php-di/php-di/src/Definition/EnvironmentVariableDefinition.php": {
+    "mode": 420,
+    "sha256": "5d9e12b015fafa677cd2e4b085e9dd23341d9956dfce0298368d02a44af4613d"
+  },
+  "vendor/php-di/php-di/src/Definition/Exception/InvalidAttribute.php": {
+    "mode": 420,
+    "sha256": "751ea14b55f731f4550bdc0316b6e5cd8ada3601c98a60f3ff39ce37e874ad7b"
+  },
+  "vendor/php-di/php-di/src/Definition/Exception/InvalidDefinition.php": {
+    "mode": 420,
+    "sha256": "d32bf4826872a7a406a5e12b2c91665e6e4b38c06a71d88102060f2f403dbac3"
+  },
+  "vendor/php-di/php-di/src/Definition/ExtendsPreviousDefinition.php": {
+    "mode": 420,
+    "sha256": "6e6c50b811382a170f8e19224b9f02d524286108d9fa0acece5c3912ba1ae3eb"
+  },
+  "vendor/php-di/php-di/src/Definition/FactoryDefinition.php": {
+    "mode": 420,
+    "sha256": "a176299f360af8aa371d88a0a7fa47b8a8851a0d36d127d20b6eaba44c6d9aee"
+  },
+  "vendor/php-di/php-di/src/Definition/Helper/AutowireDefinitionHelper.php": {
+    "mode": 420,
+    "sha256": "8f43f78db5fe9fbecf836041d300076eb0db95cdfce8e198de68203c19dc1ce5"
+  },
+  "vendor/php-di/php-di/src/Definition/Helper/CreateDefinitionHelper.php": {
+    "mode": 420,
+    "sha256": "9b14871ca27546a44ca7ca5b944b72feba7f4a0995103bfa645424feef343e22"
+  },
+  "vendor/php-di/php-di/src/Definition/Helper/DefinitionHelper.php": {
+    "mode": 420,
+    "sha256": "c9c3fcc66633b9236e30842a537496a43747eda0c2789a8b35402696589d48f8"
+  },
+  "vendor/php-di/php-di/src/Definition/Helper/FactoryDefinitionHelper.php": {
+    "mode": 420,
+    "sha256": "94ab646240e10d3ac05ef16ac03f3546c59d5bb93ff663c2ae2bea4595b6a865"
+  },
+  "vendor/php-di/php-di/src/Definition/InstanceDefinition.php": {
+    "mode": 420,
+    "sha256": "d5fec2f1ccdca53b095a8c3a6495c548b2ea7721674bda45cfd6ad42480fbae6"
+  },
+  "vendor/php-di/php-di/src/Definition/ObjectDefinition.php": {
+    "mode": 420,
+    "sha256": "73885a2acf31c55ce61435aec29bbfbb52604e7798bb219aed04408b8e5d7903"
+  },
+  "vendor/php-di/php-di/src/Definition/ObjectDefinition/MethodInjection.php": {
+    "mode": 420,
+    "sha256": "2fcae46295c6e1448e64cc874bf57ce8b4a5581e023a42adeec25bec5c987799"
+  },
+  "vendor/php-di/php-di/src/Definition/ObjectDefinition/PropertyInjection.php": {
+    "mode": 420,
+    "sha256": "d8078344d5d52592b9a7ee456671686414c279c32f150d3e3fc8e0d922205004"
+  },
+  "vendor/php-di/php-di/src/Definition/Reference.php": {
+    "mode": 420,
+    "sha256": "e3ffebb7cbda644bed77ad3eca9ef32a78a997b951ed4a904fe2949e54ca1638"
+  },
+  "vendor/php-di/php-di/src/Definition/Resolver/ArrayResolver.php": {
+    "mode": 420,
+    "sha256": "ad02ee654bbbf6758f6fe9743ff6a0285191a49fdadb6a2498b654341eb12b1a"
+  },
+  "vendor/php-di/php-di/src/Definition/Resolver/DecoratorResolver.php": {
+    "mode": 420,
+    "sha256": "236f088318c7542c5fc3b124d869e2eae287957963a43de66ebea98332de7cca"
+  },
+  "vendor/php-di/php-di/src/Definition/Resolver/DefinitionResolver.php": {
+    "mode": 420,
+    "sha256": "7700eb90702350cd1f359b9e8eb156ad53ce785e7a4aeeefddd5b0860a56aaa5"
+  },
+  "vendor/php-di/php-di/src/Definition/Resolver/EnvironmentVariableResolver.php": {
+    "mode": 420,
+    "sha256": "d043af09ba656be799d5c3723d0370ec638cc1aa0951d0624726e87f9a3f79a2"
+  },
+  "vendor/php-di/php-di/src/Definition/Resolver/FactoryResolver.php": {
+    "mode": 420,
+    "sha256": "51ecf93f6d605c2e8ceffc46de1d2536a6c30ff32d36b17e29274d324b199c04"
+  },
+  "vendor/php-di/php-di/src/Definition/Resolver/InstanceInjector.php": {
+    "mode": 420,
+    "sha256": "9e942e4f34401e748edb6665b77ac99eb66408883abce8c61a745b223ed5bf5a"
+  },
+  "vendor/php-di/php-di/src/Definition/Resolver/ObjectCreator.php": {
+    "mode": 420,
+    "sha256": "bd171688c874fbd7fb94a77472d9399ca9cf47bd513c9844873161df484b6d11"
+  },
+  "vendor/php-di/php-di/src/Definition/Resolver/ParameterResolver.php": {
+    "mode": 420,
+    "sha256": "49911da6dc5d25adb227f52e88bc44ccc21b2ee85668932245128592121abe81"
+  },
+  "vendor/php-di/php-di/src/Definition/Resolver/ResolverDispatcher.php": {
+    "mode": 420,
+    "sha256": "f63367cd3cb73b426aa80ae732973fe1a5c7ca46c1ebae505191a359fd288c65"
+  },
+  "vendor/php-di/php-di/src/Definition/SelfResolvingDefinition.php": {
+    "mode": 420,
+    "sha256": "ae606798b3c394f37144b5b7ef2784132877772019b48d67599b9f739fc97d2e"
+  },
+  "vendor/php-di/php-di/src/Definition/Source/AttributeBasedAutowiring.php": {
+    "mode": 420,
+    "sha256": "364c84fdb6bd5b152019544f14ed4d4f1b0962d5d4602dc918bd31ae9504b783"
+  },
+  "vendor/php-di/php-di/src/Definition/Source/Autowiring.php": {
+    "mode": 420,
+    "sha256": "a1724ec5c3d7fa60adcc9661f849f1d3cf8bf8e6909cfb737044355a0f45e48b"
+  },
+  "vendor/php-di/php-di/src/Definition/Source/DefinitionArray.php": {
+    "mode": 420,
+    "sha256": "a351b0731b107d8dd817a8ca662817e37f1cbe32a49b22d6d9b83aaac52eac63"
+  },
+  "vendor/php-di/php-di/src/Definition/Source/DefinitionFile.php": {
+    "mode": 420,
+    "sha256": "46e339f275339e6f458d39921c13b07c61829be275cf77dc6764c6a89a72361b"
+  },
+  "vendor/php-di/php-di/src/Definition/Source/DefinitionNormalizer.php": {
+    "mode": 420,
+    "sha256": "f9887993c8baa8aa395b0ea62e8d7e4dc73b0604437fdb2559afd3365fc9fa8b"
+  },
+  "vendor/php-di/php-di/src/Definition/Source/DefinitionSource.php": {
+    "mode": 420,
+    "sha256": "a84f4bbcc121373a040d6ac848abec1fc09ce631b3217d33881647039311ea87"
+  },
+  "vendor/php-di/php-di/src/Definition/Source/MutableDefinitionSource.php": {
+    "mode": 420,
+    "sha256": "e37a3c24c774041a7b801420f1da44fea0c73fbd982953100c81f3de48b34509"
+  },
+  "vendor/php-di/php-di/src/Definition/Source/NoAutowiring.php": {
+    "mode": 420,
+    "sha256": "a66a3dbae5376db8e9d661be843cb8714a3f2ae225c9dddcbf4a717b98a9eb94"
+  },
+  "vendor/php-di/php-di/src/Definition/Source/ReflectionBasedAutowiring.php": {
+    "mode": 420,
+    "sha256": "14da564435e7c4782c7cf438bb883c486fb2f59965e05cc815b14f2bc9df8004"
+  },
+  "vendor/php-di/php-di/src/Definition/Source/SourceCache.php": {
+    "mode": 420,
+    "sha256": "4cf273900e2e428dcf31a607417a76d8c0653b0a3618f6c850fe5117ddb23ea5"
+  },
+  "vendor/php-di/php-di/src/Definition/Source/SourceChain.php": {
+    "mode": 420,
+    "sha256": "13a56f7a715db58ea8702a65ec45ef4f1fcb13b598b0261c1f3e0100f2a61822"
+  },
+  "vendor/php-di/php-di/src/Definition/StringDefinition.php": {
+    "mode": 420,
+    "sha256": "9782580481dcebea9351bbb4c5cc2596fbc9517db2b7a161ff425558a3d7a1f1"
+  },
+  "vendor/php-di/php-di/src/Definition/ValueDefinition.php": {
+    "mode": 420,
+    "sha256": "57872d3ca827e0661f4447dc2f5bd7b6117b490081b3ca4e1d2a2a310f4f8441"
+  },
+  "vendor/php-di/php-di/src/DependencyException.php": {
+    "mode": 420,
+    "sha256": "397bd195a55525988ef9cc7ef34349830f7c6d845061a5ccb23bbfc6f160fef1"
+  },
+  "vendor/php-di/php-di/src/Factory/RequestedEntry.php": {
+    "mode": 420,
+    "sha256": "1cf70b56806c2dd3adcd28e4233df34484b77cdeb99c2c66b191d06b710d71b1"
+  },
+  "vendor/php-di/php-di/src/FactoryInterface.php": {
+    "mode": 420,
+    "sha256": "f997e4429e25a1828a559a8e85afe72c83de60563d4f8b714f6b21b10f7b15c5"
+  },
+  "vendor/php-di/php-di/src/Invoker/DefinitionParameterResolver.php": {
+    "mode": 420,
+    "sha256": "46e0ddd621899c96a0ba0a26c9a17d402986d42a43b8460ae630a88aba8f54d5"
+  },
+  "vendor/php-di/php-di/src/Invoker/FactoryParameterResolver.php": {
+    "mode": 420,
+    "sha256": "14132407086a061c458b983f84aa8c8abb80b3a3ee1d1933bfda8bf5e452c44e"
+  },
+  "vendor/php-di/php-di/src/NotFoundException.php": {
+    "mode": 420,
+    "sha256": "d2cc22f5618c0fc9ffad495662e426bcd5d75d901f76c48e07ddc7d683dc4680"
+  },
+  "vendor/php-di/php-di/src/Proxy/NativeProxyFactory.php": {
+    "mode": 420,
+    "sha256": "ffdd113018efdfaf071383cd55450417bf76137d4b209846ffaffa05b3582deb"
+  },
+  "vendor/php-di/php-di/src/Proxy/ProxyFactory.php": {
+    "mode": 420,
+    "sha256": "90a52174bf07f0c47467444dc7d4cd788f287c8e70f8c3f51a0483085f4b918c"
+  },
+  "vendor/php-di/php-di/src/Proxy/ProxyFactoryInterface.php": {
+    "mode": 420,
+    "sha256": "7857957671b39896837eb53a6280f0a33d709931f842a3df4af8b266e570e8bb"
+  },
+  "vendor/php-di/php-di/src/functions.php": {
+    "mode": 420,
+    "sha256": "8da953346f88e6e2931481b81e807f34c8457f1cd9772bddf381d423f755a564"
+  },
+  "vendor/php-di/php-di/support.md": {
+    "mode": 420,
+    "sha256": "d5906a9c42cade89ec823dfa1ff4f119ddc96f612005658faeacfc0be1d0e6dd"
+  },
+  "vendor/psr/container/.gitignore": {
+    "mode": 420,
+    "sha256": "656e38af54a18b360d1aa51c3728fcb2448444b7aa8bf8ef16afa2ae960c9fb4"
+  },
+  "vendor/psr/container/LICENSE": {
+    "mode": 420,
+    "sha256": "0688ee39285c33067ad77d82349cdacb5569756bea4398b34bb223af9e57f1c0"
+  },
+  "vendor/psr/container/README.md": {
+    "mode": 420,
+    "sha256": "ccea7f7d8bd4d70686721b6460de8e611928c2a9687153969bd49db726d4c182"
+  },
+  "vendor/psr/container/composer.json": {
+    "mode": 420,
+    "sha256": "56578be478733c8040dfe22a98c56ab63fa853eec024490ef6704b321844c222"
+  },
+  "vendor/psr/container/src/ContainerExceptionInterface.php": {
+    "mode": 420,
+    "sha256": "ad5fc7651b5924e68578c60447314a044ee7bd1d69f1d3209b20010d411c0c5e"
+  },
+  "vendor/psr/container/src/ContainerInterface.php": {
+    "mode": 420,
+    "sha256": "8c8f8d1a3dececb5f09514a35f7ad01afa5674faa2d08834bcbe5921a9f2e35b"
+  },
+  "vendor/psr/container/src/NotFoundExceptionInterface.php": {
+    "mode": 420,
+    "sha256": "05937efdba3dcd06a130330d46dafe6f7675a2ae4facde87cf4bfe15f3509f43"
+  },
+  "vendor/psr/log/LICENSE": {
+    "mode": 420,
+    "sha256": "6e944907067bae93c00a9f2ad51032243820b22df34b77c77690d46cb2e98e24"
+  },
+  "vendor/psr/log/README.md": {
+    "mode": 420,
+    "sha256": "4f2bc231e87cda248b1fa2aef7a930045f3e95f89ee46ff579188d2489372954"
+  },
+  "vendor/psr/log/composer.json": {
+    "mode": 420,
+    "sha256": "1f8dfc72d50f452d0795681fde72b7c008eedd4fcbca482b70a35401c9fbb661"
+  },
+  "vendor/psr/log/src/AbstractLogger.php": {
+    "mode": 420,
+    "sha256": "84c69c6cc60fd805eb525daa79bd04a8d0b73e52776e1a0c2a9e666b37b4512e"
+  },
+  "vendor/psr/log/src/InvalidArgumentException.php": {
+    "mode": 420,
+    "sha256": "403c6def4d4199a12cb4a54e804c7d29405968871366500f72d6f3ea401bfc64"
+  },
+  "vendor/psr/log/src/LogLevel.php": {
+    "mode": 420,
+    "sha256": "9f2520b22945ce1599c4fedba0a4c75985f172ca86cdf386766ebb8b2363768c"
+  },
+  "vendor/psr/log/src/LoggerAwareInterface.php": {
+    "mode": 420,
+    "sha256": "076efac38ab493f4fc3e701cce9a2641135048f2bf0407b322c45712ef73813c"
+  },
+  "vendor/psr/log/src/LoggerAwareTrait.php": {
+    "mode": 420,
+    "sha256": "eb114e265de2d1c8c1190b0fa9cb5f8a25e262a46d1d28d1aa02f01aaf025c64"
+  },
+  "vendor/psr/log/src/LoggerInterface.php": {
+    "mode": 420,
+    "sha256": "05aecbaded98967719d76a058ea27465ffae03b7800dc36049e1ed23c825e6b3"
+  },
+  "vendor/psr/log/src/LoggerTrait.php": {
+    "mode": 420,
+    "sha256": "c854406af9c4706980e93183b5f37fa9cca523df9bb1019a927f8e4713834172"
+  },
+  "vendor/psr/log/src/NullLogger.php": {
+    "mode": 420,
+    "sha256": "22fbb348f7b25259ca801f595fc9aa22b9f035a44e7899687bd89bf4070d78c8"
+  },
+  "vendor/symfony/console/Application.php": {
+    "mode": 420,
+    "sha256": "a9e987ddc7a39927df7ca0ae2bee732e7cd4d5605a04bed6acd3d66e33992528"
+  },
+  "vendor/symfony/console/Attribute/Argument.php": {
+    "mode": 420,
+    "sha256": "97c6474ad813b05380dd6744af6528599fa67e90a873252aa28b5bc62d5f0d48"
+  },
+  "vendor/symfony/console/Attribute/AsCommand.php": {
+    "mode": 420,
+    "sha256": "2ca100c0b7e8cad6318196a9d1c29342428cbba30cf7473c4d1ab0d7b34d52b0"
+  },
+  "vendor/symfony/console/Attribute/Ask.php": {
+    "mode": 420,
+    "sha256": "e2c82553b7e121a2f7b9ff4411f6fb8549c48e46dcc498b71afdbaf44d88cd6b"
+  },
+  "vendor/symfony/console/Attribute/Interact.php": {
+    "mode": 420,
+    "sha256": "459285a84ed2fc0c395f861bc842596c385b93129f358e2ee50b4f35c53d9527"
+  },
+  "vendor/symfony/console/Attribute/InteractiveAttributeInterface.php": {
+    "mode": 420,
+    "sha256": "68320545951c4a61b571cebf20f76394fa175b66f776b7b940f64de24f6d0d05"
+  },
+  "vendor/symfony/console/Attribute/MapInput.php": {
+    "mode": 420,
+    "sha256": "18f2b91b9be07218f083522ea748c92783e542cbc13307def50c6321cf173e19"
+  },
+  "vendor/symfony/console/Attribute/Option.php": {
+    "mode": 420,
+    "sha256": "d93f430a75392e6f3a55c450429de4736a9ef303740dfdf6190b2fa52ff113e4"
+  },
+  "vendor/symfony/console/Attribute/Reflection/ReflectionMember.php": {
+    "mode": 420,
+    "sha256": "5453fa87e5c49c02c610b0361f6c1d50258ef6ec470edf2b155b3a710a89793c"
+  },
+  "vendor/symfony/console/CHANGELOG.md": {
+    "mode": 420,
+    "sha256": "59373fb94b690bef059b47b73087ee26b7341cc9733e683bae267fd378cd3226"
+  },
+  "vendor/symfony/console/CI/GithubActionReporter.php": {
+    "mode": 420,
+    "sha256": "a29282aea395a53cdf23d1bae2414c3fb3f6317898227240a6a9ff17757e7b37"
+  },
+  "vendor/symfony/console/Color.php": {
+    "mode": 420,
+    "sha256": "6a7d1dfe1d4f2a274f4beecf731d3210fbbd37e6873522dd5d0e77ede72e3be5"
+  },
+  "vendor/symfony/console/Command/Command.php": {
+    "mode": 420,
+    "sha256": "eff4e0235a3e958d97c438c72cb5235404c54f2d46c2d1530aff3b9d7799a70b"
+  },
+  "vendor/symfony/console/Command/CompleteCommand.php": {
+    "mode": 420,
+    "sha256": "58776175bda3280dc286eeabb3645a502f660fdaf468806417ef11acf9f0808e"
+  },
+  "vendor/symfony/console/Command/DumpCompletionCommand.php": {
+    "mode": 420,
+    "sha256": "da1da66d28451d4cc7fdfd0c10d7c141d0ac9195706c74829247ce49b2099096"
+  },
+  "vendor/symfony/console/Command/HelpCommand.php": {
+    "mode": 420,
+    "sha256": "8e56b4de3e8bd8d17bf4a772c59891eab213248f66b78a5ffe588ddb66477696"
+  },
+  "vendor/symfony/console/Command/InvokableCommand.php": {
+    "mode": 420,
+    "sha256": "78c5ae2a963fe2f440f11e2ae73c8a520db30ba24eb4761968ce7c945f8bd51e"
+  },
+  "vendor/symfony/console/Command/LazyCommand.php": {
+    "mode": 420,
+    "sha256": "b3dc4c5f0169778cdbf2e725ee8eb94c7a31f8e3b3a7b38c2448757682d598b4"
+  },
+  "vendor/symfony/console/Command/ListCommand.php": {
+    "mode": 420,
+    "sha256": "af560ecb7965bbd9befbd6af4703dfb1987f1b53688fdc08339eff205657b647"
+  },
+  "vendor/symfony/console/Command/LockableTrait.php": {
+    "mode": 420,
+    "sha256": "406bdfc96cc3dc4dd184f0c0883308f1cc610e158b359d7e22ff61c6f7eb07c4"
+  },
+  "vendor/symfony/console/Command/SignalableCommandInterface.php": {
+    "mode": 420,
+    "sha256": "33f93b23ad8b389347461df3205d1ecd5ae313dc0e05c585a5a89b27b9c16e24"
+  },
+  "vendor/symfony/console/Command/TraceableCommand.php": {
+    "mode": 420,
+    "sha256": "6c0abf280ff3c53611439e15ab10c39af90fc2f66e77cb5d5d0714844ec7927b"
+  },
+  "vendor/symfony/console/CommandLoader/CommandLoaderInterface.php": {
+    "mode": 420,
+    "sha256": "e878f9ade8770ebf77d652402724471be0dfbac1381c278ba20e57c11d0bda56"
+  },
+  "vendor/symfony/console/CommandLoader/ContainerCommandLoader.php": {
+    "mode": 420,
+    "sha256": "9ab3b3a463936300dcdd116e09df879634a87954fbeaeb86b7f4d53c66c67563"
+  },
+  "vendor/symfony/console/CommandLoader/FactoryCommandLoader.php": {
+    "mode": 420,
+    "sha256": "1e8e0f451a70306b30849f1f137cdaaa5de6cacf600ea3c0deeae809a4a9f82a"
+  },
+  "vendor/symfony/console/Completion/CompletionInput.php": {
+    "mode": 420,
+    "sha256": "785fcbb5304a19de81c5d0e9528bb95304adca5183a7423e1c4455fed93b2efd"
+  },
+  "vendor/symfony/console/Completion/CompletionSuggestions.php": {
+    "mode": 420,
+    "sha256": "499626d9358df3e5e34929e99e1f985ae92ac381fd22a4a2799b1d16dd46b27e"
+  },
+  "vendor/symfony/console/Completion/Output/BashCompletionOutput.php": {
+    "mode": 420,
+    "sha256": "39a8a0d179236903bcc60dcdaf8c27435d719fda7abe98961365c47ff6ff80f0"
+  },
+  "vendor/symfony/console/Completion/Output/CompletionOutputInterface.php": {
+    "mode": 420,
+    "sha256": "f86e1f79fc195fd0f5ccadcb533c1998ac4ab97c76fb2f3c7effd1a32e5504c6"
+  },
+  "vendor/symfony/console/Completion/Output/FishCompletionOutput.php": {
+    "mode": 420,
+    "sha256": "3099d95c3c9325f1e6a2db32b0ed659bb3709f80f95b05e3b3ddaba03130d832"
+  },
+  "vendor/symfony/console/Completion/Output/ZshCompletionOutput.php": {
+    "mode": 420,
+    "sha256": "79b874eb42d708705c1287806a1ca618c98f6adab50bcf5d52fa3fc09e9bd0b1"
+  },
+  "vendor/symfony/console/Completion/Suggestion.php": {
+    "mode": 420,
+    "sha256": "66180dd700c10e5522af30b427ce98e815b5ba976fc0131e84aad515ce162996"
+  },
+  "vendor/symfony/console/ConsoleEvents.php": {
+    "mode": 420,
+    "sha256": "2063fe0bb717f135b76e8d266b779f063f70e1e4fd063c7dd03630dbd84edac9"
+  },
+  "vendor/symfony/console/Cursor.php": {
+    "mode": 420,
+    "sha256": "1782e372ba454978134222cf5d0277eed2f0a65a3bc149ed89468b6ac0454e9f"
+  },
+  "vendor/symfony/console/DataCollector/CommandDataCollector.php": {
+    "mode": 420,
+    "sha256": "9d24a57fecc52e01075bb003fb7e40abce96ecd6d739519bdb196d8f2df0c30d"
+  },
+  "vendor/symfony/console/Debug/CliRequest.php": {
+    "mode": 420,
+    "sha256": "5019b8eb0ac55de1ee7f58deca705b37e3179c728eda429cc00d868e526956d3"
+  },
+  "vendor/symfony/console/DependencyInjection/AddConsoleCommandPass.php": {
+    "mode": 420,
+    "sha256": "e1490d3de82bbe443d57fdff6350c672b9643567138533aadda3dd1baf91e275"
+  },
+  "vendor/symfony/console/Descriptor/ApplicationDescription.php": {
+    "mode": 420,
+    "sha256": "bcd83451fd818eaf0f209a27015d567986dfc8a809951e7421932bc9df2538b0"
+  },
+  "vendor/symfony/console/Descriptor/Descriptor.php": {
+    "mode": 420,
+    "sha256": "bdddc1e402beb08b8ca01586b35c01f4bc055cb759f63bdcfcdc7c58ec556460"
+  },
+  "vendor/symfony/console/Descriptor/DescriptorInterface.php": {
+    "mode": 420,
+    "sha256": "b553fe8193c69f3db814c06ddf89615d8dca21a4081dcb8eeea9318fe8e7296a"
+  },
+  "vendor/symfony/console/Descriptor/JsonDescriptor.php": {
+    "mode": 420,
+    "sha256": "00a846cd54a8d9837eb10ec42d838130d1419cdfe613a2c10889e6782b4cb64b"
+  },
+  "vendor/symfony/console/Descriptor/MarkdownDescriptor.php": {
+    "mode": 420,
+    "sha256": "2f61dee0406b96b9a7af862a4f08179fdafaeb7bdf112fa7b4f8f8ce9e8c24c9"
+  },
+  "vendor/symfony/console/Descriptor/ReStructuredTextDescriptor.php": {
+    "mode": 420,
+    "sha256": "fa7d0aff8f12b43526fea893cbc8cd7429a3e5afa916741986d3bc63f234f92a"
+  },
+  "vendor/symfony/console/Descriptor/TextDescriptor.php": {
+    "mode": 420,
+    "sha256": "3384bbd391e5fcb04778e5f32e14a0192a120baf3f6ebdcee0d54174cdd263ea"
+  },
+  "vendor/symfony/console/Descriptor/XmlDescriptor.php": {
+    "mode": 420,
+    "sha256": "6bea0e86f2657bbe782f4aa47704634ab510e36cd837ba60db0a96b09518485c"
+  },
+  "vendor/symfony/console/Event/ConsoleAlarmEvent.php": {
+    "mode": 420,
+    "sha256": "83778ba3044eab94cba1c8447b1b54bd5c4bd12357e8c4aaff2327ccc85bac0b"
+  },
+  "vendor/symfony/console/Event/ConsoleCommandEvent.php": {
+    "mode": 420,
+    "sha256": "055c19e75727fa18fee2f64f27f822ca1fd89b80ca28dac64a55c41ecc731895"
+  },
+  "vendor/symfony/console/Event/ConsoleErrorEvent.php": {
+    "mode": 420,
+    "sha256": "e414afc5ce7f7fcb3afe70567c2a643f187718efee784f8c8b67aa504b78c04b"
+  },
+  "vendor/symfony/console/Event/ConsoleEvent.php": {
+    "mode": 420,
+    "sha256": "969b4cbbc6a2a079b35caabc98e307cfcb9724831f62ca58b0fee2904bc815a0"
+  },
+  "vendor/symfony/console/Event/ConsoleSignalEvent.php": {
+    "mode": 420,
+    "sha256": "e75a343a563899f6d87be44c820decf3a3d22ac349afe092252d46754490b043"
+  },
+  "vendor/symfony/console/Event/ConsoleTerminateEvent.php": {
+    "mode": 420,
+    "sha256": "b6336cab4eeb78cea452e5106dec70fcc3bdc232b65bc6ff1b6313ac21818d4e"
+  },
+  "vendor/symfony/console/EventListener/ErrorListener.php": {
+    "mode": 420,
+    "sha256": "beaae3da23e3dd6d9709d9a00449259836653d7cb4e061b1e313b372a97e7906"
+  },
+  "vendor/symfony/console/Exception/CommandNotFoundException.php": {
+    "mode": 420,
+    "sha256": "8c968ba12c28054d83bad019ba4a104ee60363aff0eb38da9bca62cfc8dcfb41"
+  },
+  "vendor/symfony/console/Exception/ExceptionInterface.php": {
+    "mode": 420,
+    "sha256": "566051a18eafac33728f361dfbe3492515ad5f9230bdf00405845e1b164e3b3e"
+  },
+  "vendor/symfony/console/Exception/InvalidArgumentException.php": {
+    "mode": 420,
+    "sha256": "1e8d68b7fda22ae7678ed4bdf83e70c529dfa5dd9c904153eeb4b5a56a80510e"
+  },
+  "vendor/symfony/console/Exception/InvalidOptionException.php": {
+    "mode": 420,
+    "sha256": "e7bb83bffc15c63ad71d4761183e09a6080252a9e4d72b21ce473bb168713303"
+  },
+  "vendor/symfony/console/Exception/LogicException.php": {
+    "mode": 420,
+    "sha256": "343d90a43622307d53b0838e63bf12a59322bf1092076c780836d42f85f2b3c7"
+  },
+  "vendor/symfony/console/Exception/MissingInputException.php": {
+    "mode": 420,
+    "sha256": "4bba05e109b2d915192d4b3ff64c163cf69c9c1c1248342afb9cdb59c91b1d80"
+  },
+  "vendor/symfony/console/Exception/NamespaceNotFoundException.php": {
+    "mode": 420,
+    "sha256": "59ff3d5da8b6ea5ba25f2838164bb844b9288f9fd07af621c014d01f26e1ef39"
+  },
+  "vendor/symfony/console/Exception/RunCommandFailedException.php": {
+    "mode": 420,
+    "sha256": "eccfc713381fb12aacfd1ecbb867ce9e4a855d9baf7876376341706c21cf6074"
+  },
+  "vendor/symfony/console/Exception/RuntimeException.php": {
+    "mode": 420,
+    "sha256": "7f91bbc54e3cf27e100bc83d93ef7d29addcf2bb857b20a9781fb5042b0bfc4f"
+  },
+  "vendor/symfony/console/Formatter/NullOutputFormatter.php": {
+    "mode": 420,
+    "sha256": "2f2a814bf1ff6714c29451a5344d93df0d45c72d2e4d37826e1e94c3e2297c4a"
+  },
+  "vendor/symfony/console/Formatter/NullOutputFormatterStyle.php": {
+    "mode": 420,
+    "sha256": "ba8dcc4c5a51d028abd669abf4ea7e3966b2dba827f299ef2084febf203b45de"
+  },
+  "vendor/symfony/console/Formatter/OutputFormatter.php": {
+    "mode": 420,
+    "sha256": "ce8191294af72994a6e57fd5036950b1d4e499d5d4716c64f7523035bbb506cb"
+  },
+  "vendor/symfony/console/Formatter/OutputFormatterInterface.php": {
+    "mode": 420,
+    "sha256": "a39ed4de3fd2f944ea2956f5472e25de8c93dcacafe5925cd18fba4fb709e941"
+  },
+  "vendor/symfony/console/Formatter/OutputFormatterStyle.php": {
+    "mode": 420,
+    "sha256": "bf05463541df4405b92ad23cfb02f09d4f272273425e888b819ed134dfbee5da"
+  },
+  "vendor/symfony/console/Formatter/OutputFormatterStyleInterface.php": {
+    "mode": 420,
+    "sha256": "bf13d79be1949bf20e4ce94a8f5baa10a39276f1066dcf2e52c87d652010cc2d"
+  },
+  "vendor/symfony/console/Formatter/OutputFormatterStyleStack.php": {
+    "mode": 420,
+    "sha256": "a43bfd30604abd2de70dea91b67c3463a039c1abae4b5964c39ae2dd46995dd1"
+  },
+  "vendor/symfony/console/Formatter/WrappableOutputFormatterInterface.php": {
+    "mode": 420,
+    "sha256": "232812cc747a107a37b2c272611e470920b1081ab56459b4fc7e017cb726851e"
+  },
+  "vendor/symfony/console/Helper/DebugFormatterHelper.php": {
+    "mode": 420,
+    "sha256": "a8637bfb685365176d6c12a7c2b4d3cc7891b70274e4d1f05fa444e9b8b3215f"
+  },
+  "vendor/symfony/console/Helper/DescriptorHelper.php": {
+    "mode": 420,
+    "sha256": "be7c0087f4b019952b39b43437deeba76b1f217cf28dcb252a35631ac3cf22c2"
+  },
+  "vendor/symfony/console/Helper/Dumper.php": {
+    "mode": 420,
+    "sha256": "aa3a653524aa887a33cbcdf259c327ff510aefb8f4e2e64fe082af4ba3e7763a"
+  },
+  "vendor/symfony/console/Helper/FormatterHelper.php": {
+    "mode": 420,
+    "sha256": "8676c0f5214a721f2cdde06b3ed2cce8e861c6863ed69ad5d4a2ec9b63bf31a9"
+  },
+  "vendor/symfony/console/Helper/Helper.php": {
+    "mode": 420,
+    "sha256": "9b6d9a93ce75a35112574d031f4fe91e97e44988399c86a7ba8c86a6423e3c4f"
+  },
+  "vendor/symfony/console/Helper/HelperInterface.php": {
+    "mode": 420,
+    "sha256": "4799521132f7af2d8f9b294ecdc894b6fe2af802a45f41c0d152e6fea2abec02"
+  },
+  "vendor/symfony/console/Helper/HelperSet.php": {
+    "mode": 420,
+    "sha256": "92de966091fd98d33199234dd16a0f67d126d72538343ae12173d5e91e946c74"
+  },
+  "vendor/symfony/console/Helper/InputAwareHelper.php": {
+    "mode": 420,
+    "sha256": "4a7a35021ec0ab25bef91d1e5465797b136f0ee7b7b30bd48b9082448ded86c2"
+  },
+  "vendor/symfony/console/Helper/OutputWrapper.php": {
+    "mode": 420,
+    "sha256": "7b834f6604246491834a9f99cff067521ae35f88ffa7fb7dda26cb7873d1ac53"
+  },
+  "vendor/symfony/console/Helper/ProcessHelper.php": {
+    "mode": 420,
+    "sha256": "dce6eff28f561d4e9921d607c157204d41938fb9399d3b4751b8b0f8a405a757"
+  },
+  "vendor/symfony/console/Helper/ProgressBar.php": {
+    "mode": 420,
+    "sha256": "010e49e91cb26f539e6d64554ebe5ea005eef9c8015e0528b94e02daeb086f42"
+  },
+  "vendor/symfony/console/Helper/ProgressIndicator.php": {
+    "mode": 420,
+    "sha256": "794ec4e48a3e163b6bec14bc2e740ccfed7c57b3648d33f945dfc4281ddfe350"
+  },
+  "vendor/symfony/console/Helper/QuestionHelper.php": {
+    "mode": 420,
+    "sha256": "4a14b241c5301f2baebd76f750d74e6e347bdbf29e1c7b167463e35f6f674dd4"
+  },
+  "vendor/symfony/console/Helper/SymfonyQuestionHelper.php": {
+    "mode": 420,
+    "sha256": "c66b12ca6be40e611fdd8b6c782b6d53c12d135486936611a6a7c8dd5cb46d8b"
+  },
+  "vendor/symfony/console/Helper/Table.php": {
+    "mode": 420,
+    "sha256": "376af45b9872bb35c4d04afdc2b2171d9fb23d95e6f09ba485e701b20ac98a92"
+  },
+  "vendor/symfony/console/Helper/TableCell.php": {
+    "mode": 420,
+    "sha256": "5e3223501f19a28920a1d5e90e0c0b6d66b6069974436e047655dc5d06894457"
+  },
+  "vendor/symfony/console/Helper/TableCellStyle.php": {
+    "mode": 420,
+    "sha256": "9855e258d3eb2f6f495b2bfbdc268b35f79ad281fc69aa820e29b3843a72c591"
+  },
+  "vendor/symfony/console/Helper/TableRows.php": {
+    "mode": 420,
+    "sha256": "c3cb3b00f11f8b749c3b59235837ad1f2ddeb25fcac18fd4acc7c5d689eb6336"
+  },
+  "vendor/symfony/console/Helper/TableSeparator.php": {
+    "mode": 420,
+    "sha256": "f85de2feddc301ef6e36bac48f387e92fb4ee0523583371f7641d3936ee407a2"
+  },
+  "vendor/symfony/console/Helper/TableStyle.php": {
+    "mode": 420,
+    "sha256": "dd4974d3b1f5f5d28aa6672a832ab056ca2285c01a17df22d134be42fd19058b"
+  },
+  "vendor/symfony/console/Helper/TerminalInputHelper.php": {
+    "mode": 420,
+    "sha256": "2e4a2935f1e53c38c968063b8d8d2654bd2b5c42c5a65e3f89c1e09cf61ac9bd"
+  },
+  "vendor/symfony/console/Helper/TreeHelper.php": {
+    "mode": 420,
+    "sha256": "8e40bc30b749a4bdbf0e4641ac5e8664c4783fe1cb042ee65b2e9a8df9495e96"
+  },
+  "vendor/symfony/console/Helper/TreeNode.php": {
+    "mode": 420,
+    "sha256": "37587b65e8cdc5c9a8fc8165ef2641f3c6d993333acf42608c5917718393fe66"
+  },
+  "vendor/symfony/console/Helper/TreeStyle.php": {
+    "mode": 420,
+    "sha256": "fe47a9a22ce4e1a3cac05c663b645adad2ecbd8068049a0726394340185d4107"
+  },
+  "vendor/symfony/console/Input/ArgvInput.php": {
+    "mode": 420,
+    "sha256": "2ececbde07dfeae13895dacb2eb543a57f513aa360043a601f59f0445fd9372c"
+  },
+  "vendor/symfony/console/Input/ArrayInput.php": {
+    "mode": 420,
+    "sha256": "7bc4602b0bc7ff1bece6e1ab263573393d5322f515243a4a7d1fa16c1eed9a8f"
+  },
+  "vendor/symfony/console/Input/Input.php": {
+    "mode": 420,
+    "sha256": "2a333c9ed8898b48dc7cde688359e296f65f4d8d6964935229320044edfca99e"
+  },
+  "vendor/symfony/console/Input/InputArgument.php": {
+    "mode": 420,
+    "sha256": "8a66f3594861e96fff61a6e6f94f1906ae1ed52bbfc3e54862e730b3cad6d47f"
+  },
+  "vendor/symfony/console/Input/InputAwareInterface.php": {
+    "mode": 420,
+    "sha256": "b57626d8687320bac44df5ffe147eabe296dd8ea8818e9d194c9692998e5ab25"
+  },
+  "vendor/symfony/console/Input/InputDefinition.php": {
+    "mode": 420,
+    "sha256": "4aa3fce9ff065b2ef69164377c8d9c4d58ab13855ea00bfae4a9092aa940f17c"
+  },
+  "vendor/symfony/console/Input/InputInterface.php": {
+    "mode": 420,
+    "sha256": "5bafb407d514dd6182a4f2eef4555f52d24f475f39db9d57a83bdb3f48677aa7"
+  },
+  "vendor/symfony/console/Input/InputOption.php": {
+    "mode": 420,
+    "sha256": "7e2538353e5be60f820971415e238655609bad54e0ec4b669bebff658375e874"
+  },
+  "vendor/symfony/console/Input/StreamableInputInterface.php": {
+    "mode": 420,
+    "sha256": "6dba5d87ffae3f01fe6ab0322187902a1a9c72dd94880a5ab2d4d76446bf628c"
+  },
+  "vendor/symfony/console/Input/StringInput.php": {
+    "mode": 420,
+    "sha256": "4ff253981816159d1fecb948a1aa269defaaffe9e7ecbfebb84e364945b003d5"
+  },
+  "vendor/symfony/console/Interaction/Interaction.php": {
+    "mode": 420,
+    "sha256": "2a19638351ee890eedaa8a4a6c72385ae06eedd6820e0a84be39a336f2c07e0c"
+  },
+  "vendor/symfony/console/LICENSE": {
+    "mode": 420,
+    "sha256": "18da7e490d2aa77197a0619b25bcc771a0110132a9d76071665718d3295e73cb"
+  },
+  "vendor/symfony/console/Logger/ConsoleLogger.php": {
+    "mode": 420,
+    "sha256": "36a9d986c02371723108a8f4b6188ed40874910774569c2a4d25dd6455d3fda0"
+  },
+  "vendor/symfony/console/Messenger/RunCommandContext.php": {
+    "mode": 420,
+    "sha256": "cca82cc9f63ea0ff21ce065f33945c42dac3771d0d9a149235fe740472c939d8"
+  },
+  "vendor/symfony/console/Messenger/RunCommandMessage.php": {
+    "mode": 420,
+    "sha256": "0c4289566147d009f60a7bfc3f65ccc7616c8c4f9b0c9f2bd8e8709e8182fa82"
+  },
+  "vendor/symfony/console/Messenger/RunCommandMessageHandler.php": {
+    "mode": 420,
+    "sha256": "8626082815734a4142f4ca7a508774885c50c62a69f74b022b84d9e8f7376608"
+  },
+  "vendor/symfony/console/Output/AnsiColorMode.php": {
+    "mode": 420,
+    "sha256": "9259989bbfc12c5ea4d48ca9f707c6ca88bb0842862bef88f515c18a19d77c29"
+  },
+  "vendor/symfony/console/Output/BufferedOutput.php": {
+    "mode": 420,
+    "sha256": "79cbd94813642583c0784c21817e41cf3899661089b88298737b07a64ba7a599"
+  },
+  "vendor/symfony/console/Output/ConsoleOutput.php": {
+    "mode": 420,
+    "sha256": "11d262ec8b1a2c5cde0148aff90b0ca2ab077ddc1874ebb91d94952310baacea"
+  },
+  "vendor/symfony/console/Output/ConsoleOutputInterface.php": {
+    "mode": 420,
+    "sha256": "f1cb6fba007e13a1c5286e076bcab7ea88796248723d84207ee76ea51f100e9d"
+  },
+  "vendor/symfony/console/Output/ConsoleSectionOutput.php": {
+    "mode": 420,
+    "sha256": "c0cffe02019c7c20bfb7ce15f25c8955893003e4eb82211e5a1a5efccc6a3088"
+  },
+  "vendor/symfony/console/Output/NullOutput.php": {
+    "mode": 420,
+    "sha256": "1be363b532c2540561495e93bb3105b2b172f69b8f83d4daaa52a43a13028678"
+  },
+  "vendor/symfony/console/Output/Output.php": {
+    "mode": 420,
+    "sha256": "08755acba41a948c7e30eb49531b6b993ef008a49ec11e7feb6db4d1d56a1ad4"
+  },
+  "vendor/symfony/console/Output/OutputInterface.php": {
+    "mode": 420,
+    "sha256": "da2ceef2174a2bdfe7e04d862fbfaffb639a070b32eeee801dea2a9bd31da7f0"
+  },
+  "vendor/symfony/console/Output/StreamOutput.php": {
+    "mode": 420,
+    "sha256": "15e288b0befdbf5185a4d28c709d5db9e4321105332ab7358c02bba1d0a437fb"
+  },
+  "vendor/symfony/console/Output/TrimmedBufferOutput.php": {
+    "mode": 420,
+    "sha256": "43419184ef988eb6e72a6a3a76b72f423c4d6c7de6eccc3dddd544067be42ef9"
+  },
+  "vendor/symfony/console/Question/ChoiceQuestion.php": {
+    "mode": 420,
+    "sha256": "a0b033593162604a8648d0240ff6f6c8859da449e7dd03c8ad4ec7f25a28e7a9"
+  },
+  "vendor/symfony/console/Question/ConfirmationQuestion.php": {
+    "mode": 420,
+    "sha256": "de3e85b106401387a3d86eb46f1b3da099aba7edf34c3817994de79cc80b22b8"
+  },
+  "vendor/symfony/console/Question/Question.php": {
+    "mode": 420,
+    "sha256": "7fa4f70163e0b6e74e58a1db84b366370e6ced629333f0e2026250f116bfa734"
+  },
+  "vendor/symfony/console/README.md": {
+    "mode": 420,
+    "sha256": "abc2d1053b29dcf807beb0836784909e7dd2600a07726d5180bb73b404b9886d"
+  },
+  "vendor/symfony/console/Resources/bin/hiddeninput.exe": {
+    "mode": 420,
+    "sha256": "8fdff52a7430dba14fb97239c7fe414710991f16da269374e0936a1385f3a318"
+  },
+  "vendor/symfony/console/Resources/completion.bash": {
+    "mode": 420,
+    "sha256": "0ea39b637d8b6ef13b0e5f92734d88c3e25a47c5f60ec0a0c8c726727dbcfcf8"
+  },
+  "vendor/symfony/console/Resources/completion.fish": {
+    "mode": 420,
+    "sha256": "aa6947da1e2b4083dcffd241b998e9d988369a1de3b54c348ef2b7c29c8626ed"
+  },
+  "vendor/symfony/console/Resources/completion.zsh": {
+    "mode": 420,
+    "sha256": "be26f25f44641f0f592e41e027d87a90fac64b38e99d41abd2d09ea710299a2a"
+  },
+  "vendor/symfony/console/SignalRegistry/SignalMap.php": {
+    "mode": 420,
+    "sha256": "81c2bdc2e3855cf54d5716d4d2e8f8bad5d23d6608ade290bb8b76b79bfab521"
+  },
+  "vendor/symfony/console/SignalRegistry/SignalRegistry.php": {
+    "mode": 420,
+    "sha256": "33ab8fa4f42e48165c951a64b836568b49404a254850a08c8e5b67b012c65e6f"
+  },
+  "vendor/symfony/console/SingleCommandApplication.php": {
+    "mode": 420,
+    "sha256": "dd6e681bd1365856e290b413c78ab31fbee5d0487e0ee6b358fe870e50a9cde4"
+  },
+  "vendor/symfony/console/Style/OutputStyle.php": {
+    "mode": 420,
+    "sha256": "1bed9fb045601e3077f053a831b88d4c9e13ff2c3a1287a24ac53dc2233c1620"
+  },
+  "vendor/symfony/console/Style/StyleInterface.php": {
+    "mode": 420,
+    "sha256": "5d46fe774e3c61b09b75f652e2d02b48ae2d1af19324b5ad3f01a84c587305a8"
+  },
+  "vendor/symfony/console/Style/SymfonyStyle.php": {
+    "mode": 420,
+    "sha256": "1096a5d98d8d2807672727083ade4eca571ea8e90e6ba895b595924697fac479"
+  },
+  "vendor/symfony/console/Terminal.php": {
+    "mode": 420,
+    "sha256": "11494cd7a42b0e608788619a3569bd7f53bcd61155d91fd3215f4058706a94b5"
+  },
+  "vendor/symfony/console/Tester/ApplicationTester.php": {
+    "mode": 420,
+    "sha256": "4149cf9f4e4228c0e5afd69d1844ae6960e596ae5b0438bbded1cef40ac36797"
+  },
+  "vendor/symfony/console/Tester/CommandCompletionTester.php": {
+    "mode": 420,
+    "sha256": "63fa239aca3c568eddd078629326115f69d5ee5bef0d87a35593ec42bc92cbc5"
+  },
+  "vendor/symfony/console/Tester/CommandTester.php": {
+    "mode": 420,
+    "sha256": "7ee3a5a6aec86451803c99050b9e5c75300ee418a5880ec5b13043525e5422ba"
+  },
+  "vendor/symfony/console/Tester/Constraint/CommandIsSuccessful.php": {
+    "mode": 420,
+    "sha256": "84d332f5853f93fd8785ad2eb85189ec418d9e1b775e7e24a960a063f47aeee8"
+  },
+  "vendor/symfony/console/Tester/TesterTrait.php": {
+    "mode": 420,
+    "sha256": "1e2a28366c36fc3944a9c4e545b5ac2639580471ffba5be9f85e354491d9bf0f"
+  },
+  "vendor/symfony/console/composer.json": {
+    "mode": 420,
+    "sha256": "b14ec0e12ac9ee8a7497612a33928d575445478ca2404d2289cacce23ab0c20d"
+  },
+  "vendor/symfony/deprecation-contracts/CHANGELOG.md": {
+    "mode": 420,
+    "sha256": "73122a1fa6a74b5d5235721839bef8f2756e0c0927feeeea36b141417bcea164"
+  },
+  "vendor/symfony/deprecation-contracts/LICENSE": {
+    "mode": 420,
+    "sha256": "b92809182501f0fa422167ea44484b41877e1736e8283d0377fdc9664bb9a02d"
+  },
+  "vendor/symfony/deprecation-contracts/README.md": {
+    "mode": 420,
+    "sha256": "174b9acbcf946eb18550a41ab70d0dfca43502b11da3cdd4d8452a31b20387a7"
+  },
+  "vendor/symfony/deprecation-contracts/composer.json": {
+    "mode": 420,
+    "sha256": "59febb93379d3bfa5cdaacde479b79605c750849cdb1c78cacd5a2d70ac7678b"
+  },
+  "vendor/symfony/deprecation-contracts/function.php": {
+    "mode": 420,
+    "sha256": "7b613b9e9473ab25c57052225446644319d4cfc18fb757921d827c278feadeb1"
+  },
+  "vendor/symfony/polyfill-ctype/Ctype.php": {
+    "mode": 420,
+    "sha256": "ec5dc83f17a60e7f0f5906f9d125516eedad4d0ebd05a626cdc3e3847059d123"
+  },
+  "vendor/symfony/polyfill-ctype/LICENSE": {
+    "mode": 420,
+    "sha256": "375396ec5755e9c27dd9c513c0eb4c2923881aba98b941f156e92ed6ec1cfa19"
+  },
+  "vendor/symfony/polyfill-ctype/README.md": {
+    "mode": 420,
+    "sha256": "c6d433e5d9a5049635e2956eeaffbfc5557eda335b72ed6009901af92bfc4548"
+  },
+  "vendor/symfony/polyfill-ctype/bootstrap.php": {
+    "mode": 420,
+    "sha256": "df3a3ec4b85eb857e59297b6dd6b95245bc30bdb725bf947b20a819256abe052"
+  },
+  "vendor/symfony/polyfill-ctype/bootstrap80.php": {
+    "mode": 420,
+    "sha256": "70d2aefe3acf588d9bb58fe5935272a486a0fbcdd8d2a443fe82a453703aba7c"
+  },
+  "vendor/symfony/polyfill-ctype/composer.json": {
+    "mode": 420,
+    "sha256": "29e499b556556e92cd209708ced3ca334ed86c7ee63bd3dbaedd38b3a7ff2c65"
+  },
+  "vendor/symfony/polyfill-intl-grapheme/Grapheme.php": {
+    "mode": 420,
+    "sha256": "0f28be9a1e770e15d732982485701e0bcfccf561f77c24c4f85d867dd4397ce6"
+  },
+  "vendor/symfony/polyfill-intl-grapheme/LICENSE": {
+    "mode": 420,
+    "sha256": "eaa5d6e59ff1d5322ae36d3ab9124460df72d2d0c8af60a99222e8a90dcbdf31"
+  },
+  "vendor/symfony/polyfill-intl-grapheme/README.md": {
+    "mode": 420,
+    "sha256": "cb6a58a3c35fe7858a20f86aa649bb191a095ed9dae7c3aa7b859e213d99a1fa"
+  },
+  "vendor/symfony/polyfill-intl-grapheme/bootstrap.php": {
+    "mode": 420,
+    "sha256": "f8fe6f266364354cc84dfa5171da4e717553bb0f84d34ec52ff11a608b500c51"
+  },
+  "vendor/symfony/polyfill-intl-grapheme/bootstrap80.php": {
+    "mode": 420,
+    "sha256": "e51c7890e24f9104a86421b570fafc170d3c9a9237b60bda1938b384b0a19a00"
+  },
+  "vendor/symfony/polyfill-intl-grapheme/bootstrap85.php": {
+    "mode": 420,
+    "sha256": "3a876116abfaddb2711814d1eec9e6facd35637d88a8651851da3afccf3373f7"
+  },
+  "vendor/symfony/polyfill-intl-grapheme/composer.json": {
+    "mode": 420,
+    "sha256": "df0f6d22a918f050d35c9321474548200c09e69961f39e791e6a1edc51edfa05"
+  },
+  "vendor/symfony/polyfill-intl-normalizer/LICENSE": {
+    "mode": 420,
+    "sha256": "eaa5d6e59ff1d5322ae36d3ab9124460df72d2d0c8af60a99222e8a90dcbdf31"
+  },
+  "vendor/symfony/polyfill-intl-normalizer/Normalizer.php": {
+    "mode": 420,
+    "sha256": "4a16f27ebe6624446219f5acb85e3772330e763ff6446c0f8469ba83c6958747"
+  },
+  "vendor/symfony/polyfill-intl-normalizer/README.md": {
+    "mode": 420,
+    "sha256": "e88d64931fb6459ae33c4c35213323d5c0621c5ec2f921d00e8ec7011c46eb2c"
+  },
+  "vendor/symfony/polyfill-intl-normalizer/Resources/stubs/Normalizer.php": {
+    "mode": 420,
+    "sha256": "f98e9fe75a0e2008e4e16ca369aa132a45408d4034b668e4afea9fcddca69964"
+  },
+  "vendor/symfony/polyfill-intl-normalizer/Resources/unidata/canonicalComposition.php": {
+    "mode": 420,
+    "sha256": "d05e3b74aebcb4331dfed345c77d096a7036a6d7360f0ff8da288890fa7397f5"
+  },
+  "vendor/symfony/polyfill-intl-normalizer/Resources/unidata/canonicalDecomposition.php": {
+    "mode": 420,
+    "sha256": "1bc87057e04a900531aed8819fb59e7aa8321a9ac62a38b1672759f6464ecc62"
+  },
+  "vendor/symfony/polyfill-intl-normalizer/Resources/unidata/combiningClass.php": {
+    "mode": 420,
+    "sha256": "f98aaf043ea59c470359e1fef1792f95ed34a2111fd7781744df926ceea8f2d7"
+  },
+  "vendor/symfony/polyfill-intl-normalizer/Resources/unidata/compatibilityDecomposition.php": {
+    "mode": 420,
+    "sha256": "8fdf5cb56ec0a8021db5b090b981fff9250ced89dc2c8bfbaee0fe80b5b644a8"
+  },
+  "vendor/symfony/polyfill-intl-normalizer/Resources/unidata/rawCanonicalDecomposition.php": {
+    "mode": 420,
+    "sha256": "99dba12f02b63f20049aac915c50799c3e6c9f434a9548ef354d96c0857b5969"
+  },
+  "vendor/symfony/polyfill-intl-normalizer/Resources/unidata/rawCompatibilityDecomposition.php": {
+    "mode": 420,
+    "sha256": "42db8ebeda91d49cc757a1d0d562c8462f1ab08b4711cf837e1595679f988e3c"
+  },
+  "vendor/symfony/polyfill-intl-normalizer/bootstrap.php": {
+    "mode": 420,
+    "sha256": "22d58e117d75904b90c22c692c908d2f1f1cd54f1bcfaf94168a8bcb7a7f6996"
+  },
+  "vendor/symfony/polyfill-intl-normalizer/bootstrap80.php": {
+    "mode": 420,
+    "sha256": "94fdd20bc0e35705fec054797d1a7f3f0f13cde9832782033eb2508fac7d6a0d"
+  },
+  "vendor/symfony/polyfill-intl-normalizer/composer.json": {
+    "mode": 420,
+    "sha256": "55e6d5615cae9bb4b83413fd669f8889cf206a94c7efacae6c4ddddc9d0c5ca5"
+  },
+  "vendor/symfony/polyfill-mbstring/LICENSE": {
+    "mode": 420,
+    "sha256": "eaa5d6e59ff1d5322ae36d3ab9124460df72d2d0c8af60a99222e8a90dcbdf31"
+  },
+  "vendor/symfony/polyfill-mbstring/Mbstring.php": {
+    "mode": 420,
+    "sha256": "88fb393db9fc2b2237262aadea5b51c65732f627f946f7325378871a8403c2d6"
+  },
+  "vendor/symfony/polyfill-mbstring/README.md": {
+    "mode": 420,
+    "sha256": "7686ab9250b91f0b706d6a5aac4e6bbf4b8865ec323bbb420343f19e98d91d14"
+  },
+  "vendor/symfony/polyfill-mbstring/Resources/unidata/caseFolding.php": {
+    "mode": 420,
+    "sha256": "99cea898c03847d05e1c143cf64183c57749b93f578f5bfcd856f89d700b9b85"
+  },
+  "vendor/symfony/polyfill-mbstring/Resources/unidata/lowerCase.php": {
+    "mode": 420,
+    "sha256": "df2b1879ae0f74d86996a4790de37b534c1b406002930550bc087885ae54f0ea"
+  },
+  "vendor/symfony/polyfill-mbstring/Resources/unidata/titleCaseRegexp.php": {
+    "mode": 420,
+    "sha256": "4eef657adbee39f7badd695b1d60b152b047385966a98b6d8d411554573ec596"
+  },
+  "vendor/symfony/polyfill-mbstring/Resources/unidata/upperCase.php": {
+    "mode": 420,
+    "sha256": "4ae4778ee941291582b801bcddeaac401068e0e5dde7357ef06f9e882131b026"
+  },
+  "vendor/symfony/polyfill-mbstring/bootstrap.php": {
+    "mode": 420,
+    "sha256": "0449da72338523c51270ddfe84447cd16fc110b7d4fae2bee1c2790d9f113fb0"
+  },
+  "vendor/symfony/polyfill-mbstring/bootstrap72.php": {
+    "mode": 420,
+    "sha256": "8a45e926381803b688b3961032805f5ae317e953af1a980e0e0f63db5e3babfd"
+  },
+  "vendor/symfony/polyfill-mbstring/bootstrap80.php": {
+    "mode": 420,
+    "sha256": "e998cba06760c8e191f47c70b7017164e7434ab93eaabbb8bdfe94943c450c6b"
+  },
+  "vendor/symfony/polyfill-mbstring/composer.json": {
+    "mode": 420,
+    "sha256": "8ccd5687a056c76aa1c488e520302b441e31be3ef16482c2e35778b035fb1c09"
+  },
+  "vendor/symfony/service-contracts/Attribute/Required.php": {
+    "mode": 420,
+    "sha256": "3df112bb7d6a4edafcd9a1039eddb27a7a52fdb18e9a820d5786408f4ad06df5"
+  },
+  "vendor/symfony/service-contracts/Attribute/SubscribedService.php": {
+    "mode": 420,
+    "sha256": "7108f8c9d48950b208dce5f90346cb5bf84a787b813768e79704bc80237ce8d1"
+  },
+  "vendor/symfony/service-contracts/CHANGELOG.md": {
+    "mode": 420,
+    "sha256": "73122a1fa6a74b5d5235721839bef8f2756e0c0927feeeea36b141417bcea164"
+  },
+  "vendor/symfony/service-contracts/ContainerAwareInterface.php": {
+    "mode": 420,
+    "sha256": "a54f7e7c287348ccc80947a13ca4afd71398b11a20ab39d6e04fda0da4fe320f"
+  },
+  "vendor/symfony/service-contracts/LICENSE": {
+    "mode": 420,
+    "sha256": "375396ec5755e9c27dd9c513c0eb4c2923881aba98b941f156e92ed6ec1cfa19"
+  },
+  "vendor/symfony/service-contracts/README.md": {
+    "mode": 420,
+    "sha256": "cc42b31338781000ef88b7d6778de64766e6a2e94b315f53315f12fea0f9f8a7"
+  },
+  "vendor/symfony/service-contracts/ResetInterface.php": {
+    "mode": 420,
+    "sha256": "b30147365ddd947981ebe55fa112433e02a53eef25c5f7f9ee4c74f53e29fdfc"
+  },
+  "vendor/symfony/service-contracts/ServiceCollectionInterface.php": {
+    "mode": 420,
+    "sha256": "7633732cb8deca413cced8f5d53da632529a4dde1149a020012cc1871d5454f5"
+  },
+  "vendor/symfony/service-contracts/ServiceLocatorTrait.php": {
+    "mode": 420,
+    "sha256": "033e87927b3cdd5ddaa2ec3f336f22d1343562f17e4d769d0aad8d33fe8e2fcf"
+  },
+  "vendor/symfony/service-contracts/ServiceMethodsSubscriberTrait.php": {
+    "mode": 420,
+    "sha256": "db79aac8d26499a46e7b5b33867041b79cc73660632d1cbaad825f73b77c1d56"
+  },
+  "vendor/symfony/service-contracts/ServiceProviderInterface.php": {
+    "mode": 420,
+    "sha256": "791e6ceb6c425850b6a690903c33fcc94c9df9ecc3600f34ea73c5a60b7bcd80"
+  },
+  "vendor/symfony/service-contracts/ServiceSubscriberInterface.php": {
+    "mode": 420,
+    "sha256": "93281654f93bb76c8287ec4630463a2fe6694cb7d84784d67a10ec45b09af046"
+  },
+  "vendor/symfony/service-contracts/ServiceSubscriberTrait.php": {
+    "mode": 420,
+    "sha256": "1f816980ac5f8cfb19e8573c901d0c8c5f3b5d06efe6f6c559822e4070d86df4"
+  },
+  "vendor/symfony/service-contracts/Test/ServiceLocatorTest.php": {
+    "mode": 420,
+    "sha256": "f3b8abaffbf2adfc409bacc6865e333df24818784279dbe04b623e23e8fc2f98"
+  },
+  "vendor/symfony/service-contracts/Test/ServiceLocatorTestCase.php": {
+    "mode": 420,
+    "sha256": "21d84d0f32dc4460925280ff5b8a6b0c634d2e1396db507b7eaf78d2f7adf50f"
+  },
+  "vendor/symfony/service-contracts/composer.json": {
+    "mode": 420,
+    "sha256": "303c2029305f80211b2b235c0d09a34491502f3a8f9a0006e693801f7ef45a47"
+  },
+  "vendor/symfony/string/AbstractString.php": {
+    "mode": 420,
+    "sha256": "5fc96946c978032a17498395ef7280f37ad5ee9606c0f3656bbf8c9ade315cd3"
+  },
+  "vendor/symfony/string/AbstractUnicodeString.php": {
+    "mode": 420,
+    "sha256": "f187c665862a981e720552e66fa570218302932bba17c717c0eb7a30d62e06d8"
+  },
+  "vendor/symfony/string/ByteString.php": {
+    "mode": 420,
+    "sha256": "4a56f36717bddd5c9cbb070f62d1e3ba538a29f870f5fde468d4fe73b3e5f488"
+  },
+  "vendor/symfony/string/CHANGELOG.md": {
+    "mode": 420,
+    "sha256": "3ccec8325c1bee2476f5083e0f0ec60aedb94b89723a1eab1d80c8026eadc2a4"
+  },
+  "vendor/symfony/string/CodePointString.php": {
+    "mode": 420,
+    "sha256": "8c75e86e332de0112f00e5e153c0a3594643d0a312a5cbcd9940b90441f32e2e"
+  },
+  "vendor/symfony/string/Exception/ExceptionInterface.php": {
+    "mode": 420,
+    "sha256": "f5a0d7cc7c20302a581cfae69bcdf95e4bb3c6fc71cb42db267283379e9dbb50"
+  },
+  "vendor/symfony/string/Exception/InvalidArgumentException.php": {
+    "mode": 420,
+    "sha256": "baca45808515abf8d5dfd827d16b8ca1366b86580d566e4a1e043f07da659915"
+  },
+  "vendor/symfony/string/Exception/RuntimeException.php": {
+    "mode": 420,
+    "sha256": "b3a02fa3b10775ae52c75ca36d37e9c3affdd598345ada3ef45c95bf18a37057"
+  },
+  "vendor/symfony/string/Inflector/EnglishInflector.php": {
+    "mode": 420,
+    "sha256": "a4543deaf17c77564358421c1d5a95ca672afbe0487fdc308a24df319287773c"
+  },
+  "vendor/symfony/string/Inflector/FrenchInflector.php": {
+    "mode": 420,
+    "sha256": "455630cebdbb729d8d8c7da6517d64d57e0fc6a6a0df470342c76c5ee741812d"
+  },
+  "vendor/symfony/string/Inflector/InflectorInterface.php": {
+    "mode": 420,
+    "sha256": "baebab0fdae32ba4c25a5d598c0490787c7a3129cd05b5f887c7b391d1c0cba5"
+  },
+  "vendor/symfony/string/Inflector/SpanishInflector.php": {
+    "mode": 420,
+    "sha256": "196a07d4b235af06ca1e6e9cbbd132c1e0c66376132321d1005c73a81be786f5"
+  },
+  "vendor/symfony/string/LICENSE": {
+    "mode": 420,
+    "sha256": "0bedd88a1c55457e9731dd9b99ceb976675bee5412d9565eb31ac84533df7bb5"
+  },
+  "vendor/symfony/string/LazyString.php": {
+    "mode": 420,
+    "sha256": "f2dc87f745307d9feda8333718a115ea6c7bcbd6338bf6193a6639cf97b12d26"
+  },
+  "vendor/symfony/string/README.md": {
+    "mode": 420,
+    "sha256": "0422b6286ca1799f23fa5fb520ee73dae7acdf7a3cc5d63bf8c40ed69686032f"
+  },
+  "vendor/symfony/string/Resources/data/wcswidth_table_wide.php": {
+    "mode": 420,
+    "sha256": "931458a92f2c5773eed1acbf4a114feaa1c9c075b55e6fcd68cfd340dd9c867e"
+  },
+  "vendor/symfony/string/Resources/data/wcswidth_table_zero.php": {
+    "mode": 420,
+    "sha256": "da9399c912ee65073c726b24c80d63e92aa19fc9c5ebba1569d1f7b822fd920f"
+  },
+  "vendor/symfony/string/Resources/functions.php": {
+    "mode": 420,
+    "sha256": "974e6a19bccfc71615061207a08243311152b4759ce416b8f2bc3390790b1644"
+  },
+  "vendor/symfony/string/Slugger/AsciiSlugger.php": {
+    "mode": 420,
+    "sha256": "42e96ac7454e46a0c49a4b8d05454868f6d7fedca2296fdf4e07a09f819c4e56"
+  },
+  "vendor/symfony/string/Slugger/SluggerInterface.php": {
+    "mode": 420,
+    "sha256": "4cbd69e29cdf555c485668858d13b4517322bbcdcdffd65526a8ef554b46367f"
+  },
+  "vendor/symfony/string/TruncateMode.php": {
+    "mode": 420,
+    "sha256": "dd9c2fff845bdd6dba220536f78cfe1f320dcf458cecaa1ad12d0e222866f370"
+  },
+  "vendor/symfony/string/UnicodeString.php": {
+    "mode": 420,
+    "sha256": "dd516a04f3d86b943ef7389469be7a0efaf6fab8023de1b27d19a0b40def98da"
+  },
+  "vendor/symfony/string/composer.json": {
+    "mode": 420,
+    "sha256": "0c522b0914fb2f4fec016c385590b40cf404f1aa8fd11886bd972c0ea729a9bf"
+  },
+  "vendor/symfony/yaml/CHANGELOG.md": {
+    "mode": 420,
+    "sha256": "904c19637d4e88af13f760d870a02b2fde72fe55ba2aebd74f037d5d7453ff32"
+  },
+  "vendor/symfony/yaml/Command/LintCommand.php": {
+    "mode": 420,
+    "sha256": "6b6ceb9120a43b531d3ed3c927448c47f705e5ffc1ded506350c39c471b7074d"
+  },
+  "vendor/symfony/yaml/Dumper.php": {
+    "mode": 420,
+    "sha256": "ea80cb19592ef6bf0300ff425d9d4a45e9bce1d9f44353ca2ffb25e7450748e4"
+  },
+  "vendor/symfony/yaml/Escaper.php": {
+    "mode": 420,
+    "sha256": "b291de104c4744fbc2d3807632f9532b233ac907deb50e6bb64491f102b9a335"
+  },
+  "vendor/symfony/yaml/Exception/DumpException.php": {
+    "mode": 420,
+    "sha256": "900d5983ef9f952db1e90201498b340230900bb6975d9439e52a4a68ae1cd952"
+  },
+  "vendor/symfony/yaml/Exception/ExceptionInterface.php": {
+    "mode": 420,
+    "sha256": "bff143d97e975f1ee6a5860a2b7138329c7336e3748529215a62824659ce8e93"
+  },
+  "vendor/symfony/yaml/Exception/ParseException.php": {
+    "mode": 420,
+    "sha256": "b29be328280c20b75eb9f9a9f1b96e3d7c4568cf77a71075440fa1c73ad6f51b"
+  },
+  "vendor/symfony/yaml/Exception/RuntimeException.php": {
+    "mode": 420,
+    "sha256": "cdd789c604d04bdc2bcaab0820c3b04c272aba4efffe998853b9450a454af26e"
+  },
+  "vendor/symfony/yaml/Inline.php": {
+    "mode": 420,
+    "sha256": "7bd282d016a04ab9af9ba68b77eb8662179a656a8f6fca506c502c2552a270fa"
+  },
+  "vendor/symfony/yaml/LICENSE": {
+    "mode": 420,
+    "sha256": "18da7e490d2aa77197a0619b25bcc771a0110132a9d76071665718d3295e73cb"
+  },
+  "vendor/symfony/yaml/Parser.php": {
+    "mode": 420,
+    "sha256": "80ef55c420b82aeb700ba11b87748c1e1e2c72cecf101d9c9f7ca1af0405d2ff"
+  },
+  "vendor/symfony/yaml/ParserState.php": {
+    "mode": 420,
+    "sha256": "f136b525befb7758f8f1bf86e6b13ab1ee3cea6ac3fb33209cfe84c398399428"
+  },
+  "vendor/symfony/yaml/README.md": {
+    "mode": 420,
+    "sha256": "9e4962d176930420191a04641852d236a23051e689f23fea97b27db9abf5abba"
+  },
+  "vendor/symfony/yaml/Resources/bin/yaml-lint": {
+    "mode": 493,
+    "sha256": "460aba7803bedc5c8fa5a24a007085bd154caf72ab070ce7e590fb6a1a650a0f"
+  },
+  "vendor/symfony/yaml/Tag/TaggedValue.php": {
+    "mode": 420,
+    "sha256": "dcdc633f59ba2f917b1c938230580010a9184833185fb4ae6f33cce8128b1428"
+  },
+  "vendor/symfony/yaml/Unescaper.php": {
+    "mode": 420,
+    "sha256": "0ce2d0dde74b2474acea3fcc7353d6369c2fbe1a4de8be1007aca40fb8f0a3b7"
+  },
+  "vendor/symfony/yaml/Yaml.php": {
+    "mode": 420,
+    "sha256": "635090027fb78b25bd2bc99820c3304e513774f88aea6408aaf87cf9ad952e29"
+  },
+  "vendor/symfony/yaml/composer.json": {
+    "mode": 420,
+    "sha256": "bee1b82e0fb4e6472306f8186f3df10113e2888d1259d12e2ede688d2c41eea2"
+  },
+  "vendor/zhamao/logger/.gitignore": {
+    "mode": 420,
+    "sha256": "e2633029a8c9b1b370bf80f01b674c9a3691c8885fe7239b7574410ab293b183"
+  },
+  "vendor/zhamao/logger/.php-cs-fixer.php": {
+    "mode": 420,
+    "sha256": "f7e7fae43c9e6db143305047f1cbd33a350c4e437d7f8580c72b8adddf1a9ca6"
+  },
+  "vendor/zhamao/logger/LICENSE": {
+    "mode": 420,
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "vendor/zhamao/logger/README.md": {
+    "mode": 420,
+    "sha256": "f6453fb19cee82759bd6f0f73d4f755aeb101828973c25af8a87ed22a1e6a6bd"
+  },
+  "vendor/zhamao/logger/composer.json": {
+    "mode": 420,
+    "sha256": "37e28d84ee55d7a9f928f607f88c5826b9076e7c35ab6fa3c2d381f3df546d1e"
+  },
+  "vendor/zhamao/logger/demo/table-printer-demo.php": {
+    "mode": 420,
+    "sha256": "dd2da562a6e57e581ac640b9a7b85683e061d2f50f277c831222988c2d71cc0f"
+  },
+  "vendor/zhamao/logger/phpstan.neon": {
+    "mode": 420,
+    "sha256": "bef324bfbf4c2f2ca3189b7a0563dc0b6b17f3c5d5aa47cdeca155174c4ec804"
+  },
+  "vendor/zhamao/logger/phpunit.xml.dist": {
+    "mode": 420,
+    "sha256": "abf40a434eea4416e0113dc5e1e81e6027a0c31d89582ae2eaf11971d45df419"
+  },
+  "vendor/zhamao/logger/src/ZM/Logger/ConsoleColor.php": {
+    "mode": 420,
+    "sha256": "944a96b78484d6cd9b07510671501dd05924db4cfdc42d80df82ae39f80f723c"
+  },
+  "vendor/zhamao/logger/src/ZM/Logger/ConsoleLogger.php": {
+    "mode": 420,
+    "sha256": "b9317613087a50211f746bb69d195a41dd88dcac30c49dc42a6a610c254f7b3a"
+  },
+  "vendor/zhamao/logger/src/ZM/Logger/TablePrinter.php": {
+    "mode": 420,
+    "sha256": "914f10609401b2b26e0e65bc6a1a454c9dfda88e574850658fe7cb79ed11e309"
+  },
+  "vendor/zhamao/logger/src/ZM/Logger/TextUtil.php": {
+    "mode": 420,
+    "sha256": "65a54753776dd3ad265f43525d691fa00252ab72ee15eecc36be221f35beb8fa"
+  },
+  "vendor/zhamao/logger/tests/ConsoleLoggerTest.php": {
+    "mode": 420,
+    "sha256": "9634cccf897e86ddb810b4b030888ad28a97efe67a98e8a7c858a3f1a843a2e8"
+  },
+  "vendor/zhamao/logger/tests/TestCase.php": {
+    "mode": 420,
+    "sha256": "e1e2c0f9af74bc67a74f3ae809d0777d3b22b79f01f7c298a2e3a58dff25c2fc"
+  },
+  "yarn.lock": {
+    "mode": 420,
+    "sha256": "a30bde4e5b3da3930aba7e58795e08fe1a87cf7a634113f5ae4733901ee94a38"
+  }
+}

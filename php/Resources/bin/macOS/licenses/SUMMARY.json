@@ -1,0 +1,126 @@
+{
+  "artifacts": {
+    "curl": {
+      "license": "curl"
+    },
+    "ext-zip": {
+      "license": "PHP-3.01"
+    },
+    "gmp": {
+      "license": "Custom"
+    },
+    "ldap": {
+      "license": "Custom"
+    },
+    "libaom": {
+      "license": "Custom"
+    },
+    "libavif": {
+      "license": "BSD-2-Clause"
+    },
+    "libedit": {
+      "license": "BSD-3-Clause"
+    },
+    "libiconv": {
+      "license": "LGPL-2.0-or-later"
+    },
+    "libjpeg": {
+      "license": "IJG"
+    },
+    "libpng": {
+      "license": "PNG"
+    },
+    "libsodium": {
+      "license": "Custom"
+    },
+    "libwebp": {
+      "license": "BSD-3-Clause"
+    },
+    "libxml2": {
+      "license": "MIT"
+    },
+    "libzip": {
+      "license": "BSD-3-Clause"
+    },
+    "ncurses": {
+      "license": "Custom"
+    },
+    "onig": {
+      "license": "Custom"
+    },
+    "openssl": {
+      "license": "OpenSSL"
+    },
+    "php-src": {
+      "license": "PHP-3.01"
+    },
+    "sqlite": {
+      "license": "Unlicense"
+    },
+    "tidy": {
+      "license": "W3C"
+    },
+    "xz": {
+      "license": "0BSD"
+    },
+    "zlib": {
+      "license": "Zlib-Custom"
+    }
+  },
+  "summary": {
+    "license-types": {
+      "0BSD": [
+        "xz"
+      ],
+      "BSD-2-Clause": [
+        "libavif"
+      ],
+      "BSD-3-Clause": [
+        "libedit",
+        "libwebp",
+        "libzip"
+      ],
+      "Custom": [
+        "gmp",
+        "ldap",
+        "libaom",
+        "libsodium",
+        "ncurses",
+        "onig"
+      ],
+      "IJG": [
+        "libjpeg"
+      ],
+      "LGPL-2.0-or-later": [
+        "libiconv"
+      ],
+      "MIT": [
+        "libxml2"
+      ],
+      "OpenSSL": [
+        "openssl"
+      ],
+      "PHP-3.01": [
+        "ext-zip",
+        "php-src"
+      ],
+      "PNG": [
+        "libpng"
+      ],
+      "Unlicense": [
+        "sqlite"
+      ],
+      "W3C": [
+        "tidy"
+      ],
+      "Zlib-Custom": [
+        "zlib"
+      ],
+      "curl": [
+        "curl"
+      ]
+    },
+    "total-artifacts": 22,
+    "total-license-types": 14
+  }
+}

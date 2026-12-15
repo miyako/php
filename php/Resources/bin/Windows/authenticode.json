@@ -1,0 +1,374 @@
+[
+  {
+    "path": "brotlicommon.dll",
+    "status": "Valid",
+    "sha256": "7a5ecab7a6ce43111495f0caaa33f701bfecf9e00f9be29ce5b22550312b121f",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "brotlidec.dll",
+    "status": "Valid",
+    "sha256": "023ec732c616d72c847f6764b9916cacc37a18ed65a9782ecde7210a5db21b0a",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "deplister.exe",
+    "status": "Valid",
+    "sha256": "f9f53fe0ebbfda5381c346343b602f62462bfa29823121c75841ba3e21e131b5",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "ext/php_bz2.dll",
+    "status": "Valid",
+    "sha256": "6db40bd50603c34b1d7d776f8c2156a49a483f4ae6135a5e907ccdcc2671296b",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "ext/php_com_dotnet.dll",
+    "status": "Valid",
+    "sha256": "89e90f76c66147ded095daeb5bdef464d451317f82be4bad96b733ac484eb68c",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "ext/php_curl.dll",
+    "status": "Valid",
+    "sha256": "265d6763460f0027fbac7a97e2cf000f9e2ad4da29cd19d6b9653b0e63a80749",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "ext/php_dba.dll",
+    "status": "Valid",
+    "sha256": "36db76b13910a17d30ab18e4c4acf1d158337280089d667090448961e1437fcd",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "ext/php_dl_test.dll",
+    "status": "Valid",
+    "sha256": "de3888aff81e0315156583431371a7e3473c281397fe5bced7d628b6bfed21be",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "ext/php_enchant.dll",
+    "status": "Valid",
+    "sha256": "762e9a2ae8988472d5b5bee89bd72def3191856fd9babb1b3c0d4fcc108bde01",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "ext/php_exif.dll",
+    "status": "Valid",
+    "sha256": "368117eab2a3e7f883ffd741d078ffad9bb971f4d71ce79036b4aaf4f5ace78c",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "ext/php_ffi.dll",
+    "status": "Valid",
+    "sha256": "4ad8d0155273021e55a81ba590bb0dbd2741061789fb791aa4aa019e98f7138b",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "ext/php_fileinfo.dll",
+    "status": "Valid",
+    "sha256": "5a9787f882a46668d05f9d0a40a63f5faf22802ed4b754361a0f6401c7e64690",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "ext/php_ftp.dll",
+    "status": "Valid",
+    "sha256": "c8e63dd1963d0ae188eef4d453f3432505d2703ac318d54ab5034fc8e2d5436f",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "ext/php_gd.dll",
+    "status": "Valid",
+    "sha256": "dc71d34407d2557eb8ed0ec2057917a8670cee933427c4df9561288c1db5a768",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "ext/php_gettext.dll",
+    "status": "Valid",
+    "sha256": "5c2a264071ccbc7053c7ab879ee9cebaff85f4a94075ee52ef57fdef19042432",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "ext/php_gmp.dll",
+    "status": "Valid",
+    "sha256": "e6c10e425b9c67ca0422e6b105a1fb2a1382faa4eb3cd1f3e4a50894923c3b10",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "ext/php_intl.dll",
+    "status": "Valid",
+    "sha256": "d4580408c71d51ff3e4405011449a6a24fde7f2e56ed00982401d3a52da3fa18",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "ext/php_ldap.dll",
+    "status": "Valid",
+    "sha256": "122d630f6962c83c1fc1b39c8668a5fb28c108dae0606dddfe2fc229fbce0386",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "ext/php_mbstring.dll",
+    "status": "Valid",
+    "sha256": "7fb5b98ecdd48c4241391d906fd05f88c906433389ea16f477bb541a9b89d45f",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "ext/php_mysqli.dll",
+    "status": "Valid",
+    "sha256": "2401b55449a34a095452c897b683d01763b8072ec14e5f290b8884a8322ffede",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "ext/php_odbc.dll",
+    "status": "Valid",
+    "sha256": "5b841102c26ccb9cad94c73e5ca99a26a48c45748b79853b5e46224a270c9a86",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "ext/php_openssl.dll",
+    "status": "Valid",
+    "sha256": "cc2e96e78245ba0ab355ab0497bad9983e9a07100a49d4986f840b4810c5b048",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "ext/php_pdo_firebird.dll",
+    "status": "Valid",
+    "sha256": "607b6b00f6c00cb3f45de0cd52bf1334ceb973e9df5d4d258166bddc88f1edb3",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "ext/php_pdo_mysql.dll",
+    "status": "Valid",
+    "sha256": "0b34857d1428e2709a6de6bf582daaf6998fe7cc41e43f49a5ac4ee1916f2227",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "ext/php_pdo_odbc.dll",
+    "status": "Valid",
+    "sha256": "6402fc65279c66a661a1d3e04a36a05710ad3bfcd9d7b5793c6151a0ee92db24",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "ext/php_pdo_pgsql.dll",
+    "status": "Valid",
+    "sha256": "77f04457ceb6e76b98005ce5bc75c4c5cdbc28d9518d2d3cd78172dacfa3169a",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "ext/php_pdo_sqlite.dll",
+    "status": "Valid",
+    "sha256": "5ecc1cf6e93fb4d9827e1e3667e83f4f6b7c17a6b506adab4fc6b72797369be6",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "ext/php_pgsql.dll",
+    "status": "Valid",
+    "sha256": "5d3382810e64566e45bce6b2052a65e7f2f76805d94cf181e1133d861c43b219",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "ext/php_shmop.dll",
+    "status": "Valid",
+    "sha256": "eaf497d7da0d1328baeb20d14613eebbc4ce95497b873243851d9a3b72c82907",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "ext/php_snmp.dll",
+    "status": "Valid",
+    "sha256": "77b1a58976eee81bb42d17bcd98db6b392f5d6b8f451ffe49f977d177c0bf795",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "ext/php_soap.dll",
+    "status": "Valid",
+    "sha256": "93737b5e940b567c914aae34454327842f0c4cdf8fb6311caae270c4940fb5f0",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "ext/php_sockets.dll",
+    "status": "Valid",
+    "sha256": "bced6cc4e100eaefda00706e369e5ff220776ea2403b4233771ae46e1c8ca079",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "ext/php_sodium.dll",
+    "status": "Valid",
+    "sha256": "56e9d75db66238aca870c0bf4a11b51596bf33e879f000f26ad97b06f97d6913",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "ext/php_sqlite3.dll",
+    "status": "Valid",
+    "sha256": "3256b2ae67f69c3e83b46d17542b3c57e2e605043a3c939d3315645e301747b7",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "ext/php_sysvshm.dll",
+    "status": "Valid",
+    "sha256": "1b06e431edcbc71e5a528b544633de6f61db43815965972d907137c8ee96b41b",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "ext/php_tidy.dll",
+    "status": "Valid",
+    "sha256": "8dda463f0bd64aa1b6d5e02cfb65cb97d019fcdf54d044ee5ef11a41283c05e8",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "ext/php_xsl.dll",
+    "status": "Valid",
+    "sha256": "12ada060c2fc1c03bf78e8b5a6e263efd2486ba5d50ed68fe515b94e0d5ca207",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "ext/php_zend_test.dll",
+    "status": "Valid",
+    "sha256": "b6de5eca97c0bdf46a1148fd3e3f5b762482b3a070fddb9d42b80d00d2f47456",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "ext/php_zip.dll",
+    "status": "Valid",
+    "sha256": "9de773ada2f72e7e72f35b124a4a3c75b9d28bc9afd2d4232ae29664ffb05bd8",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "extras/ssl/legacy.dll",
+    "status": "Valid",
+    "sha256": "d55596ea16ed7bdffd1d6ca0fe076dc8dcd5b97ed221d90140ca56cac3379a74",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "glib-2.dll",
+    "status": "Valid",
+    "sha256": "3708065d0dd9f65c72ac877fe78c72dc89acf3de16c7c202152bd68c2ea1b9ef",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "gmodule-2.dll",
+    "status": "Valid",
+    "sha256": "76e516005b7fa3bf422665689c5acd3bb72500ee81eaf9e247b611ec3ce83262",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "gobject-2.dll",
+    "status": "Valid",
+    "sha256": "8b2268ebdead0f2020d6f50c122183a454966776118784f45021f09a4891a53e",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "icudt77.dll",
+    "status": "Valid",
+    "sha256": "8354cd36045846204ebc4c44fba22841f937febb569c6d1be146102d4012018e",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "icuin77.dll",
+    "status": "Valid",
+    "sha256": "d1ca5bb6c64328523b132274de81e20e814954df924cd54f116c0fe32b644a4d",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "icuuc77.dll",
+    "status": "Valid",
+    "sha256": "ff98cdeb2c9c822379ac57467a0adf4f1773313f2764462cdb3322a5e4cb932d",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "lib/enchant/libenchant2_hunspell.dll",
+    "status": "Valid",
+    "sha256": "dfead37ad10dd9c52cf148e08abe71d5f23f3c3cc96b97ff88a2f151f6fe9c2c",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "libcrypto-4-x64.dll",
+    "status": "Valid",
+    "sha256": "40f2df455befd249fce0e8c5ec7e288b0a0bb91f749ea958a9054667fe9447cd",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "libenchant2.dll",
+    "status": "Valid",
+    "sha256": "e4e697d5422e2decdee3d2b5cf8d203b2322ad3e91fb57ef1ab2107adc157032",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "libpq.dll",
+    "status": "Valid",
+    "sha256": "5753caedf06ee8267f476fb4a917e1e42d6a43b2871d317fee0309614dc61651",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "libsasl.dll",
+    "status": "Valid",
+    "sha256": "13a7e31d0cbdd4daca6dd29e14f571817ece08595d1d95c9c63b58ef6cce04a9",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "libsodium.dll",
+    "status": "Valid",
+    "sha256": "a4c8899bad7148a9163752df9bfce0819fc1c4fb8638c6caad901fbb12ca50b9",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "libsqlite3.dll",
+    "status": "Valid",
+    "sha256": "f3d995b210efef998d7b1e92308aedbbb0096dafe1a1809fe1b77846d8fa840f",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "libssh2.dll",
+    "status": "Valid",
+    "sha256": "eb6bdb8a50532b2c7b8af46e8b6361c3c151e9edc571f27445aad4e16890caa2",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "libssl-4-x64.dll",
+    "status": "Valid",
+    "sha256": "a5e2b78edcc42615eb784f5ce9c30319f2307ffc38202bcf2366537f2944a609",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "nghttp2.dll",
+    "status": "Valid",
+    "sha256": "27354a9a4fd396922d7526e9f0bc7d2c112dee8582c4e69e434591c1631e6196",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "php-cgi.exe",
+    "status": "Valid",
+    "sha256": "0e6f4798e8114be8eed55647517e34265980f93d89342a6d4d1ebcb7e246ee1a",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "php-win.exe",
+    "status": "Valid",
+    "sha256": "e38e583a71392f4b0cc56ea32be56eb4fdc1d7079bbc31c1c7d82303e1d1e049",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "php.exe",
+    "status": "Valid",
+    "sha256": "ca16438ec243c3f3b7c80b6b05af3e7db5cdb2acfdf8e27b10955281ce15e566",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "php8.dll",
+    "status": "Valid",
+    "sha256": "eb36c1e1b584745b6c1cf58d0c67f34c02d40db2fd92049e0b2e70542cc89227",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "php8phpdbg.dll",
+    "status": "Valid",
+    "sha256": "fac2df7555b0862f62ded9183257ed409d1b1867902d43613228f9f7d37b6048",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  },
+  {
+    "path": "phpdbg.exe",
+    "status": "Valid",
+    "sha256": "b97fb1eb204744f6e647980c10b09c561276e6413d5fc8d0d1dbf9b28d44b967",
+    "signer_thumbprint": "4A45007F50236B59B8C1F302588C8AABC82E72A9"
+  }
+]

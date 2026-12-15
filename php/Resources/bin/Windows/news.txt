@@ -1,501 +1,974 @@
 PHP                                                                        NEWS
 |||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
-18 Jan 2024, PHP 8.3.2
+19 Nov 2026, PHP 8.6.0
 
 - Core:
-  . Fixed bug GH-12953 (false positive SSA integrity verification failed when
-    loading composer classmaps with more than 11k elements). (nielsdos)
-  . Fixed bug GH-12999 (zend_strnlen build when strnlen is unsupported).
-    (rainerjung)
-  . Fixed bug GH-12966 (missing cross-compiling 3rd argument so Autoconf
-    doesn't emit warnings). (Peter Kokot)
-  . Fixed bug GH-12854 (8.3 - as final trait-used method does not correctly
-    report visibility in Reflection). (nielsdos)
-
-- Cli:
-  . Fix incorrect timeout in built-in web server when using router script and
-    max_input_time. (ilutov)
-
-- DOM:
-  . Fixed bug GH-12870 (Creating an xmlns attribute results in a DOMException).
-    (nielsdos)
-  . Fix crash when toggleAttribute() is used without a document. (nielsdos)
-  . Fix crash in adoptNode with attribute references. (nielsdos)
-  . Fixed bug GH-13012 (DOMNode::isEqualNode() is incorrect when attribute
-    order is different). (nielsdos)
-
-- FFI:
-  . Fixed bug GH-9698 (stream_wrapper_register crashes with FFI\CData).
-    (Jakub Zelenka)
-  . Fixed bug GH-12905 (FFI::new interacts badly with observers). (nielsdos)
-
-- Intl:
-  . Fixed GH-12943 (IntlDateFormatter::__construct accepts 'C' as valid locale).
+  . Fix potential ABI incompatibility when adding fields in patches by adding
+    padding to globals. (ilutov)
+  . Fix function and constant imports in compile_to_ast and add support
+    for grouping. (Klaas Skelte van der Werf)
+  . Fixed bug GH-24668 (zend_set_local_var() leaks the previous value of an
+    existing CV). (yasu20200121web-prog, lazerg)
+  . Fixed unmapping of an unrelated range when the aligned chunk mmap fails
+    (Marti2203).
+  . Fixed bug GH-25023 (ZEND_CONTAINER_OF() fails to compile with -std=c11).
+    (lazerg)
+  . Fixed AST printing dropping final on class constants and properties, and
+    abstract on properties. (Jorg Sowa)
+  . Fixed AST export of readonly anonymous classes dropping the readonly
+    modifier. (Jorg Sowa)
+  . Fixed memory leak of a duplicate named argument in new in initializer.
+    (Jorg Sowa)
+  . Fixed bug GH-25061 ($x = $x - 1 on null is optimized to PRE_DEC).
+    (Lazizbek Ergashev)
+  . Fixed first-class callables to static methods in trait constant
+    expressions resolving to the method of the first using class and
+    bypassing visibility checks. (Jorg Sowa)
+  . Fixed bug GH-24184 (System ID not being reinitialized after an Apache
+    graceful restart, potentially causing incompatible OPcache file cache
+    entries to be reused). (Levi Morrison)
+  . Fixed memory leak when an exception already contains the pending exception
+    in its previous chain. (Edmond)
+  . Fixed bug GH-23979 (Nullsafe operator must not flush delayed oplines of an
+    enclosing function). (ndossche)
+  . Fixed memory manager keeping a block reallocated to exactly the size of
+    the next smaller bin in its larger bin, which efree_size() then freed
+    into the wrong one. (Marc Bennewitz)
+  . Fix throwing behaviour with recursive arrays in VM. (ndossche)
+  . Fixed skipped catch block when switching fibers during exception unwinding
+    (Nicolas Grekas)
+  . Fix escape analysis for objects implementing ArrayAccess. (ndossche, Arnaud)
+  . Fixed GH-23921 (Fibers start with error_reporting = 0 when the
+    error_reporting INI directive is not set). (Girgias)
+  . Deprecated using "let" or "is" as the name of a class, function, or
+    constant, and as an alias in class_alias() and use declarations. (Girgias)
+  . Deprecated using "_" as a constant name and as an alias for a class or
+    constant in use declarations. (Girgias)
+  . Fixed incorrect internal pointer and foreach iterator positions when
+    compacting arrays with holes. (Weilin Du)
+  . Fix handling of references to typed properties during unserialization
+    of various internal classes. (ndossche, timwolla)
+  . Fixed bug GH-23752 (Use scoped diagnostic suppression for the global
+    register declarations so the caller's -Wvolatile-register-var state is
+    restored). (yqtian-se)
+  . Fixed OSS-Fuzz #538730793 (Assertion failure when returning by-ref from
+    closure invoke). (ndossche)
+  . Fixed OSS-Fuzz #540904105 (ASSERT: ast->attr == T_CLASS_C). (ndossche)
+  . Calling is_a() or is_subclass_of() with a string as the first argument
+    when $allow_string is false is now deprecated. (Daniel Scherzer)
+  . Enabled the TAILCALL VM (--disable-gcc-global-regs) when building with GCC >= 16.
+    (henderkes)
+  . Fixed GH-10497 (Allow direct mutation of objects stored in constants or
+    class constants via OBJ->prop = $val). (Khaled Alam)
+  . Using the return statement in a finally block is now deprecated.
+    (aldemeery)
+  . Deprecated "namespace" as a class constant name. (NickSdot)
+  . Changed run-tests.php to run in parallel by default, using up to 10
+    automatically detected workers. Pass -j1 for sequential execution.
+    (NickSdot)
+  . Allowed readonly properties to declare default values. (NickSdot)
+  . Changed run-tests.php to run test subprocesses without a shell where
+    possible. (NickSdot)
+  . Fixed GH-23121 (is_callable() wrongly accepts objects with no get_closure
+    handler). (David Carlier)
+  . Passing a 3rd argument to define() is now deprecated. (Girgias)
+  . Naming a function readonly is now deprecated. (Girgias)
+  . Added stateless closure cache. (ilutov)
+  . Implemented partial function application RFC. (Arnaud)
+  . Compile array_map() into a foreach() loop when using Partial Function
+    Application as callback. (timwolla, Arnaud)
+  . Fixed bug GH-22263 (reset typed property default on every unserialize
+    failure path). (David Carlier)
+  . Fixed bug GH-18847 (SEGV in zend_fetch_debug_backtrace() when the memory
+    limit is reached while the tracing JIT enters a call frame). (Arnaud,
+    iliaal)
+  . Sync Boost.Context assembly with 1.91.0. (kn1g78)
+  . Fixed bug GH-22387 (AST pretty-printing drops meaningful parentheses around
+    RHS of instanceof). (timwolla)
+  . Fixed bug GH-15672 and GH-15911 (Stack overflow when an internal function
+    recurses through zend_call_function, such as a self-attached SPL
+    iterator). (iliaal)
+  . abort() instead of exit() on hard OOM. (realFlowControl)
+  . perf: ZTS: move AG and SCNG into native __thread storage. (henderkes)
+  . Added first-class callable cache to share instances for the duration of the
+    request. (ilutov)
+  . It is now possible to use reference assign on WeakMap without the key
+    needing to be present beforehand. (ndossche)
+  . Added `clamp()`. (kylekatarnls, thinkverse)
+  . Fix OSS-Fuzz #429429090 (Failed assertion on unset() with uninitialized
+    container). (ilutov)
+  . Fixed GH-20564 (Don't call autoloaders with pending exception). (ilutov)
+  . Fixed bug GH-20174 (Assertion failure in
+    ReflectionProperty::skipLazyInitialization after failed LazyProxy
+    initialization). (Arnaud)
+  . Enabled the TAILCALL VM on Windows when compiling with Clang >= 19 x86_64.
+    (henderkes)
+  . Deprecate specifying a nullable return type for __debugInfo(). (timwolla)
+  . Fixed bug GH-22046 (The unserialize function can lead to segfault when
+    non-Serializable internal classes are serialized back with the C format).
+    (kocsismate)
+  . Fixed bug GH-22292 (AST pretty printing does not correctly handle invalid
+    variable names). (timwolla)
+  . Fixed bug GH-22291 (AST pretty printing does not correctly handle braces in
+    string interpolation). (timwolla)
+  . Fixed bug GH-22373 (AST pretty-printing drops meaningful parentheses
+    surrounding property access). (timwolla)
+  . Fixed GH-22422 (zend_arena layout mismatch leaked memory in separately
+    built extensions under AddressSanitizer). (iliaal)
+  . TSRM: use local-exec TLS in PIE executables. (henderkes)
+  . perf: make all static extensions use TSRMG_STATIC. (henderkes)
+  . Fixed bug GH-22257 (type confusion in Exception::getTraceAsString()).
     (David Carlier)
+  . TSRM: make CG, EG, SCNG and AG compile-time offsets. (henderkes)
+  . Deprecate returning values from __construct() and __destruct(). (timwolla)
+  . base_convert, bindex, hexdec and octdec now raise a notice when they cannot
+    precisely convert the given number. (Sjoerd Langkemper)
+  . Added error_include_args INI option to make the display of function
+    arguments consistent in error output. (Calvin Buckley)
+  . Fixed GHSA-8mjj-2r7p-4hg2 (Use-after-free in magic method backtraces can
+    lead to remote code execution). (CVE-2026-129474) (Arnaud Le Blanc)
+  . Fixed GHSA-2fjv-p558-g82m (Use-after-free via repopulation of
+    last_fatal_error_backtrace global after shutdown). (CVE-2026-129182)
+    (Arnaud Le Blanc, Jakub Zelenka)
 
-- Hash:
-  . Fixed bug GH-12936 (hash() function hangs endlessly if using sha512 on
-    strings >= 4GiB). (nielsdos)
+- BCMath:
+  . Added NUL-byte validation to BCMath functions. (jorgsowa)
 
-- ODBC:
-  . Fix crash on Apache shutdown with persistent connections. (nielsdos)
+- Bz2:
+  . Passing an object for the Bzip2 {de}compression stream filter is now
+    deprecated. Use get_object_vars() on the object instead. (Girgias)
+  . Reject oversized input in bzdecompress(). (arshidkv12)
 
-- Opcache:
-  . Fixed oss-fuzz #64727 (JIT undefined array key warning may overwrite DIM
-    with NULL when DIM is the same var as result). (ilutov)
-  . Added workaround for SELinux mprotect execheap issue.
-    See https://bugzilla.kernel.org/show_bug.cgi?id=218258. (ilutov)
+- Calendar:
+  . Fixed *tojd() functions and cal_to_jd() truncating arguments outside the
+    int range instead of rejecting them. (lacatoire)
 
-- OpenSSL:
-  . Fixed bug GH-12987 (openssl_csr_sign might leak new cert on error).
-    (Jakub Zelenka)
-
-- PDO:
-  . Fix GH-12969 (Fixed PDO::getAttribute() to get PDO::ATTR_STRINGIFY_FETCHES).
-    (SakiTakamachi)
-
-- PDO_ODBC:
-  . Fixed bug GH-12767 (Unable to turn on autocommit mode with setAttribute()).
-    (SakiTakamachi)
-
-- PGSQL:
-  . Fixed auto_reset_persistent handling and allow_persistent type. (David Carlier)
-  . Fixed bug GH-12974 (Apache crashes on shutdown when using pg_pconnect()).
-    (nielsdos)
-
-- Phar:
-  . Fixed bug #77432 (Segmentation fault on including phar file). (nielsdos)
-
-- PHPDBG:
-  . Fixed bug GH-12962 (Double free of init_file in phpdbg_prompt.c). (nielsdos)
-
-- SimpleXML:
-  . Fix getting the address of an uninitialized property of a SimpleXMLElement
-    resulting in a crash. (nielsdos)
-  . Fixed bug GH-12929 (SimpleXMLElement with stream_wrapper_register can
-    segfault). (nielsdos)
-
-- Tidy:
-  . Fixed bug GH-12980 (tidynode.props.attribute is missing
-    "Boolean Attributes" and empty attributes). (nielsdos)
-
-07 Dec 2023, PHP 8.3.1RC1
-
-- Core:
-  . Fixed bug GH-12758 / GH-12768 (Invalid opline in OOM handlers within
-    ZEND_FUNC_GET_ARGS and ZEND_BIND_STATIC). (Florian Engelhardt)
-  . Fix various missing NULL checks. (nielsdos, dstogov)
-  . Fixed bug GH-12835 (Leak of call->extra_named_params on internal __call).
-    (ilutov)
-  . Fixed bug GH-12826 (Weird pointers issue in nested loops). (nielsdos)
-
-- FPM:
-  . Fixed bug GH-12705 (Segmentation fault in fpm_status_export_to_zval).
-    (Patrick Prasse)
-
-- FTP:
-  . Fixed bug GH-9348 (FTP & SSL session reuse). (nielsdos)
-
-- LibXML:
-  . Fixed test failures for libxml2 2.12.0. (nielsdos)
-
-- MySQLnd:
-  . Avoid using uninitialised struct. (mikhainin)
-  . Fixed bug GH-12791 (Possible dereference of NULL in MySQLnd debug code).
-    (nielsdos)
-
-- Opcache:
-  . Fixed JIT bug (Function JIT emits "Uninitialized string offset" warning
-    at the same time as invalid offset Error). (Girgias)
-  . Fixed JIT bug (JIT emits "Attempt to assign property of non-object"
-    warning at the same time as Error is being thrown). (Girgias)
-
-- PDO PGSQL:
-  . Fixed the default value of $fetchMode in PDO::pgsqlGetNotify() (kocsismate)
-
-- SOAP:
-  . Fixed bug GH-12838 ([SOAP] Temporary WSDL cache files not being deleted).
-    (nielsdos)
-
-- Standard
-  . Fixed GH-12745 (http_build_query() default null argument for $arg_separator
-    is implicitly coerced to string). (Girgias)
-
-23 Nov 2023, PHP 8.3.0
-
-- Bcmath
-  . Fixed GH-11761 (removing trailing zeros from numbers) (jorgsowa)
+- CGI:
+  . Fixed GHSA-5j3f-64r7-f564 (PHP-CGI out-of-bounds read and write during
+    PATH_INFO correction). (CVE-2026-129538) (Jakub Zelenka)
 
 - CLI:
-  . Added pdeathsig to builtin server to terminate workers when the master
-    process is killed. (ilutov)
-  . Fixed bug GH-11104 (STDIN/STDOUT/STDERR is not available for CLI without
-    a script). (nielsdos)
-  . Implement GH-10024 (support linting multiple files at once using php -l).
-    (nielsdos)
+  . Fixed bug GH-24697 (PHP_HTTP_PARSER_STRICT build option doesn't work).
+    (ndossche, devnexen)
+  . Fixed bug GH-9670 (List -C and -q in the CLI help). (Juan Versolato Lopes)
+  . Fixed bug GH-23242 (PHP development server does not support Expect
+    100-continue flow control). (Sjoerd Langkemper)
 
-- Core:
-  . Fix GH-11388 (Allow "final" modifier when importing a method from a trait).
-    (nielsdos)
-  . Fixed bug GH-11406 (segfault with unpacking and magic method closure).
-    (nielsdos)
-  . Fixed bug GH-9388 (Improve unset property and __get type incompatibility
-    error message). (ilutov)
-  . SA_ONSTACK is now set for signal handlers to be friendlier to other
-    in-process code such as Go's cgo. (Kévin Dunglas)
-  . SA_ONSTACK is now set when signals are disabled. (Kévin Dunglas)
-  . Fix GH-9649: Signal handlers now do a no-op instead of crashing when
-    executed on threads not managed by TSRM. (Kévin Dunglas)
-  . Added shadow stack support for fibers. (Chen Hu)
-  . Fix bug GH-9965 (Fix accidental caching of default arguments with side
-    effects). (ilutov)
-  . Implement GH-10217 (Use strlen() for determining the class_name length).
-    (Dennis Buteyn)
-  . Fix bug GH-8821 (Improve line numbers for errors in constant expressions).
-    (ilutov)
-  . Fix bug GH-10083 (Allow comments between & and parameter). (ilutov)
-  . Zend Max Execution Timers is now enabled by default for ZTS builds on
-    Linux. (Kévin Dunglas)
-  . Fix bug GH-10469 (Disallow .. in open_basedir paths set at runtime).
-    (ilutov)
-  . Fix bug GH-10168, GH-10582 (Various segfaults with destructors and VM return
-    values). (dstogov, nielsdos, ilutov)
-  . Fix bug GH-10935 (Use of trait doesn't redeclare static property if class
-    has inherited it from its parent). (ilutov)
-  . Fix bug GH-11154 (Negative indices on empty array don't affect next chosen
-    index). (ColinHDev)
-  . Fix bug GH-8846 (Implement delayed early binding for classes without
-    parents). (ilutov)
-  . Fix bug #79836 (Segfault in concat_function). (nielsdos)
-  . Fix bug #81705 (type confusion/UAF on set_error_handler with concat
-    operation). (nielsdos)
-  . Fix GH-11348 (Closure created from magic method does not accept named
-    arguments). (nielsdos)
-  . Fix GH-11388 (Allow "final" modifier when importing a method from a trait).
-    (nielsdos)
-  . Fixed bug GH-11406 (segfault with unpacking and magic method closure).
-    (nielsdos)
-  . Fixed bug GH-11507 (String concatenation performance regression in 8.3).
-    (nielsdos)
-  . Fixed GH-11488 (Missing "Optional parameter before required" deprecation on
-    union null type). (ilutov)
-  . Implement the #[\Override] attribute RFC. (timwolla)
-  . Fixed bug GH-11601 (Incorrect handling of unwind and graceful exit
-    exceptions). (ilutov)
-  . Added zend_call_stack_get implementation for OpenBSD. (David Carlier)
-  . Add stack limit check in zend_eval_const_expr(). (Arnaud)
-  . Expose time spent collecting cycles in gc_status(). (Arnaud)
-  . Remove WeakMap entries whose key is only reachable through the entry value.
-    (Arnaud)
-  . Resolve open_basedir paths on INI update. (ilutov)
-  . Fixed oss-fuzz #60741 (Leak in open_basedir). (ilutov)
-  . Fixed segfault during freeing of some incompletely initialized objects due
-    to OOM error (PDO, SPL, XSL). (ilutov)
-  . Introduced Zend guard recursion protection to fix __debugInfo issue.
-    (Jakub Zelenka)
-  . Fixed oss-fuzz #61712 (assertion failure with error handler during binary
-    op). (nielsdos)
-  . Fixed GH-11847 (DTrace enabled build is broken). (Filip Zrůst)
-  . Fixed OSS Fuzz #61865 (Undef variable in ++/-- for declared property
-    that is unset in error handler). (Girgias)
-  . Fixed warning emitted when checking if a user stream is castable. (Girgias)
-  . Fixed bug GH-12123 (Compile error on MacOS with C++ extension when using
-    ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX). (kocsismate)
-  . Fixed bug GH-12189 (#[Override] attribute in trait does not check for
-    parent class implementations). (timwolla)
-  . Fixed OSS Fuzz #62294 (Unsetting variable after ++/-- on string variable
-    warning). (Girgias)
-  . Fixed buffer underflow when compiling memoized expression. (ilutov)
-  . Fixed oss-fuzz #63802 (OP1 leak in error path of post inc/dec). (ilutov)
+- COM:
+  . Fixed bug GH-25008 (com_event_sink() and com_print_typeinfo() crash
+    resolving an event source with no loaded typelib). (Ilia Alshanetsky)
 
 - Curl:
-  . Added Curl options and constants up to (including) version 7.87.
-    (nielsdos, adoy)
+  . Fix use-after-free of CURLOPT_STDERR stream on cloned curl handle.
+    (lacatoire)
+  . Fix UAF on clone due to callback data pointer mismatch. (ndossche)
+  . Set content length using CURLOPT_POSTFIELDSIZE_LARGE instead of
+    CURLOPT_POSTFIELDSIZE. This makes it possible to post strings larger than
+    2GB on some platforms, e.g. Windows. (Sjoerd Langkemper)
+  . Improved cURL option validation errors to include the option name.
+    (Sjoerd Langkemper)
+  . Raise a value error when the callback registered with CURLOPT_READFUNCTION
+    returns an unexpected long. (Sjoerd Langkemper)
+  . Fix bug GH-16513 (curl: exceptions in callbacks do not abort the request).
+    (Sjoerd Langkemper)
+  . Added CURLOPT_SEEKFUNCTION and the CURL_SEEKFUNC_OK, CURL_SEEKFUNC_FAIL
+    and CURL_SEEKFUNC_CANTSEEK constants, letting libcurl rewind a streamed
+    request body to resend it on a redirect, multi-pass authentication or a
+    retried reused connection. (GrahamCampbell)
+  . Add support for CURLINFO_SIZE_DELIVERED (libcurl >= 8.20.0). (Ayesh)
 
 - Date:
-  . Implement More Appropriate Date/Time Exceptions RFC. (Derick)
+  . Update timelib to 2026.03 (Derick)
+  . Fixed bug GH-20503 (Assertion failure with ext/date DateInterval property
+    hash construction). (heathdutton)
+  . Fixed bug GH-24350 (MINIT reads a stale external tz database after an
+    in-process module restart). (Lazizbek Ergashev)
+  . Added Time\Duration. (timwolla, Derick)
+  . Fixed bug GH-11368 (idate() doesn't work for the year -1). (Derick)
+  . Fixed GHSA-gr4f-wgx5-jpfv (Timezone cache use-after-free can lead to remote
+    code execution). (CVE-2026-129496) (Ilija Tovilo)
+
+- DBA:
+  . Fixed bug GH-24641 (ndbm backend never checks dbm_open() return value,
+    NULL deref on first use after a failed open). (Girgias)
 
 - DOM:
-  . Fix bug GH-8388 (DOMAttr unescapes character reference). (Tim Starling)
-  . Fix bug GH-11308 (getElementsByTagName() is O(N^2)). (nielsdos)
-  . Fix #79700 (wrong use of libxml oldNs leads to performance problem).
-    (nielsdos)
-  . Fix #77894 (DOMNode::C14N() very slow on generated DOMDocuments even after
-    normalisation). (nielsdos)
-  . Revert changes to DOMAttr::$value and DOMAttr::$nodeValue expansion.
-    (nielsdos)
-  . Fixed bug GH-11500 (Namespace reuse in createElementNS() generates wrong
-    output). (nielsdos)
-  . Implemented DOMDocument::adoptNode(). Previously this always threw a
-    "not yet implemented" exception. (nielsdos)
-  . Fixed bug GH-9628 (Implicitly removing nodes from \DOMDocument breaks
-    existing references). (nielsdos)
-  . Added DOMNode::contains() and DOMNameSpaceNode::contains(). (nielsdos)
-  . Added DOMElement::getAttributeNames(). (nielsdos)
-  . Added DOMNode::getRootNode(). (nielsdos)
-  . Added DOMElement::className and DOMElement::id. (nielsdos)
-  . Added DOMParentNode::replaceChildren(). (nielsdos)
-  . Added DOMNode::isConnected and DOMNameSpaceNode::isConnected. (nielsdos)
-  . Added DOMNode::parentElement and DOMNameSpaceNode::parentElement.
-    (nielsdos)
-  . Added DOMNode::isEqualNode(). (nielsdos)
-  . Added DOMElement::insertAdjacentElement() and
-    DOMElement::insertAdjacentText(). (nielsdos)
-  . Added DOMElement::toggleAttribute(). (nielsdos)
-  . Fixed bug GH-11792 (LIBXML_NOXMLDECL is not implemented or broken).
-    (nielsdos)
-  . adoptNode now respects the strict error checking property. (nielsdos)
-  . Align DOMChildNode parent checks with spec. (nielsdos)
-  . Fixed bug #80927 (Removing documentElement after creating attribute node:
-    possible use-after-free). (nielsdos)
-  . Fix various namespace prefix conflict resolution bugs. (nielsdos)
-  . Fix calling createAttributeNS() without prefix causing the default
-    namespace of the element to change. (nielsdos)
-  . Fixed GH-11952 (Confusing warning when blocking entity loading via
-    libxml_set_external_entity_loader). (nielsdos)
-  . Fix broken cache invalidation with deallocated and reallocated document
-    node. (nielsdos)
-  . Fix compile error when php_libxml.h header is included in C++.
-    (Remi, nielsdos)
-  . Fixed bug #47531 (No way of removing redundant xmlns: declarations).
-    (nielsdos)
+  . Fixed a use-after-free when reflected attribute setters replace an
+    attribute whose child still has a live wrapper. (Jakub Zelenka)
+  . Fix error paths in dom_xml_serializing_a_document_node(). (ndossche)
+  . Fixed reference cycles through DOMXPath and XSLTProcessor php:function
+    callback arguments and return values not being collectable.
+    (Ilia Alshanetsky)
+  . Fixed a typo in the DOMException message for INUSE_ATTRIBUTE_ERR.
+    (Weilin Du)
+  . Fixed bug GH-22624 (use-after-free via DOMNameSpaceNode after
+    DOMDocument::xinclude()). (David Carlier)
+  . Fixed Dom\DtdNamedNodeMap integer dimension access so negative indexes
+    return NULL and indexes outside the int range throw ValueError instead of
+    returning the first entity or notation. (Weilin Du)
+  . Fixed bug GH-22623 (use after free with namespace nodes from
+    XSLTProcessor::registerFunctions())/ (David Carlier)
+  . Fixed bug GH-22554 (use-after-free with XPath callback returning a node
+    from a foreign document). (David Carlier)
+  . Removed LIBXML_XINCLUDE from valid options for XMLDocument, as it was a
+    no-op. (ndossche)
+  . Readonly DOM properties are now declared with asymmetric visibility
+    (public private(set)). ReflectionProperty::isWritable() reports them
+    correctly, and external writes raise "Cannot modify private(set)
+    property" instead of the previous readonly modification error.
+    (David Carlier)
+  . Fixed Dom\Notation nodes missing tree connection, so that ownerDocument,
+    parentNode, isConnected and baseURI now return correct values, and
+    textContent returns NULL per the DOM specification. (jordikroon)
+  . Fixed GHSA-x8r7-mg3g-74hg (Double free during DOM XML serialization).
+    (CVE-2026-129501) (ndossche)
+
+- Embed:
+  . Made php-cli functionality available in embed builds. (henderkes)
 
 - Exif:
-  . Removed unneeded codepaths in exif_process_TIFF_in_JPEG(). (nielsdos)
+  . Added support for reading EXIF metadata from WebP images (GH-19904).
+    (iliaal)
 
 - FFI:
-  . Implement GH-11934 (Allow to pass CData into struct and/or union fields).
-    (nielsdos, KapitanOczywisty)
+  . Fixed bug GH-24582 (Memory leaks in ext/ffi parser when finalize_type()
+    bails out). (matyapiro31, David Carlier)
 
 - Fileinfo:
-  . Upgrade bundled libmagic to 5.43. (Anatol)
-  . Fix GH-11408 (Unable to build PHP 8.3.0 alpha 1 / fileinfo extension).
-    (nielsdos)
+  . Fixed bug GH-24289 (finfo::file() reports the wrong argument number for
+    an invalid $filename). (Lazizbek Ergashev)
+  . Upgrade to file 5.48. (Weilin Du)
+  . Fixed bug GH-20679 (finfo_file() doesn't work on remote resources).
+    (ndossche)
+  . Fixed bug #66095 (Hide libmagic dynamic symbols). (orlitzky)
 
 - FPM:
-  . The status.listen shared pool now uses the same php_values (including
-    expose_php) and php_admin_value as the pool it is shared with. (dwxh)
-  . Added warning to log when fpm socket was not registered on the expected
-    path. (Joshua Behrens, Jakub Zelenka)
-  . Fixed bug #76067 (system() function call leaks php-fpm listening sockets).
-    (Mikhail Galanin, Jakub Zelenka)
-  . Fixed GH-12077 (PHP 8.3.0RC1 borked socket-close-on-exec.phpt).
-    (Jakub Zelenka)
+  . Fixed crash and stack memory disclosure in the worker output logging with
+    a pool name longer than the message prefix buffer or log_limit.
+    (Martin Mirchev)
+  . Fixed GHSA-jm4m-qfqx-967m (PHP-FPM epoll use-after-free can lead to local
+    privilege escalation). (CVE-2026-129291) (Ian P. Christian, ndossche)
+  . Fixed memory leaks of the _GET string on the status page error and HEAD
+    request paths. (Marcel Hernandez)
+  . Fixed use-after-free of the scoreboard copy when logging invalid status
+    values. (Marcel Hernandez)
+  . Fixed null pointer dereference in fpm_get_status() when the scoreboard
+    copy fails. (Marcel Hernandez)
+  . Fixed bug GH-24229 (fcgi_close() passes shutdown() a literal 1, which is
+    SHUT_RD in WASI). (Ryosuke Ishibashi)
+  . Fixed GHSA-qc49-hpvq-g2w6 (PHP-FPM request smuggling through an unread HTTP
+    request body). (CVE-2026-129289) (Jakub Zelenka)
+  . Fixed GHSA-3mg3-cr28-46gc (PHP-FPM status endpoint XSS via unescaped user
+    and script fields). (CVE-2026-129292) (Jakub Zelenka)
+
+- FTP:
+  . Fix double free in ext/ftp data_accept() on accept failure. (alepacheco)
 
 - GD:
-  . Removed imagerotate "ignore_transparent" argument since it has no effect.
-    (David Carlier)
+  . Fixed imagetruecolortopalette() error message. (Marc Bennewitz)
+  . Fixed imageaffinematrixget() to enforce the documented array|float type
+    for the $options parameter. (Weilin Du)
+  . imagesetstyle()/imagefilter()/imagecrop() check array argument entries
+    types. (David Carlier)
+
+- GMP:
+  . Added optional $definitely_prime output parameter to gmp_prevprime().
+    (Weilin Du)
+  . Added gmp_powm_sec(). (Weilin Du)
+  . Added gmp_prevprime(). (Weilin Du, David Carlier)
+  . Fixed GMP power and shift operators to reject GMP right operands outside
+    the unsigned long range instead of silently truncating them. (Weilin Du)
+  . Fixed GMP integer string parsing to reject strings containing NUL bytes
+    instead of silently truncating them. (Weilin Du)
+  . Fixed GMP error messages that referenced outdated parameter names.
+    (Weilin Du)
+  . Fixed bug GH-22549 (Assertion failure / UB on a compound GMP power or shift
+    assignment with a negative exponent). (iliaal)
+  . gmp_fact() reject values larger than unsigned long. (David Carlier)
+  . gmp_pow/binomial/root/rootrem and shift/pow operators reject values larger
+    than unsigned long. (David Carlier)
+  . GMP exponentiation and shift operators now emit a deprecation warning
+    when converting a float right operand to int loses precision. (Weilin Du)
+
+- Hash:
+  . Fix GOST and Snefru digests of 512 MiB or more. (Martin Mirchev)
+  . Fixed hash_file() reporting argument #1 ($algo) instead of argument #2
+    ($filename) when the filename contains null bytes. (lacatoire)
+  . Upgrade xxHash to 0.8.2. (timwolla)
 
 - Intl:
-  . Added pattern format error infos for numfmt_set_pattern. (David Carlier)
-  . Added MIXED_NUMBERS and HIDDEN_OVERLAY constants for
-    the Spoofchecker's class. (David Carlier)
-  . Updated datefmt_set_timezone/IntlDateformatter::setTimezone returns type.
-    (David Carlier).
-  . Updated IntlBreakInterator::setText return type. (David Carlier)
-  . Updated IntlChar::enumCharNames return type. (David Carlier)
-  . Removed the BC break on IntlDateFormatter::construct which threw an
-    exception with an invalid locale. (David Carlier)
+  . Fixed IntlDateFormatter parse functions truncating an $offset below
+    INT_MIN. (Marc Bennewitz)
+  . Fixed Collator::sortWithSortKeys() allocating fixed 2MiB buffers
+    regardless of array size. (Ilia Alshanetsky)
+  . Fixed Spoofchecker methods not recording the ICU error code when an ICU
+    call fails. (Ilia Alshanetsky)
+  . Fixed idn_to_ascii() and idn_to_utf8() reporting argument #2 ($flags)
+    instead of argument #3 ($variant) for an invalid IDNA variant, and the
+    domain length error message printing a literal "d" instead of the limit.
+    (lacatoire)
+  . Added static methods IntlDatePatternGenerator::getSkeleton() and
+    IntlDatePatternGenerator::getBaseSkeleton(). (Weilin Du)
+  . Fixed Collator::sort(), collator_sort(), Collator::asort(), and
+    collator_asort() to report UTF-8/UTF-16 conversion errors through the intl
+    error handler instead of emitting a warning and continuing with an empty
+    string. (Weilin Du)
+  . Implemented GH-20255 (Add a predefined calendar constant in
+    IntlDateFormatter for the proleptic gregorian calendar). (David Carlier)
+  . Added SpoofChecker::areBidiConfusable(). (David Carlier)
+  . Added SpoofChecker::getBidiSkeleton(). (Weilin Du)
+  . Added SpoofChecker::getSkeleton(). (David Carlier)
+  . Fixed grammatical issues in Normalizer invalid form and IntlCalendar time
+    zone offset error messages. (Weilin Du)
+  . Removed the dependency on the ICU IO library. (Weilin Du)
+  . Fixed NumberFormatter::parse() and NumberFormatter::parseCurrency() to
+    reject offset values outside the 32-bit range instead of silently
+    truncating them. (Weilin Du)
+  . IntlDateFormatter::parse()/datefmt_parse() and
+    IntlDateFormatter::localtime()/datefmt_localtime() now raise TypeError
+    when the offset argument is not of type int. (Weilin Du)
+  . Fixed malformed ResourceBundle::get() error message when fallback is
+    disabled. (Weilin Du)
+  . Added Locale::getDisplayKeyword() and Locale::getDisplayKeywordValue(),
+    with the alias of locale_get_display_keyword() and
+    locale_get_display_keyword_value() respectively. (Weilin Du)
+  . Added IntlNumberRangeFormatter class to format an interval of two numbers
+    with a given skeleton, locale, collapse type and identity fallback.
+    (BogdanUngureanu)
+  . Added grapheme_strrev (Yuya Hamada)
+  . Passing a non-stringable object as a time zone to Intl time zone
+    argument handling now raises TypeError instead of Error. (Weilin Du)
+  . IntlBreakIterator::getLocale() now raises ValueError for invalid locale
+    types. (Weilin Du)
+  . Fixed MessageFormatter::parse() and parseMessage() returning PHP_INT_MIN
+    as float rather than int on 64-bit platforms. (Weilin Du)
+  . Fixed UConverter::transcode() silently truncating from_subst and to_subst
+    option lengths greater than 127 bytes. (Weilin Du)
+  . Fixed IntlIterator::current() to return NULL instead of an undefined value
+    when the iterator is not positioned on a valid element. (Weilin Du)
+
+- IO:
+  . Added new polling API. (Jakub Zelenka)
 
 - JSON:
-  . Added json_validate(). (Juan Morales)
+  . Fixed json_encode() leaving the recursion guard set on objects with hooked
+    properties after running out of memory while escaping a property name.
+    (adapik)
+  . Fixed json_encode() silently narrowing $depth values outside the int range,
+    which wrapped to an unrelated depth. (cuishuang)
+  . Fixed json_encode() continuing to encode after an array or object key
+    failed to encode. (Ilia Alshanetsky)
+  . Report unterminated JSON strings as syntax errors. (timwolla)
+  . Improve performance error position tracking during JSON decoding.
+    (henderkes)
+  . Enriched JSON last error / exception message with error location.
+    (Juan Morales)
 
 - LDAP:
-  . Deprecate calling ldap_connect() with separate hostname and port.
-    (heiglandreas)
-
-- LibXML:
-  . Fix compile error with -Werror=incompatible-function-pointer-types and
-    old libxml2. (nielsdos)
+  . Fix crash in ldap_exop_sync() when $response_data is omitted. (lacatoire)
 
 - MBString:
-  . mb_detect_encoding is better able to identify the correct encoding for
-    Turkish text. (Alex Dowad)
-  . mb_detect_encoding's "non-strict" mode now behaves as described in the
-    documentation. Previously, it would return false if the same byte
-    (for example, the first byte) of the input string was invalid in all
-    candidate encodings. More generally, it would eliminate candidate
-    encodings from consideration when an invalid byte was seen, and if the
-    same input byte eliminated all remaining encodings still under
-    consideration, it would return false. On the other hand, if all candidate
-    encodings but one were eliminated from consideration, it would return the
-    last remaining one without regard for how many encoding errors might be
-    encountered later in the string. This is different from the behavior
-    described in the documentation, which says: "If strict is set to false,
-    the closest matching encoding will be returned." (Alex Dowad)
-  . mb_strtolower, mb_strtotitle, and mb_convert_case implement conditional
-    casing rules for the Greek letter sigma. For mb_convert_case, conditional
-    casing only applies to MB_CASE_LOWER and MB_CASE_TITLE modes, not to
-    MB_CASE_LOWER_SIMPLE and MB_CASE_TITLE_SIMPLE. (Alex Dowad)
-  . mb_detect_encoding is better able to identify UTF-8 and UTF-16 strings
-    with a byte-order mark. (Alex Dowad)
-  . mb_decode_mimeheader interprets underscores in QPrint-encoded MIME
-    encoded words as required by RFC 2047; they are converted to spaces.
-    Underscores must be encoded as "=5F" in such MIME encoded words.
-    (Alex Dowad)
-  . mb_encode_mimeheader no longer drops NUL (zero) bytes when
-    QPrint-encoding the input string. This previously caused strings in
-    certain text encodings, especially UTF-16 and UTF-32, to be
-    corrupted by mb_encode_mimeheader. (Alex Dowad)
-  . Implement mb_str_pad() RFC. (nielsdos)
-  . Fixed bug GH-11514 (PHP 8.3 build fails with --enable-mbstring enabled).
-    (nielsdos)
-  . Fix use-after-free of mb_list_encodings() return value. (ilutov)
-  . Fixed bug GH-11992 (utf_encodings.phpt fails on Windows 32-bit). (nielsdos)
+  . Fixed negative mbstring.regex_stack_limit and mbstring.regex_retry_limit
+    on 32bit platforms. (Marc Bennewitz)
+  . Fixed bug GH-23958 (truncated encoding names resolving to full names). (Kamil Tekiela)
+  . Fixed out-of-bounds read in php_mb_rfc1867_getword() on a multibyte lead
+    byte at the end of a multipart field name. (Jorg Sowa)
+  . Updated Unicode data tables to Unicode 18.0 (Yuya Hamada)
+  . Passing objects to mb_convert_variables() is now deprecated. (Girgias)
+  . ini_set() with mbstring.detect_order changes the order of mb_detect_order
+    as intended, since mbstring.detect_order is an INI_ALL setting. (tobee94)
+  . Added GB18030-2022 to default encoding list for zh-CN. (HeRaNO)
+  . mbregex has been deprecated. (youkidearitai)
 
-- mysqli:
-  . mysqli_fetch_object raises a ValueError instead of an Exception.
-    (David Carlier)
+- MySQLi:
+  . The mysqli_get_charset() function and mysqli::get_charset() method are now deprecated. (Kamil Tekiela)
+  . The mysqli_stmt_init() function and mysqli::stmt_init() method are now deprecated. (Kamil Tekiela)
+  . Instantiation of mysqli_stmt without providing the $query parameter is now deprecated. (Kamil Tekiela)
+  . Added mysqli_quote_string() and mysqli::quote_string(). (Kamil Tekiela)
+
+- MySQLnd:
+  . Fixed bug GH-24609 (OK packets without an info message rejected on x32
+    builds). (lazerg)
+  . Fixed bug GH-24293 (Segfault on connect with an empty password to a
+    MariaDB PAM account). (lazerg)
+
+- ODBC:
+  . Fixed bug GH-25036 (odbc_prepare() corrupts the heap when the driver
+    cannot describe a parameter). (Ilia Alshanetsky)
+  . odbc_error() and odbc_errormsg() now also report SQLColAttribute
+    failures. (Ilia Alshanetsky)
 
 - Opcache:
-  . Added start, restart and force restart time to opcache's
-    phpinfo section. (Mikhail Galanin)
-  . Fix GH-9139: Allow FFI in opcache.preload when opcache.preload_user=root.
-    (Arnaud, Kapitan Oczywisty)
-  . Made opcache.preload_user always optional in the cli and phpdbg SAPIs.
-    (Arnaud)
-  . Allows W/X bits on page creation on FreeBSD despite system settings.
-    (David Carlier)
-  . Added memfd api usage, on Linux, for zend_shared_alloc_create_lock()
-    to create an abstract anonymous file for the opcache's lock. (Max Kellermann)
-  . Avoid resetting JIT counter handlers from multiple processes/threads.
-    (ilutov)
-  . Fixed COPY_TMP type inference for references. (ilutov)
+  . Fixed bug GH-24397 (Assertion failure when dumping JIT IR).
+    (Ilia Alshanetsky)
+  . Fixed tracing JIT returning a wrapped integer instead of a float on
+    integer overflow after an integer was compared with a float or
+    numeric-string literal. (Ilia Alshanetsky)
+  . Fixed use-after-free in JIT ASSIGN_DIM_OP when concatenating into an
+    empty array element. (jorgsowa)
+  . Fixed bug GH-24396 (Assertion failure in zend_jit_def_reg() "reg forwarding"
+    with chained Pi nodes). (ndossche)
+  . Fixed JIT treating an array as packed after a string key write turned it
+    into a hash. (jorgsowa)
+  . Fixed bug GH-24436 (Tracing JIT: keep the SEND_VAL type guard after
+    assigning to a reference). (waroad)
+  . Fixed bug GH-24745 (File cache loses attributes on constants on 32-bit
+    builds). (Yannick Decat, Lazizbek Ergashev)
+  . Fixed bug GH-17733 (System entropy does not take into account function
+    order, resulting in wrong functions possibly called
+    in different configurations). (ndossche)
+  . Fixed bug GH-24438 (Preserve indirect types in JIT side traces). (aasul)
+  . Fixed bug GH-24577 (CE-cache flag on interned class name visible before
+    map_ptr offset). (prateekbhujel)
+  . Fixed tracing JIT losing register-allocated CVs when an interrupt is
+    handled at the end of a loop trace. (Levi Morrison)
+  . Fixed bug GH-24675 (function with >~1.7 MB of machine code corrupts JIT
+    buffer accounting). (ndossche)
+  . Call orig_post_shutdown_cb(). (ndossche)
+  . Fixed JIT segfault on switch over a string reference holding a
+    non-string value. (jorgsowa)
+  . Fixed AArch64 JIT encoding of invalid logical immediates. (jorgsowa)
+  . Fixed JIT crashes when handling a VM interrupt with a stale saved opline
+    in the tailcall VM. (Levi Morrison)
+  . Fixed function JIT misinterpreting VM-enter results after an interrupt
+    callback in the CALL and TAILCALL VMs. (Levi Morrison)
+  . Fixed unsound shift_left_overflows range when shift wraps. (mkrishna793)
+  . Fixed bug GH-23572 (Tracing JIT calls the wrong method for self::/parent::
+    static calls in trait methods shared by several classes). (jorgsowa,
+    mgoulart)
+  . Fix block pass dropping ZEND_FAST_CALL OP2 definition. (Mrmaxmeier)
+  . Fixed bug GH-23626 (orphaned temporaries cause leaks and assertions).
+    (ndossche, khaledalam)
+  . Fix preloaded functions JIT-compiled on load being overwritten
+    after restart. (Pavel Gushcha)
+  . Fix opcache.interned_strings_buffer being 0 in threads started later (ZTS).
+    (Pavel Gushcha)
+  . Fixed potential infinite recursion/hang (HYBRID/TAILCALL respectively)
+    when zend_interrupt_function resets EG(vm_interrupt).  (Levi Morrison)
+  . Fix JIT losing the called scope of self::/parent:: calls in included files.
+    (ndossche)
+  . Fixed preloaded functions not JIT-compiled again after OPcache restart.
+    (Jorg Sowa)
+  . Fixed bug GH-24988 (Incorrect opcode range check causes bugs with exceptions in
+    function JIT). (ndossche, Jorg Sowa)
+  . Fix opcache phar check. (ndossche)
+  . Fixed bug GH-17626 (JIT corrupts an opline handler when blacklisting a
+    root trace at the opcache.jit_max_root_traces limit, causing spurious
+    "Too few arguments" errors and crashes). (RV7PR)
+  . Fix type inference of ADD_ARRAY_UNPACK with integer keys. (ndossche)
+  . Fix too wide type inference for ASSIGN_DIM_OP. (ndossche)
+  . Fix OSS-Fuzz #568005340 (FETCH_DIM_FUNC_ARG partial conversion). (ndossche)
+  . Fix exception checks due to NAN warnings and object empty()'s. (ndossche)
+  . Fixed bug GH-24270 (JIT loses the called scope of self:: and parent:: calls
+    in closures). (RV7PR)
+  . Fixed bug GH-24337 (JIT: segfault when decrementing a non-numeric string
+    property). (Lazizbek Ergashev)
+  . Fixed bug GH-24185 (Windows ZTS: random access violations with OPcache JIT
+    in multi-process setups). (Arnaud, ndossche)
+  . Fix SIGFPE on LONG_MIN % -1 with a constant divisor. (waroad)
+  . Fixed bug GH-24388 (Tracing JIT: segfault when a trace runs out of side
+    exits). (Lazizbek Ergashev)
+  . Fixed bug GH-24391 (JIT switch on constant null takes default instead of
+    case 0). (ndossche)
+  . Fixed bug GH-24206 (Tracing JIT loses loop-carried CV when its loop PHI
+    is reloaded from memory). (ndossche)
+  . Fixed bug GH-24386 (JIT: register operand must be loaded before the typed
+    reference check). (ndossche)
+  . Fixed bug GH-24437 (JIT: Fix OP_DATA read from an unwritten slot in
+    zend_jit_assign_dim_op()). (waroad)
+  . Fixed bug GH-24398 (JIT: minimal JIT segfault when a hooked property is
+    passed to a run-time-resolved function). (waroad)
+  . Fixed bug GH-24389 (Tracing JIT: type guard on entry of an inlined call
+    exits with an uninitialized opline). (waroad)
+  . Re-enable JIT for ZTS builds on Apple Silicon. (realFlowControl)
+  . Fixed bug GH-20051 (apache2 shutdowns when restart is requested during
+    preloading). (Arnaud, welcomycozyhom)
 
 - OpenSSL:
-  . Added OPENSSL_CMS_OLDMIMETYPE and PKCS7_NOOLDMIMETYPE contants to switch
-    between mime content types. (Daniel Kesselberg)
-  . Fixed GH-11054: Reset OpenSSL errors when using a PEM public key.
-    (Florian Moser)
-  . Added support for additional EC parameters in openssl_pkey_new. (Eno-CN)
+  . Fixed build with OpenSSL 4.1. (Weilin Du)
+  . Fixed bug GH-24784 (openssl_pkcs7_read() and openssl_cms_read() overwrite
+    certificates with CRLs). (Alexander Danilov)
+  . Added $salt_length parameter to openssl_sign() and openssl_verify() with
+    new OPENSSL_RSA_PSS_SALTLEN_* constants. (Jakub Zelenka)
+  . Added AES-SIV support. (jordikroon)
+  . Implemented GH-20310 (No critical extension indication in
+    openssl_x509_parse() output). (StephenWall)
+  . Added TLS session resumption support for streams with new context options
+    and Openssl\Session class. (Jakub Zelenka)
+  . Added TLS external PSK support for streams with new context options and
+    Openssl\Psk class. (Jakub Zelenka)
+  . Added TLS 1.3 early data (0-RTT) support for streams with new context
+    options early_data, max_early_data and early_data_cb. (Jakub Zelenka)
+  . Added stream crypto status for exposing OpenSSL WANT_READ / WANT_WRITE.
+    (Jakub Zelenka)
 
 - PCNTL:
-  . SA_ONSTACK is now set for pcntl_signal. (Kévin Dunglas)
-  . Added SIGINFO constant. (David Carlier)
+  . Fixed the declared signature of pcntl_signal(), whose $restart_syscalls
+    argument accepts null and defaults to it. (lacatoire)
+  . pcntl_exec() now throws a ValueError if the $args array is not a list
+    array. (Weilin Du)
 
-- PCRE:
-  . Update bundled libpcre2 to 10.42. (nielsdos)
+- PDO:
+  . Fixed invalid ATTR_ORACLE_NULLS values being accepted and truncated.
+    (Ilia Alshanetsky)
+  . Fixed a duplicate warning when ATTR_STATEMENT_CLASS is rejected on a
+    persistent connection. (Ilia Alshanetsky)
+  . Fixed constructor option errors naming argument #3 ($password) instead
+    of argument #4 ($options). (Ilia Alshanetsky)
+  . Fixed pdo_raise_impl_error() emitting a warning under ERRMODE_SILENT.
+    (iliaal)
+
+- PDO_DBLIB:
+  . Added dblib_handle_check_liveness handler. (freddy77)
+
+- PDO_Firebird:
+  . Fixed bug GH-25006 (getColumnMeta() reads out of bounds for an
+    out-of-range column index). (Ilia Alshanetsky)
+
+- PDO_PGSQL:
+  . Fixed bug GH-24461 (DISCARD ALL on persistent connection cleanup drops
+    PgBouncer's prepared statements). (David Carlier, Artem Ukrainskiy)
+  . Fixed a use-after-free when a persistent connection receives a notice
+    after the request that called Pdo\Pgsql::setNoticeCallback() has ended.
+    (Ilia Alshanetsky)
+  . Fixed crash when a persistent connection fails. (KentarouTakeda)
+  . Added Pdo\Pgsql::ATTR_CHUNK_SIZE to fetch a result set in chunks of the
+    given number of rows. (KentarouTakeda)
+  . Clear session-local state disconnect-equivalent processing.
+    (KentarouTakeda)
+
+- PDO_SQLite:
+  . Fixed bug GH-24990 (Statement unusable after a failed execute()). (lazerg)
 
 - PGSQL:
-  . pg_fetch_object raises a ValueError instead of an Exception.
+  . Fixed the pg_insert(), pg_update() and pg_delete() flag error messages,
+    which did not name the set of flags actually accepted. (lacatoire)
+  . Fixed the class name casing of pg_close_stmt()'s connection parameter.
+    (lacatoire)
+  . Enabled 64 bits support for pg_lo_truncate()/pg_lo_tell() if the server
+    supports it. (KentarouTakeda)
+  . pg_fetch_object() now surfaces non-instantiable class errors before
+    fetching, resolves the constructor via the get_constructor handler, and
+    reports the empty-constructor ValueError on the $constructor_args argument.
     (David Carlier)
-  . pg_cancel use thread safe PQcancel api instead. (David Carlier)
-  . pg_trace new PGSQL_TRACE_SUPPRESS_TIMESTAMPS/PGSQL_TRACE_REGRESS_MODE
-    contants support. (David Carlier)
-  . pg_set_error_verbosity adding PGSQL_ERRORS_STATE constant. (David Carlier)
-  . pg_convert/pg_insert E_WARNING on type errors had been converted to
-    ValueError/TypeError exceptions. (David Carlier)
-  . Added pg_set_error_context_visibility to set the context's visibility
-    within the error messages. (David Carlier)
 
 - Phar:
-  . Fix memory leak in phar_rename_archive(). (stkeke)
+  . Fixed bug GH-25093 (Phar::webPhar() redirect reads past the request URI).
+    (lazerg)
+  . Fixed bug GH-25089 (Heap buffer over-read via crafted alias size in
+    zip-based phar). (Lazizbek Ergashev)
+  . Fixed bug GH-8469 (Phar::decompressFiles() and Phar::compressFiles() retain
+    compressed contents after changing compression). (Raphael Paez)
+  . Fixed bug GH-24740 (Oversized tar metadata exhausts the memory limit).
+    (Lazizbek Ergashev)
+  . Fixed bug GH-25090 (UAF in phar rename() of an entry with metadata).
+    (Lazizbek Ergashev)
+  . Fixed bug GH-25091 (UAF in phar rename() when source and destination
+    are equal). (Lazizbek Ergashev)
+  . Fixed bug GH-25092 (Double free in Phar::copy() on link and
+    mounted entries). (Lazizbek Ergashev)
+  . Fixed bug GH-24531 (Crash when modifying a zip-based phar whose file was
+    renamed). (Ilia Alshanetsky)
+  . Fixed Phar::buildFromIterator() accepting a negative getMTime() on 32bit
+    platforms. (Marc Bennewitz)
+  . Fixed Phar archives being automatically detected when ".phar" only occurs
+    in a directory name or is not a filename extension in an included file's
+    path. (Weilin Du)
+  . Fixed grammatical issues and outdated terminology in Phar error messages.
+    (Weilin Du)
+  . Support reference values in Phar::mungServer(). (ndossche)
+  . Invalid values now throw in Phar::mungServer() instead of being silently
+    ignored. (ndossche)
+  . Fixed a bypass of the magic ".phar" directory protection in
+    Phar::addEmptyDir() for paths starting with "/.phar". (Weilin Du)
+  . Phar::addEmptyDir() now allows non-magic directory names that merely
+    share the ".phar" prefix. (Weilin Du)
+  . Support overridden methods in SplFileInfo for getMTime() and getPathname()
+    when building a phar. (ndossche)
+  . Mark Phar::buildFromIterator() base directory argument as a path.
+    (ndossche)
+  . Fixed GHSA-68fq-fh7h-f8gr (PHAR OpenSSL signature bypass via algorithm
+    downgrade). (CVE-2026-128090) (Alexandre Daubois)
+
+- PHPDBG:
+  . Fix wrong command names. (ndossche, Weilin Du)
+  . Fixed GH-22480 (Use-after-free when re-watching an already-watched
+    variable). (iliaal)
 
 - POSIX:
-  . Added posix_sysconf. (David Carlier)
-  . Added posix_pathconf. (David Carlier)
-  . Added posix_fpathconf. (David Carlier)
-  . Fixed zend_parse_arg_long's bool pointer argument assignment. (Cristian Rodriguez)
-  . Added posix_eaccess. (David Carlier)
+  . Fixed posix_setrlimit() rejecting POSIX_RLIMIT_INFINITY on Solaris.
+    (Jorg Sowa)
 
-- Random:
-  . Added Randomizer::getBytesFromString(). (Joshua Rüsweg)
-  . Added Randomizer::nextFloat(), ::getFloat(), and IntervalBoundary. (timwolla)
-  . Enable getrandom() for NetBSD (from 10.x). (David Carlier)
-  . Deprecate MT_RAND_PHP. (timwolla)
-  . Fix Randomizer::getFloat() returning incorrect results under
-    certain circumstances. (timwolla)
+- Readline:
+  . Fixed a crash in readline_info() when completion_append_character
+    contains a non-ASCII byte. (Weilin Du)
+  . Fixed class constant completion in the interactive shell. (Weilin Du)
 
 - Reflection:
-  . Fix GH-9470 (ReflectionMethod constructor should not find private parent
-    method). (ilutov)
-  . Fix GH-10259 (ReflectionClass::getStaticProperties doesn't need null return
-    type). (kocsismate)
+  . Added ReflectionAttribute::inNamespace(),
+    ReflectionAttribute::getNamespaceName(), and
+    ReflectionAttribute::getShortName(). (Girgias)
+  . Added ReflectionConstant::inNamespace(). (Khaled Alam)
+  . Added ReflectionProperty::isReadable() and ::isWritable(). (ilutov)
+  . Fixed bug GH-21362 (ReflectionMethod::invoke/invokeArgs() did not verify
+    Closure instance identity for Closure::__invoke()). (Ilia Alshanetsky)
+  . Added ReflectionParameter::getDocComment(). (chschneider)
 
 - SAPI:
-  . Fixed GH-11141 (Could not open input file: should be sent to stderr).
-    (nielsdos)
+  . Fixed infinite loop in sapi_header_op() for headers of 4 GiB or more.
+    (Martin Mirchev)
 
 - Session:
-  . Fixed bug GH-11529 (Crash after dealing with an Apache request). (nielsdos)
+  . Validate whole session ID instead of stopping at the first NUL byte.
+    (Sjoerd Langkemper)
+  . Fixed session_write_close() keeping the save handler open when the
+    session data cannot be encoded. (Ilia Alshanetsky)
+  . Fixed bug GH-23056 (missing handler name in session write warning).
+    (lazerg)
+  . SessionHandler::validateId() is now implemented, so
+    session.use_strict_mode applies to the built-in handler. (Girgias)
+  . It is now deprecated to pass an object that does not implement the
+    create_sid() and validateId() methods. (Girgias)
+  . A deprecation is now emitted when implementing SessionHandlerInterface on a
+    class which doesn't define the create_sid() or validateId() methods, as
+    those will be moved from SessionUpdateTimestampHandlerInterface and
+    SessionIdInterface to SessionHandlerInterface. (Girgias)
+  . Fixed bug 71162 (updateTimestamp never called when session data is empty).
+    (Girgias)
+  . Null bytes in session.cookie_path, session.cookie_domain, and
+    session.cache_limiter are now rejected with a warning. (jorgsowa)
+  . session.cookie_samesite now rejects invalid values with a warning; only
+    "Strict", "Lax", "None", or "" are accepted. (jorgsowa)
+  . session.cookie_lifetime now rejects non-integer and out-of-range values
+    with a warning. (jorgsowa)
+  . Session file GC now recursively cleans nested subdirectories when
+    session.save_path uses the dirdepth prefix. (jorgsowa)
+  . Changed defaults of session.use_strict_mode (now 1), session.cookie_httponly
+    (now 1) and session.cookie_samesite (now "Lax"). (jorgsowa)
+  . Fixed GHSA-fm2m-fjf5-v3cp (Partially overwritten session files can lead to
+    remote code execution). (CVE-2026-126714) (Ilija Tovilo)
+  . Fixed GHSA-658j-r8rw-q6mx (Session serializer mismatch can lead to remote
+    code execution). (CVE-2026-115560) (Arnaud Le Blanc)
+  . Fixed GHSA-g3vh-838c-65v7 (Use-after-free after interrupted session
+    shutdown). (CVE-2026-129481) (Arnaud Le Blanc, Jakub Zelenka)
+
+- Shmop:
+  . Fixed bug GH-9945 (shmop_open() silently truncates keys outside the key_t
+    range). (Weilin Du)
 
 - SimpleXML:
-  . Fixed bug GH-12192 (SimpleXML infinite loop when getName() is called
-    within foreach). (nielsdos)
-  . Fixed bug GH-12208 (SimpleXML infinite loop when a cast is used inside a
-    foreach). (nielsdos)
-  . Fixed bug #55098 (SimpleXML iteration produces infinite loop). (nielsdos)
+  . SimpleXMLElement::__construct() now raises a ValueError when the $data
+    argument contains NUL bytes. (iliaal)
+
+- SNMP:
+  . It is now possible to use the AES192, AES192C, AES256, and AES256C as
+    SNMPv3 security protocols if the underlying library supports them.
+    (eskyuu)
+  . It is now possible to reset the MIB tree using the new snmp_init_mib()
+    function. (eskyuu)
+  . Additional MIB parsing and output control functionality has been exposed
+    via the snmp_set_mib_option(), snmp_set_output_option(),
+    snmp_set_string_output_format() functions, the $numeric_index,
+    $numeric_timeticks, $extended_index, $dont_print_units, $escape_quotes,
+    $print_hex_text SNMP properties, and the SNMP::setOidOutputFormat(),
+    SNMP::setStringOutputFormat() methods. (eskyuu)
+
+- SOAP:
+  . Fixed bug GH-23686 (SoapClient only strips `Authorization: Basic` when a
+    WSDL imports from another host). (DanielEScherzer)
+  . Fixed header injection through the Content-Type context option, the
+    soapaction and the cookie names and values. (David Carlier)
+  . Fixed the SoapClient and SoapServer "classmap" option to reject arrays
+    containing integer keys, and made SoapClient throw TypeError/ValueError
+    for invalid "classmap" options. (Weilin Du, David Carlier)
+  . Fixed bug GH-22585 (OOM on bailout with uninitialized
+    do_request() parameters). (David Carlier)
+  . Fixed xsd:hexBinary decoding to reject odd-length values instead of
+    silently truncating the last nibble. (Weilin Du)
+  . Made SOAP encoding errors report the affected type or failing operation
+    instead of the generic "Violation of encoding rules" message. (Weilin Du)
+  . Soap::__setCookie() when cookie name is a digit is now not stored and
+    represented as a string anymore but a int. (David Carlier)
+  . Fixed bug GH-21421 (SoapClient typemap property breaks engine assumptions).
+    (ndossche)
+  . WSDL/XML Schema parsing now rejects out-of-range integer values for
+    occurrence constraints and integer restriction facets. Negative minOccurs
+    and maxOccurs values are rejected as well. (Weilin Du)
+  . Fixed GHSA-q23r-hr55-xmpg (SOAP information disclosure through malformed
+    array dimensions). (CVE-2026-15353) (Alexandre Daubois)
+  . Fixed GHSA-4646-p932-gw34 (SOAP use-after-free when processing DTD entity
+    references). (CVE-2026-129506) (Jakub Zelenka)
 
 - Sockets:
-  . Added SO_ATTACH_REUSEPORT_CBPF socket option, to give tighter control
-    over socket binding for a cpu core. (David Carlier)
-  . Added SKF_AD_QUEUE for cbpf filters. (David Carlier)
-  . Added socket_atmark if send/recv needs using MSG_OOB. (David Carlier)
-  . Added TCP_QUICKACK constant, to give tigher control over
-    ACK delays. (David Carlier)
-  . Added DONTFRAGMENT support for path MTU discovery purpose. (David Carlier)
-  . Added AF_DIVERT for raw socket for divert ports. (David Carlier)
-  . Added SOL_UPDLITE, UDPLITE_RECV_CSCOV and UDPLITE_SEND_CSCOV for updlite
-    protocol support. (David Carlier)
-  . Added SO_RERROR, SO_ZEROIZE and SO_SPLICE netbsd and openbsd constants.
+  . Fixed bug GH-24748 (socket_set_option() crashes with declared object
+    properties). (Lazizbek Ergashev)
+  . Fixed socket_set_option() with SO_ATTACH_REUSEPORT_CBPF and a zero value,
+    which detached the classic BPF filter instead of the reuseport program.
     (David Carlier)
-  . Added TCP_REPAIR for quietly close a connection. (David Carlier)
-  . Added SO_REUSEPORT_LB freebsd constant. (David Carlier)
-  . Added IP_BIND_ADDRESS_NO_PORT. (David Carlier)
+  . Fixed socket_set_option() validation error messages for UDP_SEGMENT and
+    TCP_USER_TIMEOUT, and SO_LINGER options. (Weilin Du)
+  . Added the TCP_USER_TIMEOUT constant for Linux to set the maximum time in
+    milliseconds transmitted data can remain unacknowledged. (James Lucas)
+  . Added AF_UNSPEC support for sock_addrinfo_lookup() as a sole umbrella for
+    AF_INET* family only. (David Carlier)
+  . Fixed GH-20532 (socket_addrinfo_lookup gives the error code with a new
+    optional parameter). (David Carlier)
+  . Added AF_PACKET support completion for socket_sendto()/socket_recvfrom().
+    (David Carlier)
+
+- Sodium:
+  . Added support for the libsodium 1.0.22 KEM APIs (X-Wing and ML-KEM768).
+    (Zachary DuBois)
+  . Fixed incorrect parameter name in sodium_add(), sodium_memcmp(), and
+    sodium_compare() length-mismatch error messages. (lacatoire)
+  . Added support for libsodium 1.0.21 IPcrypt and XOF APIs. (jedisct1)
+  . pwhash argument-validation errors now throw ValueError instead of
+    SodiumException. (iliaal)
 
 - SPL:
-  . Fixed GH-11573 (RecursiveDirectoryIterator::hasChildren is slow).
-    (nielsdos)
+  . Fixed bug GH-24264 (Unwind/GracefulExit discarded in spl_iterators.c).
+    (Lazizbek Ergashev)
+  . Fixed bug GH-23385 (SplDoublyLinkedList::serialize() use-after-free when
+    __serialize() removes an element). (David Carlier)
+  . The following SplFileObject methods have been deprecated
+    SplFileObject::fgetcsv(), SplFileObject::fputcsv(),
+    SplFileObject::setCsvControl(), and SplFileObject::getCsvControl().
+    (Girgias)
+  . The spl_classes() function is now deprecated, use
+    ReflectionExtension::getClassNames() instead. (Girgias)
+  . The spl_object_hash() function is now deprecated, use spl_object_id()
+    instead. (Girgias)
+  . The following ArrayIterator methods are now deprecated:
+    * ArrayIterator::getFlags()
+    * ArrayIterator::setFlags()
+    * ArrayIterator::asort()
+    * ArrayIterator::ksort()
+    * ArrayIterator::uasort()
+    * ArrayIterator::uksort()
+    * ArrayIterator::natsort()
+    * ArrayIterator::natcasesort()
+    * ArrayIterator::unserialize()
+    * ArrayIterator::serialize()
+    (Girgias)
+  . DirectoryIterator key can now work better with filesystem supporting larger
+    directory indexing. (David Carlier)
+  . Fixed bug GH-21831 (SplObjectStorage::removeAllExcept() use-after-free with
+    re-entrant getHash()). (Pratik Bhujel)
+  . Fix bugs GH-8561, GH-8562, GH-8563, and GH-8564 (Fixing various
+    SplFileObject iterator desync bugs). (iliaal)
+  . Fix bug GH-22062 (SplDoublyLinkedList iterator UAF via destructor releasing
+    next node). (David Carlier)
+
+- SQLite3:
+  . Fix NUL byte truncation in sqlite3 TEXT column handling. (ndossche)
 
 - Standard:
-  . E_NOTICEs emitted by unserialize() have been promoted to E_WARNING. (timwolla)
-  . unserialize() now emits a new E_WARNING if the input contains unconsumed
-    bytes. (timwolla)
-  . Make array_pad's $length warning less confusing. (nielsdos)
-  . E_WARNING emitted by strtok in the caase both arguments are not provided when
-    starting tokenisation. (David Carlier)
-  . password_hash() will now chain the original RandomException to the ValueError
-    on salt generation failure. (timwolla)
-  . Fix GH-10239 (proc_close after proc_get_status always returns -1). (nielsdos)
-  . Improve the warning message for unpack() in case not enough values were
-    provided. (nielsdos)
-  . Fix GH-11010 (parse_ini_string() now preserves formatting of unquoted
-    strings starting with numbers when the INI_SCANNER_TYPED flag is
-    specified). (ilutov)
-  . Fix GH-10742 (http_response_code emits no error when headers were already
-    sent). (NattyNarwhal)
-  . Added support for rounding negative places in number_format().
-    (Marc Bennewitz)
-  . Prevent precision loss on formatting decimal integers in number_format().
-    (Marc Bennewitz)
-  . Added usage of posix_spawn for proc_open when supported by OS.
-    (Cristian Rodriguez)
-  . Added $before_needle argument to strrchr(). (HypeMC)
-  . Fixed GH-11982 (str_getcsv returns null byte for unterminated enclosure).
-    (Jakub Zelenka)
-  . Fixed str_decrement() on "1". (ilutov)
+  . Fixed memory leaks in checkdnsrr() and dns_check_record() on Windows.
+    (Ilia Alshanetsky)
+  . Fixed __unserialize() and __wakeup() being called for objects with a missing
+    closing brace. (Ilia Alshanetsky)
+  . Fixed bug GH-24308 (Request shutdown calls closelog() even when syslog
+    was not opened by PHP). (lazerg)
+  . Fixed bug GH-24552 (Case-insensitive substr_compare(), ksort() and
+    krsort() are still locale-dependent). (Lazizbek Ergashev, Jon Surrell)
+  . Fix use-after-free in Randomizer::shuffleArray() when the engine throws.
+    (Marti2203)
+  . Fixed password_get_info() and password_needs_rehash() accepting malformed
+    bcrypt costs. (Ilia Alshanetsky)
+  . Fixed proc_open() null descriptor not being inheritable on Windows.
+    (Jorg Sowa)
+  . Don't share the unserialize() context with enum autoloaders.
+    (Nicolas Grekas)
+  . Fixed bug GH-24399 (usleep() and time_nanosleep() ignore queued APCs on
+    Windows). (Nicolas Grekas)
+  . Fixed glob() not negating bracket expressions that start with "^".
+    (Nicolas Grekas)
+  . Fixed bug GH-24605 (var_export() crashes on deeply nested arrays and
+    objects). (Labish Bardiya)
+  . Fixed bug #60110 (fclose(), file_put_contents(), copy() do not return false
+    properly). (Jakub Zelenka, Ilija Tovilo)
+  . Fixed bug GH-23780 (unserialize('') fails silently). (timwolla)
+  . Fixed an out-of-bounds read when following a redirect response with an
+    empty Location header. (iliaal)
+  . Fixed incorrect parameter name in convert_uudecode() warning. (lacatoire)
+  . Added support for the "<" and ">" endianness modifiers in pack() and
+    unpack() format codes. (alexandre-daubois)
+  . Passing an object as the $data argument to http_build_query() is now
+    deprecated. The interpretation of object values within $data as arrays
+    is also deprecated. Convert objects to arrays with get_object_vars()
+    before calling the function. (Girgias)
+  . Added the "filter.max_filter_count" stream context option for php://filter
+    URLs. Using more than 16 filters without configuring this option is now
+    deprecated. (Sjoerd Langkemper)
+  . The metaphone() function is now deprecated, use a userland phonetic
+    matching library instead. (Weilin Du)
+  . Improved performance of array_intersect(). (mehmetcansahin)
+  . Fixed bug GH-23006 (phpcredits() full-page HTML title says phpinfo()).
+    (Weilin Du)
+  . The following functions now raise a ValueError when the $filename argument
+    contains NUL bytes: fileperms(), fileinode(), filesize(), fileowner(),
+    filegroup(), fileatime(), filemtime(), filectime(), filetype(),
+    is_writable(), is_readable(), is_executable(), is_file(), is_dir(),
+    is_link(), file_exists(), lstat(), stat(). (Girgias)
+  . Fixed bug GH-22818 (stream_filter_register() orphaned user_filter_map on
+    shutdown re-registration). (David Carlier)
+  . Passing an object to array_walk{_recursive} is now deprecated. Use
+    get_object_vars() on the object instead. (Girgias)
+  . The is_double() function is now deprecated, use is_float() instead.
+    (Girgias)
+  . The is_long() and is_integer() functions are now deprecated, use is_int()
+    instead. (Girgias)
+  . The doubleval() function is now deprecated, use floatval() instead.
+    (Girgias)
+  . The strcoll() function is now deprecated, use Collator::compare() instead.
+    (Girgias)
+  . The SORT_LOCALE_STRING constant for the family of sort functions is now
+    deprecated, use one of the following functions instead:
+    * Collator::asort()
+    * Collator::sort()
+    * Collator::sortWithSortKeys()
+    (Girgias)
+  . Fixed setlocale() to reject locale names containing NUL bytes instead of
+    silently truncating them, and to reject arrays passed after the $locales
+    argument or additional arguments passed after an array $locales argument.
+    (Weilin Du)
+  . Fixed sleep() and usleep() to reject values that overflow the underlying
+    unsigned int timeout. (Weilin Du)
+  . Fixed bug GH-22671 (assert.bail aborts the process when the assert callback
+    throws an exception whose reporting re-throws). (iliaal)
+  . Added form feed (\f) in the default trimmed characters of trim(), rtrim()
+    and ltrim(). (Weilin Du)
+  . Invalid mode values now throw in array_filter() instead of being silently
+    defaulted to 0. (Jorg Sowa)
+  . Fixed bug GH-21058 (error_log() crashes with message_type 3 and
+    null destination). (David Carlier)
+  . Fixed bug GH-13204 (glob() fails if square bracket is in current directory).
+    (ndossche)
+  . Add array size maximum to array_diff(). (ndossche)
+  . Add enum SortDirection. (timwolla)
+  . pathinfo() raises a ValueError with an invalid $flags argument.
+    (David Carlier)
+  . Passing an invalid flag value to the second argument of scandir() will now
+    throw a ValueError. (alexandre-daubois)
+  . array_change_key_case() now raises a ValueError when an invalid $case
+    argument value is passed. (Girgias)
+  . linkinfo() now raises a ValueError when the argument is an empty string.
+    (Weilin Du)
+  . getenv() and putenv() now raises a ValueError when the first argument
+    contains NUL bytes. (Weilin Du)
+  . dl() now raises a ValueError when the $extension_filename argument contains
+    NUL bytes. (Weilin Du)
+  . openlog() now raises a ValueError when the $prefix argument contains NUL
+    bytes. (Weilin Du)
+  . parse_str() now raises a ValueError when the $string argument contains NUL
+    bytes. (Weilin Du)
+  . proc_open() now raises a ValueError when the $cwd argument contains NUL
+    bytes. (Weilin Du)
+  . ini_get_all() now includes the built-in default value in the details.
+    (sebastian)
+  . Fixed bug GH-17384 (number_format() may exhaust memory with decimals
+    outside the range from -2147483648 to 2147483647). (Weilin Du)
+  . Fixed bug GH-20862 (null pointer dereference in
+    php_mail_detect_multiple_crlf via error_log). (jordikroon)
+  . Fixed GHSA-f6gg-rchx-xw8j (Mixed-case HTTPS and FTPS URLs can expose data
+    in plaintext). (CVE-2026-128064) (Jakub Zelenka)
+  . Fixed GHSA-mmf9-xm3v-hg2x (Denial of service through folded HTTP response
+    headers). (CVE-2026-127960) (Jakub Zelenka)
 
 - Streams:
-  . Fixed bug #51056: blocking fread() will block even if data is available.
-    (Jakub Zelenka)
-  . Added storing of the original path used to open xport stream.
-    (Luc Vieillescazes)
-  . Implement GH-8641 (STREAM_NOTIFY_COMPLETED over HTTP never emitted).
-    (nielsdos, Jakub Zelenka)
-  . Fix bug GH-10406 (fgets on a redis socket connection fails on PHP 8.3).
-    (Jakub Zelenka)
-  . Implemented GH-11242 (_php_stream_copy_to_mem: Allow specifying a maximum
-    length without allocating a buffer of that size). (Jakub Zelenka)
-  . Fixed bug #52335 (fseek() on memory stream behavior different than file).
-    (Jakub Zelenka)
-  . Fixed bug #76857 (Can read "non-existant" files). (Jakub Zelenka)
+  . Fixed bug GH-24508 (HTTP wrapper leaks the dechunk filter when header
+    parsing fails after Transfer-Encoding). (bercedev)
+  . Fixed bug GH-24509 (HTTP wrapper leaks Location buffer on empty
+    Location header). (bercedev)
+  . Fix out-of-bounds reads parsing ftp:// wrapper server replies.
+    (Alejandro Pacheco)
+  . Added so_rcvbuf and so_sndbuf stream socket context options, setting the
+    socket receive and send buffer sizes in bytes. (David Carlier)
+  . Added a new IO copy API used by php_stream_copy_to_stream_ex() that
+    leverages platform primitives (sendfile, splice, copy_file_range,
+    TransmitFile) for faster stream copying. (Jakub Zelenka, David Carlier)
+  . Added new stream errors API including new StreamException, StreamError
+    classes, StreamErrorStore, StreamErrorMode, StreamErrorCode enums,
+    stream_last_errors() and stream_clear_errors() functions, error_mode,
+    error_store and error_handler stream context options and extending some
+    stream functions with context param. (Jakub Zelenka)
+  . Added so_keepalive, tcp_keepidle, tcp_keepintvl and tcp_keepcnt stream
+    socket context options. (Jakub Zelenka)
+  . Added so_reuseaddr streams context socket option that allows disabling
+    address resuse. (Jakub Zelenka)
+  . Added so_linger stream socket context option. (Jakub Zelenka)
+  . Allowed filtered streams to be casted as fd for select. (Jakub Zelenka)
+  . Fixed bug GH-21221 (Prevent closing of innerstream of php://temp stream).
+    (ilutov)
+  . Improved stream_socket_server() bind failure error reporting. (ilutov)
+  . Fixed bug #49874 (ftell() and fseek() inconsistency when using stream
+    filters). (Jakub Zelenka)
 
-- XSLTProcessor:
-  . Fixed bug #69168 (DomNode::getNodePath() returns invalid path). (nielsdos)
+- Sysvshm:
+  . Fixed shm_attach() to throw ValueError for keys outside the key_t range.
+    (Weilin Du)
 
-- ZIP:
-  . zip extension version 1.22.0 for libzip 1.10.0. (Remi)
-  . add new error macros (ER_DATA_LENGTH and ER_NOT_ALLOWED). (Remi)
-  . add new archive global flags (ER_AFL_*). (Remi)
-  . add ZipArchive::setArchiveFlag and ZipArchive::getArchiveFlag methods.
-    (Remi)
+- Tidy:
+  . Fixed tidy_repair_string(), tidy_repair_file(), tidy::repairString() and
+    tidy::repairFile() rejecting null for $encoding. (lacatoire)
+
+- URI:
+  . Upgrade to uriparser 1.0.3. (CVE-2026-48841) (Sebastian Pipping, timwolla)
+  . Added Uri\Rfc3986\Uri::getUriType() and Uri\WhatWg\Url::isSpecialScheme().
+    (kocsismate)
+  . Added Uri\Rfc3986\Uri::getHostType() and Uri\WhatWg\Url::getHostType().
+    (kocsismate)
+  . Added Uri\Rfc3986\UriBuilder. (kocsismate)
+  . Fixed GHSA-mg3p-mxj9-g2mm (Incorrect RFC 3986 URI serialization for
+    oversized input). (CVE-2026-129438) (Tim Düsterhus, Alexandre Daubois)
+
+- Windows:
+  . Fixed bug GH-25009 (GetConsoleTitleW() buffer size passed in bytes).
+    (Lazizbek Ergashev)
+  . Fixed sapi_windows_cp_set() and sapi_windows_cp_conv() accepting a negative
+    codepage on 32bit platforms. (Marc Bennewitz)
+
+- Zip:
+  . Reject broken libzip versions 1.3.1, 1.7.0 and 1.12.0 during Windows
+    configuration. (Weilin Du)
+  . Excluded libzip 1.12.0 due to a regression preventing additions and
+    replacements in torrentzip archives. (Weilin Du)
+  . Fixed use-after-free when re-entering ZipArchive during destruction or
+    a close warning, and rejected opening streams while closing. (jvoisin)
+  . Fixed a use-after-free when a ZipArchive method that modifies the archive
+    is called from a progress or cancel callback during close().
+    (Ilia Alshanetsky)
+  . Fixed bug GH-23899 (Assertion failure when a cancel callback returns an
+    invalid type during shutdown). (Weilin Du)
+  . Fixed bug GH-22176 (memory leak with ZipArchive::registerCancelBack()
+    is used with reference returning function during shutdown).
+    (David Carlier)
+  . ZipArchive::addGlob() and ZipArchive::addPattern() now raise a TypeError
+    for invalid "remove_all_path", "comp_method", "comp_flags", and
+    "enc_method" options instead of emitting a warning. (David Carlier)
+  . Fixed bug GH-21682 (ZipArchive instances should not be serializable).
+    serialize()/unserialize() now throw unless a subclass overrides
+    __serialize()/__unserialize(). (iliaal)
+  . Fixed ZipArchive callback being called after executor has shut down.
+    (ilutov)
+  . Support minimum version for libzip dependency updated to 1.0.0.
+    (David Carlier)
+  . Added ZipArchive::openString() method.
+    (Tim Starling, Soner Sayakci, Ghaith Olabi)
+
+- Zlib:
+  . Fixed bug GH-24533 (zlib.lib could not be found because zlib 1.3.2
+    CMake build does not emit it). (Lazizbek Ergashev)
+  . Fixed use-after-free when an error handler removes a failing zlib.inflate
+    filter (GH-24176). (Edmond)
+  . Fixed bug GH-22142 (Assertion failure in deflate_init() when an option
+    object has uninitialised typed properties). (David Carlier)
+  . Passing an object for the zlib deflate and inflate stream filter is now
+    deprecated. Use get_object_vars() on the object instead. (Girgias)
+  . Passing an object to the $option argument to deflate_init and inflate_init
+    is now deprecated. Use get_object_vars() on the object instead. (Girgias)
+  . deflate_init() now raises a TypeError when the value for option
+    "level", "memory", "window", or "strategy" is not of type int.
+    (Weilin Du)
+  . inflate_init() now raises a TypeError when the value for option
+    "window" is not of type int. (Weilin Du)
