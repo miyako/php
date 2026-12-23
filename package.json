@@ -4,7 +4,7 @@
   "author": "Keisuke Miyako <keisuke.miyako@4d.com>",
   "license": "MIT",
   "repository": "https://github.com/miyako/php",
-  "version": "21.0.7",
+  "version": "21.0.8",
   "tool": {
     "platform": "macos",
     "branch": "21.x",
