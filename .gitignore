@@ -4,3 +4,4 @@ php/Libraries/lib4d-arm64.dylib
 /build/
 /scripts/php-macos/__pycache__/
 /scripts/php-windows/__pycache__/
+.DS_Store
