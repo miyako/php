@@ -40,11 +40,16 @@ jobs:
       - name: checkout 
         uses: actions/checkout@v4
 
+      - name: Validate authoritative component metadata
+        run: python3 scripts/component_layout.py metadata --root .
+
       - name: set version
         id: version
         uses: miyako/4D/.github/actions/component-version@v1
         with:
           mode: ${{ steps.configure.outputs.mode }}
+          info_plist: Info.plist
+          package_json: package.json
 
       - name: get tool version
         id: tool
@@ -70,6 +75,9 @@ jobs:
         uses: miyako/4D/.github/actions/component-layout@v1
         with:
           product_path: ${{ steps.build.outputs.product_path }}
+          info_plist: Info.plist
+      - name: Validate Contents layout before signing
+        run: python3 scripts/component_layout.py layout --root . --product "${{ steps.build.outputs.product_path }}"
       - name: setup keychain 
         id: keychain
         uses: miyako/4D/.github/actions/deployment-setup-keychain@v1

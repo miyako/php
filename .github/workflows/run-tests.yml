@@ -29,6 +29,9 @@ jobs:
       - name: checkout
         uses: actions/checkout@v4
 
+      - name: Test component metadata and layout validation
+        run: python3 -m unittest discover -s scripts -p 'test_component_layout.py' -v
+
       - name: get tool version
         id: tool
         uses: miyako/4D/.github/actions/tool4d-get-version@v1
